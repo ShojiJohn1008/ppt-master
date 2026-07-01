@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <defs>
+    <marker id="arrowG" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#8A979C" />
+    </marker>
+  </defs>
+
+  <g id="bg"><rect x="0" y="0" width="1280" height="720" fill="#FFFFFF" /></g>
+
+  <g id="header">
+    <path fill="#0E7A6E" d="M68,48 H72 A4,4 0 0 1 76,52 V90 A4,4 0 0 1 72,94 H68 A4,4 0 0 1 64,90 V52 A4,4 0 0 1 68,48 Z" />
+    <text x="92" y="86" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="40" font-weight="bold" fill="#1F2A2E">二重予約が起きない仕組み</text>
+    <text x="94" y="126" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="24" fill="#566268">申請を1件ずつ直列化し、<tspan fill="#0E7A6E" font-weight="bold">「申請中」も予約済み扱い</tspan>。だから<tspan fill="#0E7A6E" font-weight="bold">早い者勝ち</tspan>。</text>
+  </g>
+
+  <g id="flow">
+    <path fill="#E7F1EE" d="M76,168 H316 A12,12 0 0 1 328,180 V242 A12,12 0 0 1 316,254 H76 A12,12 0 0 1 64,242 V180 A12,12 0 0 1 76,168 Z" />
+    
+  <g transform="translate(86, 190) scale(1.08333)" fill="#0E7A6E">
+    <path d="M14.52 2c1.029 0 2.015 .409 2.742 1.136l3.602 3.602a3.877 3.877 0 0 1 0 5.483l-2.643 2.643a3.88 3.88 0 0 1 -4.941 .452l-.105 -.078l-5.882 5.883a3 3 0 0 1 -1.68 .843l-.22 .027l-.221 .009h-1.172c-1.014 0 -1.867 -.759 -1.991 -1.823l-.009 -.177v-1.172c0 -.704 .248 -1.386 .73 -1.96l.149 -.161l.414 -.414a1 1 0 0 1 .707 -.293h1v-1a1 1 0 0 1 .883 -.993l.117 -.007h1v-1a1 1 0 0 1 .206 -.608l.087 -.1l1.468 -1.469l-.076 -.103a3.9 3.9 0 0 1 -.678 -1.963l-.007 -.236c0 -1.029 .409 -2.015 1.136 -2.742l2.643 -2.643a3.88 3.88 0 0 1 2.741 -1.136m.495 5h-.02a2 2 0 1 0 0 4h.02a2 2 0 1 0 0 -4" />
+  </g>
+    <text x="122" y="210" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="18" font-weight="bold" fill="#0B5D53">① ロック取得</text>
+    <text x="86" y="238" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="16" fill="#566268">最大30秒待機で直列化</text>
+    <line x1="336" y1="211" x2="368" y2="211" stroke="#8A979C" stroke-width="2" marker-end="url(#arrowG)" />
+    <path fill="#E7F1EE" d="M388,168 H628 A12,12 0 0 1 640,180 V242 A12,12 0 0 1 628,254 H388 A12,12 0 0 1 376,242 V180 A12,12 0 0 1 388,168 Z" />
+    
+  <g transform="translate(398, 190) scale(1.08333)" fill="#0E7A6E">
+    <path d="M14 3.072a8 8 0 0 1 2.32 11.834l5.387 5.387a1 1 0 0 1 -1.414 1.414l-5.388 -5.387a8 8 0 1 1 -.905 -13.249" />
+  </g>
+    <text x="434" y="210" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="18" font-weight="bold" fill="#0B5D53">② 重複チェック</text>
+    <text x="398" y="238" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="16" fill="#566268">区画×時間で判定</text>
+    <line x1="648" y1="211" x2="680" y2="211" stroke="#8A979C" stroke-width="2" marker-end="url(#arrowG)" />
+    <path fill="#E7F1EE" d="M700,168 H940 A12,12 0 0 1 952,180 V242 A12,12 0 0 1 940,254 H700 A12,12 0 0 1 688,242 V180 A12,12 0 0 1 700,168 Z" />
+    
+  <g transform="translate(710, 190) scale(1.08333)" fill="#0E7A6E">
+    <path d="M17.997 4.17a3 3 0 0 1 2.003 2.83v12a3 3 0 0 1 -3 3h-10a3 3 0 0 1 -3 -3v-12a3 3 0 0 1 2.003 -2.83a4 4 0 0 0 3.997 3.83h4a4 4 0 0 0 3.98 -3.597zm-8.987 10.83h-.01a1 1 0 0 0 -.117 1.993l.127 .007a1 1 0 0 0 0 -2m5.99 0h-2a1 1 0 0 0 0 2h2a1 1 0 0 0 0 -2m-5.99 -4h-.01a1 1 0 0 0 -.117 1.993l.127 .007a1 1 0 0 0 0 -2m5.99 0h-2a1 1 0 0 0 0 2h2a1 1 0 0 0 0 -2m-1 -9a2 2 0 1 1 0 4h-4a2 2 0 1 1 0 -4z" />
+  </g>
+    <text x="746" y="210" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="18" font-weight="bold" fill="#0B5D53">③ レコード作成</text>
+    <text x="710" y="238" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="16" fill="#566268">保留中で登録</text>
+    <line x1="960" y1="211" x2="992" y2="211" stroke="#8A979C" stroke-width="2" marker-end="url(#arrowG)" />
+    <path fill="#E7F1EE" d="M1012,168 H1204 A12,12 0 0 1 1216,180 V242 A12,12 0 0 1 1204,254 H1012 A12,12 0 0 1 1000,242 V180 A12,12 0 0 1 1012,168 Z" />
+    
+  <g transform="translate(1022, 190) scale(1.08333)" fill="#0E7A6E">
+    <path d="M17 3.34a10 10 0 1 1 -14.995 8.984l-.005 -.324l.005 -.324a10 10 0 0 1 14.995 -8.336zm-1.293 5.953a1 1 0 0 0 -1.32 -.083l-.094 .083l-3.293 3.292l-1.293 -1.292l-.094 -.083a1 1 0 0 0 -1.403 1.403l.083 .094l2 2l.094 .083a1 1 0 0 0 1.226 0l.094 -.083l4 -4l.083 -.094a1 1 0 0 0 -.083 -1.32z" />
+  </g>
+    <text x="1058" y="210" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="18" font-weight="bold" fill="#0B5D53">④ ロック解放</text>
+    <text x="1022" y="238" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="16" fill="#566268">必ず解放</text>
+  </g>
+
+  <g id="race">
+    <path fill="#F2F7F6" d="M80,286 H600 A16,16 0 0 1 616,302 V620 A16,16 0 0 1 600,636 H80 A16,16 0 0 1 64,620 V302 A16,16 0 0 1 80,286 Z" />
+    <text x="88" y="326" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="24" font-weight="bold" fill="#0B5D53">早い者勝ち ― 同時申請の例</text>
+    <text x="88" y="356" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="17" fill="#8A979C">A・Bが同じ区画・同じ時間をほぼ同時に申請</text>
+
+    <path fill="#FFFFFF" stroke="#DCE6E4" stroke-width="1.2" d="M100,378 H226 A12,12 0 0 1 238,390 V438 A12,12 0 0 1 226,450 H100 A12,12 0 0 1 88,438 V390 A12,12 0 0 1 100,378 Z" />
+    
+  <g transform="translate(102, 396)" fill="#0E7A6E">
+    <path d="M12 2a5 5 0 1 1 -5 5l.005 -.217a5 5 0 0 1 4.995 -4.783z" />
+    <path d="M14 14a5 5 0 0 1 5 5v1a2 2 0 0 1 -2 2h-10a2 2 0 0 1 -2 -2v-1a5 5 0 0 1 5 -5h4z" />
+  </g>
+    <text x="132" y="414" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="18" font-weight="bold" fill="#1F2A2E">利用者A</text>
+    <text x="102" y="440" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="16" fill="#566268">先に到着</text>
+    <line x1="242" y1="414" x2="290" y2="414" stroke="#8A979C" stroke-width="2" marker-end="url(#arrowG)" />
+    <path fill="#E4F3EB" d="M310,378 H580 A12,12 0 0 1 592,390 V438 A12,12 0 0 1 580,450 H310 A12,12 0 0 1 298,438 V390 A12,12 0 0 1 310,378 Z" />
+    
+  <g transform="translate(316, 402) scale(1.08333)" fill="#2E9E6B">
+    <path d="M17 3.34a10 10 0 1 1 -14.995 8.984l-.005 -.324l.005 -.324a10 10 0 0 1 14.995 -8.336zm-1.293 5.953a1 1 0 0 0 -1.32 -.083l-.094 .083l-3.293 3.292l-1.293 -1.292l-.094 -.083a1 1 0 0 0 -1.403 1.403l.083 .094l2 2l.094 .083a1 1 0 0 0 1.226 0l.094 -.083l4 -4l.083 -.094a1 1 0 0 0 -.083 -1.32z" />
+  </g>
+    <text x="352" y="410" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="18" font-weight="bold" fill="#1F7A4D">受付 ＝ 保留中</text>
+    <text x="352" y="436" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="16" fill="#566268">この枠を確保</text>
+
+    <path fill="#FFFFFF" stroke="#DCE6E4" stroke-width="1.2" d="M100,466 H226 A12,12 0 0 1 238,478 V526 A12,12 0 0 1 226,538 H100 A12,12 0 0 1 88,526 V478 A12,12 0 0 1 100,466 Z" />
+    
+  <g transform="translate(102, 484)" fill="#8A979C">
+    <path d="M12 2a5 5 0 1 1 -5 5l.005 -.217a5 5 0 0 1 4.995 -4.783z" />
+    <path d="M14 14a5 5 0 0 1 5 5v1a2 2 0 0 1 -2 2h-10a2 2 0 0 1 -2 -2v-1a5 5 0 0 1 5 -5h4z" />
+  </g>
+    <text x="132" y="502" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="18" font-weight="bold" fill="#1F2A2E">利用者B</text>
+    <text x="102" y="528" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="16" fill="#566268">ロック待ち</text>
+    <line x1="242" y1="502" x2="290" y2="502" stroke="#8A979C" stroke-width="2" marker-end="url(#arrowG)" />
+    <path fill="#FBECEA" d="M310,466 H580 A12,12 0 0 1 592,478 V526 A12,12 0 0 1 580,538 H310 A12,12 0 0 1 298,526 V478 A12,12 0 0 1 310,466 Z" />
+    
+  <g transform="translate(316, 490) scale(1.08333)" fill="#D45B4E">
+    <path d="M17 3.34a10 10 0 1 1 -14.995 8.984l-.005 -.324l.005 -.324a10 10 0 0 1 14.995 -8.336zm-6.489 5.8a1 1 0 0 0 -1.218 1.567l1.292 1.293l-1.292 1.293l-.083 .094a1 1 0 0 0 1.497 1.32l1.293 -1.292l1.293 1.292l.094 .083a1 1 0 0 0 1.32 -1.497l-1.292 -1.293l1.292 -1.293l.083 -.094a1 1 0 0 0 -1.497 -1.32l-1.293 1.292l-1.293 -1.292l-.094 -.083z" />
+  </g>
+    <text x="352" y="498" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="18" font-weight="bold" fill="#C24236">重複エラー</text>
+    <text x="352" y="524" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="16" fill="#7A3B34">別の時間を選択</text>
+
+    <text x="88" y="590" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="17" fill="#1F2A2E">先に申請したAの<tspan font-weight="bold" fill="#0E7A6E">「申請中」</tspan>が、後続のBをブロックします。</text>
+    <text x="88" y="616" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="17" fill="#566268">承認前でも二重に押さえられません。</text>
+  </g>
+
+  <g id="rules">
+    <path fill="#FFFFFF" stroke="#DCE6E4" stroke-width="1.5" d="M680,286 H1200 A16,16 0 0 1 1216,302 V620 A16,16 0 0 1 1200,636 H680 A16,16 0 0 1 664,620 V302 A16,16 0 0 1 680,286 Z" />
+    <text x="688" y="326" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="24" font-weight="bold" fill="#0B5D53">重複判定ルール</text>
+    <circle cx="704" cy="378" r="18" fill="#0E7A6E" /><text x="704" y="385" text-anchor="middle" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="18" font-weight="bold" fill="#FFFFFF">1</text>
+    <text x="734" y="374" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="19" fill="#1F2A2E">同一区画（A/B/C）または全区画で</text>
+    <text x="734" y="400" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="19" fill="#1F2A2E">時間が重なる予約は不可</text>
+    <line x1="688" y1="422" x2="1192" y2="422" stroke="#EAF1EF" stroke-width="1" />
+    <circle cx="704" cy="462" r="18" fill="#0E7A6E" /><text x="704" y="469" text-anchor="middle" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="18" font-weight="bold" fill="#FFFFFF">2</text>
+    <text x="734" y="458" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="19" fill="#1F2A2E">対象は <tspan font-weight="bold" fill="#0E7A6E">承認済み＋申請中</tspan> の両方</text>
+    <text x="734" y="484" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="19" fill="#1F2A2E">（申請中もブロック対象）</text>
+    <line x1="688" y1="506" x2="1192" y2="506" stroke="#EAF1EF" stroke-width="1" />
+    <circle cx="704" cy="558" r="18" fill="#E08A2C" /><text x="704" y="565" text-anchor="middle" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="18" font-weight="bold" fill="#FFFFFF">3</text>
+    <text x="734" y="548" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="19" fill="#1F2A2E">管理者は重複調整から撤退。</text>
+    <text x="734" y="574" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="19" fill="#1F2A2E">区画を分けたい時は<tspan font-weight="bold" fill="#E08A2C">利用者同士で交渉</tspan></text>
+    <text x="734" y="608" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="16" fill="#8A979C">（従来のパーテーション調整は行わない）</text>
+  </g>
+
+  <g id="footer">
+    <line x1="64" y1="672" x2="1216" y2="672" stroke="#EAF1EF" stroke-width="1" />
+    <text x="64" y="698" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="16" fill="#8A979C">スキルズラボ予約システム｜事務担当者向けガイド</text>
+    <text x="1216" y="698" text-anchor="end" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="16" fill="#8A979C">15 / 20</text>
+  </g>
+</svg>

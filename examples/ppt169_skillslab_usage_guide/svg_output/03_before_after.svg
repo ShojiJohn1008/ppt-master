@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <g id="bg">
+    <rect x="0" y="0" width="1280" height="720" fill="#FFFFFF"/>
+  </g>
+
+  <g id="header">
+    <rect x="64" y="52" width="12" height="48" rx="4" fill="#0E7A6E"/>
+    <text x="92" y="92" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="40" font-weight="bold" fill="#1F2A2E">なぜ導入するのか ― 紙とExcelのムダをなくす</text>
+    <text x="94" y="136" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="26" fill="#566268">核心は<tspan fill="#D45B4E" font-weight="bold">「紙申請 → Excel転記」のムダ撲滅</tspan>と、利用者の来訪 <tspan fill="#0E7A6E" font-weight="bold">2回 → 1回</tspan>。</text>
+  </g>
+
+  <g id="col-asis">
+    <rect x="64" y="176" width="552" height="332" rx="16" fill="#FBECEA"/>
+    <use data-icon="tabler-filled/alert-triangle" x="88" y="200" width="30" height="30" fill="#D45B4E"/>
+    <text x="128" y="224" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="28" font-weight="bold" fill="#C24236">As-Is（従来の運用）</text>
+    <line x1="88" y1="244" x2="592" y2="244" stroke="#EFC9C3" stroke-width="1.5"/>
+    <use data-icon="tabler-filled/circle-x" x="90" y="272" width="26" height="26" fill="#D45B4E"/>
+    <text x="128" y="292" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="22" fill="#1F2A2E">紙の申請書を窓口へ提出</text>
+    <use data-icon="tabler-filled/circle-x" x="90" y="318" width="26" height="26" fill="#D45B4E"/>
+    <text x="128" y="338" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="22" fill="#1F2A2E">利用者は申請と利用で 2回来訪</text>
+    <use data-icon="tabler-filled/circle-x" x="90" y="364" width="26" height="26" fill="#D45B4E"/>
+    <text x="128" y="384" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="22" fill="#1F2A2E">事務がカレンダーを手記入</text>
+    <use data-icon="tabler-filled/circle-x" x="90" y="410" width="26" height="26" fill="#D45B4E"/>
+    <text x="128" y="430" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="22" fill="#1F2A2E">紙 → Excel に手で転記（ムダ作業）</text>
+    <use data-icon="tabler-filled/circle-x" x="90" y="456" width="26" height="26" fill="#D45B4E"/>
+    <text x="128" y="476" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="22" fill="#1F2A2E">パスワードは口頭・電話・メール便</text>
+  </g>
+
+  <g id="col-tobe">
+    <rect x="664" y="176" width="552" height="332" rx="16" fill="#E7F1EE"/>
+    <use data-icon="tabler-filled/circle-check" x="688" y="200" width="30" height="30" fill="#0E7A6E"/>
+    <text x="728" y="224" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="28" font-weight="bold" fill="#0B5D53">To-Be（本システム）</text>
+    <line x1="688" y1="244" x2="1192" y2="244" stroke="#C6E0D8" stroke-width="1.5"/>
+    <use data-icon="tabler-filled/circle-check" x="690" y="272" width="26" height="26" fill="#2E9E6B"/>
+    <text x="728" y="292" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="22" fill="#1F2A2E">Webフォームで申請</text>
+    <use data-icon="tabler-filled/circle-check" x="690" y="318" width="26" height="26" fill="#2E9E6B"/>
+    <text x="728" y="338" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="22" fill="#1F2A2E">来訪は利用当日の 1回のみ</text>
+    <use data-icon="tabler-filled/circle-check" x="690" y="364" width="26" height="26" fill="#2E9E6B"/>
+    <text x="728" y="384" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="22" fill="#1F2A2E">申請時に自動で重複チェック</text>
+    <use data-icon="tabler-filled/circle-check" x="690" y="410" width="26" height="26" fill="#2E9E6B"/>
+    <text x="728" y="430" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="22" fill="#1F2A2E">承認と同時にカレンダー自動反映</text>
+    <use data-icon="tabler-filled/circle-check" x="690" y="456" width="26" height="26" fill="#2E9E6B"/>
+    <text x="728" y="476" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="22" fill="#1F2A2E">入室コードはアプリ内表示＋月次ローテ</text>
+  </g>
+
+  <g id="kpi-strip">
+    <rect x="64" y="534" width="368" height="112" rx="14" fill="#0E7A6E"/>
+    <text x="248" y="582" text-anchor="middle" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="18" fill="#CFE7E1">利用者の来訪回数</text>
+    <text x="248" y="626" text-anchor="middle" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="34" font-weight="bold" fill="#FFFFFF">2回 → 1回</text>
+    <rect x="456" y="534" width="368" height="112" rx="14" fill="#F2F7F6"/>
+    <text x="640" y="582" text-anchor="middle" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="18" fill="#566268">Excelへの転記作業</text>
+    <text x="640" y="626" text-anchor="middle" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="34" font-weight="bold" fill="#0E7A6E">ゼロに</text>
+    <rect x="848" y="534" width="368" height="112" rx="14" fill="#F2F7F6"/>
+    <text x="1032" y="582" text-anchor="middle" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="18" fill="#566268">カレンダー反映</text>
+    <text x="1032" y="626" text-anchor="middle" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="34" font-weight="bold" fill="#0E7A6E">承認で自動</text>
+  </g>
+
+  <g id="footer">
+    <line x1="64" y1="672" x2="1216" y2="672" stroke="#EAF1EF" stroke-width="1"/>
+    <text x="64" y="698" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="16" fill="#8A979C">スキルズラボ予約システム｜事務担当者向けガイド</text>
+    <text x="1216" y="698" text-anchor="end" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="16" fill="#8A979C">03 / 20</text>
+  </g>
+</svg>

@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <defs>
+    <filter id="cardSh12" x="-10%" y="-10%" width="120%" height="120%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="9"/>
+      <feOffset dx="0" dy="5" result="off"/>
+      <feFlood flood-color="#0B5D53" flood-opacity="0.10" result="c"/>
+      <feComposite in="c" in2="off" operator="in" result="s"/>
+      <feMerge><feMergeNode in="s"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <g id="bg"><rect x="0" y="0" width="1280" height="720" fill="#FFFFFF"/></g>
+
+  <g id="header">
+    <rect x="64" y="48" width="12" height="46" rx="4" fill="#0E7A6E"/>
+    <text x="92" y="86" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="40" font-weight="bold" fill="#1F2A2E">入室コードの受け渡し</text>
+    <text x="94" y="126" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="24" fill="#566268">コードはメールに載せない。<tspan fill="#0E7A6E" font-weight="bold">承認済み＋本人だけ</tspan>がアプリの予約詳細で確認。</text>
+    <rect x="1058" y="50" width="158" height="48" rx="24" fill="#0E7A6E"/>
+    <text x="1137" y="82" text-anchor="middle" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="24" font-weight="bold" fill="#FFFFFF">場面 E</text>
+  </g>
+
+  <g id="rules">
+    <text x="64" y="196" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="24" font-weight="bold" fill="#0B5D53">方式A：アプリ内表示＋月次ローテーション</text>
+    <use data-icon="tabler-filled/circle-check" x="66" y="228" width="26" height="26" fill="#0E7A6E"/>
+    <text x="102" y="248" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="20" fill="#1F2A2E">コードはメールに載せず、<tspan font-weight="bold">予約詳細に表示</tspan></text>
+    <use data-icon="tabler-filled/circle-check" x="66" y="284" width="26" height="26" fill="#0E7A6E"/>
+    <text x="102" y="304" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="20" fill="#1F2A2E">表示条件：<tspan font-weight="bold">承認済み＋本人</tspan>・利用前日〜利用時間帯</text>
+    <use data-icon="tabler-filled/circle-check" x="66" y="340" width="26" height="26" fill="#0E7A6E"/>
+    <text x="102" y="360" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="20" fill="#1F2A2E">承認メールは「コードはシステムで確認」だけ</text>
+    <use data-icon="tabler-filled/circle-check" x="66" y="396" width="26" height="26" fill="#0E7A6E"/>
+    <text x="102" y="416" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="20" fill="#1F2A2E">月次でローテーション（漏えい時も古いコードは無効）</text>
+  </g>
+
+  <g id="memo-box">
+    <rect x="64" y="470" width="552" height="166" rx="14" fill="#F2F7F6"/>
+    <use data-icon="tabler-filled/circle-key" x="84" y="492" width="30" height="30" fill="#0E7A6E"/>
+    <text x="124" y="514" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="19" font-weight="bold" fill="#0B5D53">事務の読み替えメモ</text>
+    <text x="84" y="550" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="18" fill="#566268">従来の「パスワード送付（SENT）」の記録は、</text>
+    <text x="84" y="578" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="18" fill="#1F2A2E"><tspan font-weight="bold" fill="#0E7A6E">「アプリで閲覧可能にした」記録</tspan>に読み替えます。</text>
+    <text x="84" y="612" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="18" fill="#566268">口頭・電話・メール便での連絡は不要になります。</text>
+  </g>
+
+  <g id="mock-detail">
+    <rect x="664" y="176" width="552" height="460" rx="16" fill="#FFFFFF" stroke="#DCE6E4" stroke-width="1.5" filter="url(#cardSh12)"/>
+    <path d="M664,192 H1200 Q1216,192 1216,208 V228 H664 V192 Z M680,176 H1200 Q1216,176 1216,192 H664 Q664,176 680,176 Z" fill="#0E7A6E"/>
+    <rect x="664" y="176" width="552" height="52" rx="16" fill="#0E7A6E"/>
+    <rect x="664" y="212" width="552" height="16" fill="#0E7A6E"/>
+    <use data-icon="tabler-filled/eye" x="684" y="190" width="24" height="24" fill="#FFFFFF"/>
+    <text x="716" y="210" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="20" font-weight="bold" fill="#FFFFFF">予約詳細（利用者画面）</text>
+
+    <rect x="688" y="252" width="128" height="34" rx="17" fill="#2E9E6B"/>
+    <use data-icon="tabler-filled/circle-check" x="700" y="258" width="22" height="22" fill="#FFFFFF"/>
+    <text x="762" y="275" text-anchor="middle" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF">承認済み</text>
+    <text x="836" y="276" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="18" fill="#1F2A2E">A区画　6/18（木）09:00–12:00</text>
+
+    <rect x="688" y="308" width="504" height="150" rx="14" fill="#E7F1EE"/>
+    <use data-icon="tabler-filled/key" x="712" y="330" width="30" height="30" fill="#0E7A6E"/>
+    <text x="752" y="352" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="19" font-weight="bold" fill="#0B5D53">入室コード</text>
+    <text x="940" y="420" text-anchor="middle" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="56" font-weight="bold" fill="#0B5D53">4  8  2  3  #</text>
+
+    <use data-icon="tabler-filled/info-circle" x="688" y="484" width="24" height="24" fill="#8A979C"/>
+    <text x="722" y="502" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="17" fill="#566268">表示は利用前日〜利用時間帯・本人のみ</text>
+    <use data-icon="tabler-filled/mail" x="688" y="524" width="24" height="24" fill="#8A979C"/>
+    <text x="722" y="542" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="17" fill="#566268">承認メールにコードは記載されません</text>
+    <use data-icon="tabler-filled/calendar-month" x="688" y="564" width="24" height="24" fill="#8A979C"/>
+    <text x="722" y="582" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="17" fill="#566268">コードは毎月切り替わります</text>
+  </g>
+
+  <g id="footer">
+    <line x1="64" y1="672" x2="1216" y2="672" stroke="#EAF1EF" stroke-width="1"/>
+    <text x="64" y="698" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="16" fill="#8A979C">スキルズラボ予約システム｜事務担当者向けガイド　※画面はイメージです</text>
+    <text x="1216" y="698" text-anchor="end" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="16" fill="#8A979C">12 / 20</text>
+  </g>
+</svg>

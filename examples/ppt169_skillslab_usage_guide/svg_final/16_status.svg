@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <g id="bg"><rect x="0" y="0" width="1280" height="720" fill="#FFFFFF" /></g>
+
+  <g id="header">
+    <path fill="#0E7A6E" d="M68,48 H72 A4,4 0 0 1 76,52 V90 A4,4 0 0 1 72,94 H68 A4,4 0 0 1 64,90 V52 A4,4 0 0 1 68,48 Z" />
+    <text x="92" y="86" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="40" font-weight="bold" fill="#1F2A2E">ステータスの見方</text>
+    <text x="94" y="126" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="24" fill="#566268"><tspan fill="#E0A72E" font-weight="bold">「保留中」だけが事務の要対応</tspan>。色で一目で分かります。</text>
+  </g>
+
+  <g id="card-pending">
+    <path fill="#F2F7F6" d="M80,168 H600 A16,16 0 0 1 616,184 V336 A16,16 0 0 1 600,352 H80 A16,16 0 0 1 64,336 V184 A16,16 0 0 1 80,168 Z" />
+    <path fill="#E0A72E" d="M111,192 H225 A23,23 0 0 1 248,215 V215 A23,23 0 0 1 225,238 H111 A23,23 0 0 1 88,215 V215 A23,23 0 0 1 111,192 Z" />
+    <text x="168" y="222" text-anchor="middle" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="22" font-weight="bold" fill="#FFFFFF">保留中</text>
+    <text x="272" y="214" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="18" fill="#8A979C">PENDING</text>
+    <text x="88" y="278" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="20" fill="#1F2A2E">意味：管理者の承認待ち</text>
+    <text x="88" y="322" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="20" fill="#1F2A2E">対応：<tspan font-weight="bold" fill="#E0A72E">要対応</tspan>（承認・差戻し）</text>
+  </g>
+
+  <g id="card-approved">
+    <path fill="#F2F7F6" d="M680,168 H1200 A16,16 0 0 1 1216,184 V336 A16,16 0 0 1 1200,352 H680 A16,16 0 0 1 664,336 V184 A16,16 0 0 1 680,168 Z" />
+    <path fill="#2E9E6B" d="M711,192 H825 A23,23 0 0 1 848,215 V215 A23,23 0 0 1 825,238 H711 A23,23 0 0 1 688,215 V215 A23,23 0 0 1 711,192 Z" />
+    <text x="768" y="222" text-anchor="middle" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="22" font-weight="bold" fill="#FFFFFF">承認済み</text>
+    <text x="872" y="214" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="18" fill="#8A979C">APPROVED</text>
+    <text x="688" y="278" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="20" fill="#1F2A2E">意味：利用可能・カレンダー反映済</text>
+    <text x="688" y="322" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="20" fill="#1F2A2E">対応：準備物品を確認</text>
+  </g>
+
+  <g id="card-rejected">
+    <path fill="#F2F7F6" d="M80,372 H600 A16,16 0 0 1 616,388 V540 A16,16 0 0 1 600,556 H80 A16,16 0 0 1 64,540 V388 A16,16 0 0 1 80,372 Z" />
+    <path fill="#D45B4E" d="M111,396 H225 A23,23 0 0 1 248,419 V419 A23,23 0 0 1 225,442 H111 A23,23 0 0 1 88,419 V419 A23,23 0 0 1 111,396 Z" />
+    <text x="168" y="426" text-anchor="middle" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="22" font-weight="bold" fill="#FFFFFF">差戻し</text>
+    <text x="272" y="418" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="18" fill="#8A979C">REJECTED</text>
+    <text x="88" y="482" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="20" fill="#1F2A2E">意味：内容に問題があり差戻し</text>
+    <text x="88" y="526" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="20" fill="#1F2A2E">対応：利用者が再申請</text>
+  </g>
+
+  <g id="card-cancelled">
+    <path fill="#F2F7F6" d="M680,372 H1200 A16,16 0 0 1 1216,388 V540 A16,16 0 0 1 1200,556 H680 A16,16 0 0 1 664,540 V388 A16,16 0 0 1 680,372 Z" />
+    <path fill="#8A979C" d="M711,396 H825 A23,23 0 0 1 848,419 V419 A23,23 0 0 1 825,442 H711 A23,23 0 0 1 688,419 V419 A23,23 0 0 1 711,396 Z" />
+    <text x="768" y="426" text-anchor="middle" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="22" font-weight="bold" fill="#FFFFFF">取消済</text>
+    <text x="872" y="418" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="18" fill="#8A979C">CANCELLED</text>
+    <text x="688" y="482" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="20" fill="#1F2A2E">意味：キャンセル済み</text>
+    <text x="688" y="526" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="20" fill="#1F2A2E">対応：不要</text>
+  </g>
+
+  <g id="note-box">
+    <path fill="#FBF3E7" d="M78,576 H1202 A14,14 0 0 1 1216,590 V634 A14,14 0 0 1 1202,648 H78 A14,14 0 0 1 64,634 V590 A14,14 0 0 1 78,576 Z" />
+    
+  <g transform="translate(88, 596) scale(1.25)" fill="#E08A2C">
+    <path d="M12 2c5.523 0 10 4.477 10 10a10 10 0 0 1 -19.995 .324l-.005 -.324l.004 -.28c.148 -5.393 4.566 -9.72 9.996 -9.72zm0 9h-1l-.117 .007a1 1 0 0 0 0 1.986l.117 .007v3l.007 .117a1 1 0 0 0 .876 .876l.117 .007h1l.117 -.007a1 1 0 0 0 .876 -.876l.007 -.117l-.007 -.117a1 1 0 0 0 -.764 -.857l-.112 -.02l-.117 -.006v-3l-.007 -.117a1 1 0 0 0 -.876 -.876l-.117 -.007zm.01 -3l-.127 .007a1 1 0 0 0 0 1.986l.117 .007l.127 -.007a1 1 0 0 0 0 -1.986l-.117 -.007z" />
+  </g>
+    <text x="130" y="620" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="19" fill="#1F2A2E">利用者画面は英語表示（PENDING 等）、管理画面は日本語 ― 表記の統一（<tspan font-weight="bold" fill="#E08A2C">日本語バッジ</tspan>）を検討中です。</text>
+  </g>
+
+  <g id="footer">
+    <line x1="64" y1="672" x2="1216" y2="672" stroke="#EAF1EF" stroke-width="1" />
+    <text x="64" y="698" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="16" fill="#8A979C">スキルズラボ予約システム｜事務担当者向けガイド</text>
+    <text x="1216" y="698" text-anchor="end" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="16" fill="#8A979C">16 / 20</text>
+  </g>
+</svg>

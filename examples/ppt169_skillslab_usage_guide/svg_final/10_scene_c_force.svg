@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <defs>
+    <filter id="cardSh10" x="-10%" y="-10%" width="120%" height="120%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="9" />
+      <feOffset dx="0" dy="5" result="off" />
+      <feFlood flood-color="#C24236" flood-opacity="0.14" result="c" />
+      <feComposite in="c" in2="off" operator="in" result="s" />
+      <feMerge><feMergeNode in="s" /><feMergeNode in="SourceGraphic" /></feMerge>
+    </filter>
+  </defs>
+
+  <g id="bg"><rect x="0" y="0" width="1280" height="720" fill="#FFFFFF" /></g>
+
+  <g id="header">
+    <path fill="#D45B4E" d="M68,48 H72 A4,4 0 0 1 76,52 V90 A4,4 0 0 1 72,94 H68 A4,4 0 0 1 64,90 V52 A4,4 0 0 1 68,48 Z" />
+    <text x="92" y="86" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="40" font-weight="bold" fill="#1F2A2E">臨時枠（強制入力）で最優先枠を確保</text>
+    <text x="94" y="126" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="24" fill="#566268">突発の最優先事項は、<tspan fill="#C24236" font-weight="bold">既存予約を退避してでも枠を確保</tspan>。強い権限、確認必須。</text>
+    <path fill="#D45B4E" d="M1082,50 H1192 A24,24 0 0 1 1216,74 V74 A24,24 0 0 1 1192,98 H1082 A24,24 0 0 1 1058,74 V74 A24,24 0 0 1 1082,50 Z" />
+    <text x="1137" y="82" text-anchor="middle" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="24" font-weight="bold" fill="#FFFFFF">場面 C</text>
+  </g>
+
+  <g id="when-box">
+    <path fill="#F2F7F6" d="M78,176 H602 A14,14 0 0 1 616,190 V258 A14,14 0 0 1 602,272 H78 A14,14 0 0 1 64,258 V190 A14,14 0 0 1 78,176 Z" />
+    
+  <g transform="translate(86, 204) scale(1.66667)" fill="#D45B4E">
+    <path d="M12 2c5.523 0 10 4.477 10 10a10 10 0 0 1 -20 0l.004 -.28c.148 -5.393 4.566 -9.72 9.996 -9.72m2 5a1 1 0 0 0 -1 1v2.999h-2v-2.999a1 1 0 0 0 -.883 -.993l-.117 -.007a1 1 0 0 0 -1 1v8a1 1 0 0 0 2 0v-3.001h2v3.001a1 1 0 0 0 .883 .993l.117 .007a1 1 0 0 0 1 -1v-8a1 1 0 0 0 -1 -1" />
+  </g>
+    <text x="140" y="216" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="20" font-weight="bold" fill="#0B5D53">いつ使う</text>
+    <text x="140" y="248" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="19" fill="#566268">口頭で急に決まる病院行事・視察など最優先事項</text>
+  </g>
+
+  <g id="steps">
+    <text x="64" y="312" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="20" font-weight="bold" fill="#1F2A2E">退避の仕組み</text>
+    <circle cx="88" cy="358" r="22" fill="#D45B4E" /><text x="88" y="366" text-anchor="middle" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="20" font-weight="bold" fill="#FFFFFF">1</text>
+    <text x="124" y="366" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="20" fill="#1F2A2E">重複する既存予約を退避（取消）</text>
+    <circle cx="88" cy="414" r="22" fill="#D45B4E" /><text x="88" y="422" text-anchor="middle" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="20" font-weight="bold" fill="#FFFFFF">2</text>
+    <text x="124" y="422" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="20" fill="#1F2A2E">操作ログに記録（監査証跡）</text>
+    <circle cx="88" cy="470" r="22" fill="#D45B4E" /><text x="88" y="478" text-anchor="middle" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="20" font-weight="bold" fill="#FFFFFF">3</text>
+    <text x="124" y="478" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="20" fill="#1F2A2E">最優先枠を承認済みで登録＋カレンダー反映</text>
+  </g>
+
+  <g id="caution-box">
+    <path fill="#FBECEA" d="M78,518 H602 A14,14 0 0 1 616,532 V622 A14,14 0 0 1 602,636 H78 A14,14 0 0 1 64,622 V532 A14,14 0 0 1 78,518 Z" />
+    
+  <g transform="translate(84, 538) scale(1.25)" fill="#C24236">
+    <path d="M12 1.67c.955 0 1.845 .467 2.39 1.247l.105 .16l8.114 13.548a2.914 2.914 0 0 1 -2.307 4.363l-.195 .008h-16.225a2.914 2.914 0 0 1 -2.582 -4.2l.099 -.185l8.11 -13.538a2.914 2.914 0 0 1 2.491 -1.403zm.01 13.33l-.127 .007a1 1 0 0 0 0 1.986l.117 .007l.127 -.007a1 1 0 0 0 0 -1.986l-.117 -.007zm-.01 -7a1 1 0 0 0 -.993 .883l-.007 .117v4l.007 .117a1 1 0 0 0 1.986 0l.007 -.117v-4l-.007 -.117a1 1 0 0 0 -.993 -.883z" />
+  </g>
+    <text x="124" y="560" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="19" font-weight="bold" fill="#C24236">注意</text>
+    <text x="84" y="592" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="18" fill="#7A3B34">退避予約への自動メールは送らず、事務が口頭で通知する運用。</text>
+    <text x="84" y="618" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="18" fill="#7A3B34">強い権限のため、乱用しない（確認ダイアログ必須）。</text>
+  </g>
+
+  <g id="mock-modal">
+    <path fill="#FFFFFF" stroke="#EFC9C3" stroke-width="1.5" filter="url(#cardSh10)" d="M680,180 H1200 A16,16 0 0 1 1216,196 V620 A16,16 0 0 1 1200,636 H680 A16,16 0 0 1 664,620 V196 A16,16 0 0 1 680,180 Z" />
+    <path d="M664,196 H1200 Q1216,196 1216,212 V232 H664 V196 Z M680,180 H1200 Q1216,180 1216,196 H664 Q664,180 680,180 Z" fill="#D45B4E" />
+    <path fill="#D45B4E" d="M680,180 H1200 A16,16 0 0 1 1216,196 V216 A16,16 0 0 1 1200,232 H680 A16,16 0 0 1 664,216 V196 A16,16 0 0 1 680,180 Z" />
+    <rect x="664" y="216" width="552" height="16" fill="#D45B4E" />
+    
+  <g transform="translate(684, 194)" fill="#FFFFFF">
+    <path d="M13 2l.018 .001l.016 .001l.083 .005l.011 .002h.011l.038 .009l.052 .008l.016 .006l.011 .001l.029 .011l.052 .014l.019 .009l.015 .004l.028 .014l.04 .017l.021 .012l.022 .01l.023 .015l.031 .017l.034 .024l.018 .011l.013 .012l.024 .017l.038 .034l.022 .017l.008 .01l.014 .012l.036 .041l.026 .027l.006 .009c.12 .147 .196 .322 .218 .513l.001 .012l.002 .041l.004 .064v6h5a1 1 0 0 1 .868 1.497l-.06 .091l-8 11c-.568 .783 -1.808 .38 -1.808 -.588v-6h-5a1 1 0 0 1 -.868 -1.497l.06 -.091l8 -11l.01 -.013l.018 -.024l.033 -.038l.018 -.022l.009 -.008l.013 -.014l.04 -.036l.028 -.026l.008 -.006a1 1 0 0 1 .402 -.199l.011 -.001l.027 -.005l.074 -.013l.011 -.001l.041 -.002z" />
+  </g>
+    <text x="716" y="214" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="20" font-weight="bold" fill="#FFFFFF">臨時枠 開示（強制追加）</text>
+
+    <path fill="#FBECEA" d="M698,252 H1182 A10,10 0 0 1 1192,262 V288 A10,10 0 0 1 1182,298 H698 A10,10 0 0 1 688,288 V262 A10,10 0 0 1 698,252 Z" />
+    
+  <g transform="translate(700, 264) scale(0.916667)" fill="#C24236">
+    <path d="M12 1.67c.955 0 1.845 .467 2.39 1.247l.105 .16l8.114 13.548a2.914 2.914 0 0 1 -2.307 4.363l-.195 .008h-16.225a2.914 2.914 0 0 1 -2.582 -4.2l.099 -.185l8.11 -13.538a2.914 2.914 0 0 1 2.491 -1.403zm.01 13.33l-.127 .007a1 1 0 0 0 0 1.986l.117 .007l.127 -.007a1 1 0 0 0 0 -1.986l-.117 -.007zm-.01 -7a1 1 0 0 0 -.993 .883l-.007 .117v4l.007 .117a1 1 0 0 0 1.986 0l.007 -.117v-4l-.007 -.117a1 1 0 0 0 -.993 -.883z" />
+  </g>
+    <text x="732" y="281" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="17" fill="#C24236">この操作は既存予約を上書きします</text>
+
+    <text x="688" y="332" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="16" fill="#8A979C">確保する枠</text>
+    <text x="688" y="360" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="19" font-weight="bold" fill="#1F2A2E">B区画　6/20（金）10:00–12:00　病院行事（視察）</text>
+
+    <text x="688" y="402" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="17" font-weight="bold" fill="#1F2A2E">退避される予約（2件）</text>
+    <path fill="#F2F7F6" d="M696,414 H1184 A8,8 0 0 1 1192,422 V448 A8,8 0 0 1 1184,456 H696 A8,8 0 0 1 688,448 V422 A8,8 0 0 1 696,414 Z" />
+    <path fill="#8A979C" d="M711,424 H781 A11,11 0 0 1 792,435 V435 A11,11 0 0 1 781,446 H711 A11,11 0 0 1 700,435 V435 A11,11 0 0 1 711,424 Z" /><text x="746" y="440" text-anchor="middle" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="16" fill="#FFFFFF">取消予定</text>
+    <text x="806" y="440" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="16" fill="#566268">B区画 10:00–11:00　佐藤（内科）</text>
+    <path fill="#F2F7F6" d="M696,462 H1184 A8,8 0 0 1 1192,470 V496 A8,8 0 0 1 1184,504 H696 A8,8 0 0 1 688,496 V470 A8,8 0 0 1 696,462 Z" />
+    <path fill="#8A979C" d="M711,472 H781 A11,11 0 0 1 792,483 V483 A11,11 0 0 1 781,494 H711 A11,11 0 0 1 700,483 V483 A11,11 0 0 1 711,472 Z" /><text x="746" y="488" text-anchor="middle" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="16" fill="#FFFFFF">取消予定</text>
+    <text x="806" y="488" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="16" fill="#566268">B区画 11:00–12:00　学生実習</text>
+
+    <path fill="#D45B4E" d="M700,536 H976 A12,12 0 0 1 988,548 V580 A12,12 0 0 1 976,592 H700 A12,12 0 0 1 688,580 V548 A12,12 0 0 1 700,536 Z" />
+    <text x="838" y="572" text-anchor="middle" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="20" font-weight="bold" fill="#FFFFFF">上書きして予約する</text>
+    <path fill="#FFFFFF" stroke="#DCE6E4" stroke-width="1.5" d="M1016,536 H1180 A12,12 0 0 1 1192,548 V580 A12,12 0 0 1 1180,592 H1016 A12,12 0 0 1 1004,580 V548 A12,12 0 0 1 1016,536 Z" />
+    <text x="1098" y="572" text-anchor="middle" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="20" fill="#566268">キャンセル</text>
+  </g>
+
+  <g id="footer">
+    <line x1="64" y1="672" x2="1216" y2="672" stroke="#EAF1EF" stroke-width="1" />
+    <text x="64" y="698" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="16" fill="#8A979C">スキルズラボ予約システム｜事務担当者向けガイド　※画面はイメージです</text>
+    <text x="1216" y="698" text-anchor="end" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="16" fill="#8A979C">10 / 20</text>
+  </g>
+</svg>

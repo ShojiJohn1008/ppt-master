@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <defs>
+    <filter id="cardSh13" x="-10%" y="-10%" width="120%" height="120%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="9" />
+      <feOffset dx="0" dy="5" result="off" />
+      <feFlood flood-color="#0B5D53" flood-opacity="0.10" result="c" />
+      <feComposite in="c" in2="off" operator="in" result="s" />
+      <feMerge><feMergeNode in="s" /><feMergeNode in="SourceGraphic" /></feMerge>
+    </filter>
+  </defs>
+
+  <g id="bg"><rect x="0" y="0" width="1280" height="720" fill="#FFFFFF" /></g>
+
+  <g id="header">
+    <path fill="#0E7A6E" d="M68,48 H72 A4,4 0 0 1 76,52 V90 A4,4 0 0 1 72,94 H68 A4,4 0 0 1 64,90 V52 A4,4 0 0 1 68,48 Z" />
+    <text x="92" y="86" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="40" font-weight="bold" fill="#1F2A2E">準備物品の確認</text>
+    <text x="94" y="126" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="24" fill="#566268">対象日の予約から<tspan fill="#0E7A6E" font-weight="bold">必要物品を自動集計</tspan>。準備がダッシュボードで完結。</text>
+    <path fill="#E08A2C" d="M1082,50 H1192 A24,24 0 0 1 1216,74 V74 A24,24 0 0 1 1192,98 H1082 A24,24 0 0 1 1058,74 V74 A24,24 0 0 1 1082,50 Z" />
+    <text x="1137" y="82" text-anchor="middle" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="24" font-weight="bold" fill="#FFFFFF">場面 F</text>
+  </g>
+
+  <g id="mock-items">
+    <path fill="#FFFFFF" stroke="#DCE6E4" stroke-width="1.5" filter="url(#cardSh13)" d="M80,176 H744 A16,16 0 0 1 760,192 V620 A16,16 0 0 1 744,636 H80 A16,16 0 0 1 64,620 V192 A16,16 0 0 1 80,176 Z" />
+    <path d="M64,192 H744 Q760,192 760,208 V228 H64 V192 Z M80,176 H744 Q760,176 760,192 H64 Q64,176 80,176 Z" fill="#0E7A6E" />
+    <path fill="#0E7A6E" d="M80,176 H744 A16,16 0 0 1 760,192 V212 A16,16 0 0 1 744,228 H80 A16,16 0 0 1 64,212 V192 A16,16 0 0 1 80,176 Z" />
+    <rect x="64" y="212" width="696" height="16" fill="#0E7A6E" />
+    
+  <g transform="translate(84, 190)" fill="#FFFFFF">
+    <path d="M15.949 3.684l1.104 3.316h1.947a3 3 0 0 1 2.962 3.477l-1.252 7.131a4 4 0 0 1 -3.954 3.392h-9.512a3.994 3.994 0 0 1 -3.95 -3.371l-1.258 -7.173a3 3 0 0 1 2.964 -3.456h1.945l1.105 -3.316a1 1 0 0 1 1.898 .632l-.895 2.684h5.893l-.895 -2.684a1 1 0 1 1 1.898 -.632m-3.949 7.316a3 3 0 0 0 -2.995 2.824l-.005 .176a3 3 0 1 0 3 -3" />
+  </g>
+    <text x="116" y="210" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="20" font-weight="bold" fill="#FFFFFF">準備物品リスト ― 6/18（木）自動集計</text>
+
+    <path fill="#F2F7F6" d="M98,256 H726 A10,10 0 0 1 736,266 V294 A10,10 0 0 1 726,304 H98 A10,10 0 0 1 88,294 V266 A10,10 0 0 1 98,256 Z" />
+    <path fill="#2E9E6B" d="M109,270 H121 A5,5 0 0 1 126,275 V287 A5,5 0 0 1 121,292 H109 A5,5 0 0 1 104,287 V275 A5,5 0 0 1 109,270 Z" />
+  <g transform="translate(105, 271) scale(0.833333)" fill="#FFFFFF">
+    <path d="M17 3.34a10 10 0 1 1 -14.995 8.984l-.005 -.324l.005 -.324a10 10 0 0 1 14.995 -8.336zm-1.293 5.953a1 1 0 0 0 -1.32 -.083l-.094 .083l-3.293 3.292l-1.293 -1.292l-.094 -.083a1 1 0 0 0 -1.403 1.403l.083 .094l2 2l.094 .083a1 1 0 0 0 1.226 0l.094 -.083l4 -4l.083 -.094a1 1 0 0 0 -.083 -1.32z" />
+  </g>
+    <text x="140" y="286" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="19" fill="#1F2A2E">縫合セット</text>
+    <path fill="#0E7A6E" d="M676,268 H716 A8,8 0 0 1 724,276 V288 A8,8 0 0 1 716,296 H676 A8,8 0 0 1 668,288 V276 A8,8 0 0 1 676,268 Z" /><text x="696" y="288" text-anchor="middle" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="18" font-weight="bold" fill="#FFFFFF">×1</text>
+    <path fill="#F2F7F6" d="M98,312 H726 A10,10 0 0 1 736,322 V350 A10,10 0 0 1 726,360 H98 A10,10 0 0 1 88,350 V322 A10,10 0 0 1 98,312 Z" />
+    <path fill="#2E9E6B" d="M109,326 H121 A5,5 0 0 1 126,331 V343 A5,5 0 0 1 121,348 H109 A5,5 0 0 1 104,343 V331 A5,5 0 0 1 109,326 Z" />
+  <g transform="translate(105, 327) scale(0.833333)" fill="#FFFFFF">
+    <path d="M17 3.34a10 10 0 1 1 -14.995 8.984l-.005 -.324l.005 -.324a10 10 0 0 1 14.995 -8.336zm-1.293 5.953a1 1 0 0 0 -1.32 -.083l-.094 .083l-3.293 3.292l-1.293 -1.292l-.094 -.083a1 1 0 0 0 -1.403 1.403l.083 .094l2 2l.094 .083a1 1 0 0 0 1.226 0l.094 -.083l4 -4l.083 -.094a1 1 0 0 0 -.083 -1.32z" />
+  </g>
+    <text x="140" y="342" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="19" fill="#1F2A2E">持針器</text>
+    <path fill="#0E7A6E" d="M676,324 H716 A8,8 0 0 1 724,332 V344 A8,8 0 0 1 716,352 H676 A8,8 0 0 1 668,344 V332 A8,8 0 0 1 676,324 Z" /><text x="696" y="344" text-anchor="middle" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="18" font-weight="bold" fill="#FFFFFF">×2</text>
+    <path fill="#F2F7F6" d="M98,368 H726 A10,10 0 0 1 736,378 V406 A10,10 0 0 1 726,416 H98 A10,10 0 0 1 88,406 V378 A10,10 0 0 1 98,368 Z" />
+    <path fill="#FFFFFF" stroke="#8A979C" stroke-width="1.5" d="M109,382 H121 A5,5 0 0 1 126,387 V399 A5,5 0 0 1 121,404 H109 A5,5 0 0 1 104,399 V387 A5,5 0 0 1 109,382 Z" />
+    <text x="140" y="398" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="19" fill="#1F2A2E">ガーゼ</text>
+    <path fill="#0E7A6E" d="M676,380 H716 A8,8 0 0 1 724,388 V400 A8,8 0 0 1 716,408 H676 A8,8 0 0 1 668,400 V388 A8,8 0 0 1 676,380 Z" /><text x="696" y="400" text-anchor="middle" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="18" font-weight="bold" fill="#FFFFFF">×3</text>
+    <path fill="#F2F7F6" d="M98,424 H726 A10,10 0 0 1 736,434 V462 A10,10 0 0 1 726,472 H98 A10,10 0 0 1 88,462 V434 A10,10 0 0 1 98,424 Z" />
+    <path fill="#FFFFFF" stroke="#8A979C" stroke-width="1.5" d="M109,438 H121 A5,5 0 0 1 126,443 V455 A5,5 0 0 1 121,460 H109 A5,5 0 0 1 104,455 V443 A5,5 0 0 1 109,438 Z" />
+    <text x="140" y="454" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="19" fill="#1F2A2E">BLSマネキン</text>
+    <path fill="#0E7A6E" d="M676,436 H716 A8,8 0 0 1 724,444 V456 A8,8 0 0 1 716,464 H676 A8,8 0 0 1 668,456 V444 A8,8 0 0 1 676,436 Z" /><text x="696" y="456" text-anchor="middle" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="18" font-weight="bold" fill="#FFFFFF">×2</text>
+    <path fill="#F2F7F6" d="M98,480 H726 A10,10 0 0 1 736,490 V518 A10,10 0 0 1 726,528 H98 A10,10 0 0 1 88,518 V490 A10,10 0 0 1 98,480 Z" />
+    <path fill="#FFFFFF" stroke="#8A979C" stroke-width="1.5" d="M109,494 H121 A5,5 0 0 1 126,499 V511 A5,5 0 0 1 121,516 H109 A5,5 0 0 1 104,511 V499 A5,5 0 0 1 109,494 Z" />
+    <text x="140" y="510" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="19" fill="#1F2A2E">AEDトレーナー</text>
+    <path fill="#0E7A6E" d="M676,492 H716 A8,8 0 0 1 724,500 V512 A8,8 0 0 1 716,520 H676 A8,8 0 0 1 668,512 V500 A8,8 0 0 1 676,492 Z" /><text x="696" y="512" text-anchor="middle" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="18" font-weight="bold" fill="#FFFFFF">×1</text>
+    
+  <g transform="translate(88, 556)" fill="#8A979C">
+    <path d="M12 2c5.523 0 10 4.477 10 10a10 10 0 0 1 -19.995 .324l-.005 -.324l.004 -.28c.148 -5.393 4.566 -9.72 9.996 -9.72zm0 9h-1l-.117 .007a1 1 0 0 0 0 1.986l.117 .007v3l.007 .117a1 1 0 0 0 .876 .876l.117 .007h1l.117 -.007a1 1 0 0 0 .876 -.876l.007 -.117l-.007 -.117a1 1 0 0 0 -.764 -.857l-.112 -.02l-.117 -.006v-3l-.007 -.117a1 1 0 0 0 -.876 -.876l-.117 -.007zm.01 -3l-.127 .007a1 1 0 0 0 0 1.986l.117 .007l.127 -.007a1 1 0 0 0 0 -1.986l-.117 -.007z" />
+  </g>
+    <text x="122" y="574" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="18" fill="#8A979C">予約から品目×数量を自動集計。チェックで準備済みを管理できます。</text>
+  </g>
+
+  <g id="set-suture">
+    <path fill="#F2F7F6" d="M802,176 H1202 A14,14 0 0 1 1216,190 V306 A14,14 0 0 1 1202,320 H802 A14,14 0 0 1 788,306 V190 A14,14 0 0 1 802,176 Z" />
+    
+  <g transform="translate(808, 196) scale(1.08333)" fill="#E08A2C">
+    <path d="M11 2l-.15 .005a2 2 0 0 0 -1.85 1.995v2.803l-2.428 -1.401a2 2 0 0 0 -2.732 .732l-1 1.732l-.073 .138a2 2 0 0 0 .805 2.594l2.427 1.402l-2.427 1.402a2 2 0 0 0 -.732 2.732l1 1.732l.083 .132a2 2 0 0 0 2.649 .6l2.428 -1.402v2.804a2 2 0 0 0 2 2h2l.15 -.005a2 2 0 0 0 1.85 -1.995v-2.804l2.428 1.403a2 2 0 0 0 2.732 -.732l1 -1.732l.073 -.138a2 2 0 0 0 -.805 -2.594l-2.428 -1.403l2.428 -1.402a2 2 0 0 0 .732 -2.732l-1 -1.732l-.083 -.132a2 2 0 0 0 -2.649 -.6l-2.428 1.4v-2.802a2 2 0 0 0 -2 -2h-2z" />
+  </g>
+    <text x="844" y="216" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="22" font-weight="bold" fill="#0B5D53">縫合練習セット</text>
+    <text x="808" y="252" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="18" fill="#566268">縫合練習台・縫合糸・持針器</text>
+    <text x="808" y="280" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="18" fill="#566268">鑷子・剪刀・ガーゼ・手袋</text>
+  </g>
+  <g id="set-lap">
+    <path fill="#F2F7F6" d="M802,336 H1202 A14,14 0 0 1 1216,350 V466 A14,14 0 0 1 1202,480 H802 A14,14 0 0 1 788,466 V350 A14,14 0 0 1 802,336 Z" />
+    
+  <g transform="translate(808, 356) scale(1.08333)" fill="#E08A2C">
+    <path d="M11 2l-.15 .005a2 2 0 0 0 -1.85 1.995v2.803l-2.428 -1.401a2 2 0 0 0 -2.732 .732l-1 1.732l-.073 .138a2 2 0 0 0 .805 2.594l2.427 1.402l-2.427 1.402a2 2 0 0 0 -.732 2.732l1 1.732l.083 .132a2 2 0 0 0 2.649 .6l2.428 -1.402v2.804a2 2 0 0 0 2 2h2l.15 -.005a2 2 0 0 0 1.85 -1.995v-2.804l2.428 1.403a2 2 0 0 0 2.732 -.732l1 -1.732l.073 -.138a2 2 0 0 0 -.805 -2.594l-2.428 -1.403l2.428 -1.402a2 2 0 0 0 .732 -2.732l-1 -1.732l-.083 -.132a2 2 0 0 0 -2.649 -.6l-2.428 1.4v-2.802a2 2 0 0 0 -2 -2h-2z" />
+  </g>
+    <text x="844" y="376" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="22" font-weight="bold" fill="#0B5D53">腹腔鏡練習セット</text>
+    <text x="808" y="412" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="18" fill="#566268">トレーニングボックス・カメラ</text>
+    <text x="808" y="440" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="18" fill="#566268">モニター・鉗子・光源</text>
+  </g>
+  <g id="set-bls">
+    <path fill="#F2F7F6" d="M802,496 H1202 A14,14 0 0 1 1216,510 V622 A14,14 0 0 1 1202,636 H802 A14,14 0 0 1 788,622 V510 A14,14 0 0 1 802,496 Z" />
+    
+  <g transform="translate(808, 516) scale(1.08333)" fill="#E08A2C">
+    <path d="M11 2l-.15 .005a2 2 0 0 0 -1.85 1.995v2.803l-2.428 -1.401a2 2 0 0 0 -2.732 .732l-1 1.732l-.073 .138a2 2 0 0 0 .805 2.594l2.427 1.402l-2.427 1.402a2 2 0 0 0 -.732 2.732l1 1.732l.083 .132a2 2 0 0 0 2.649 .6l2.428 -1.402v2.804a2 2 0 0 0 2 2h2l.15 -.005a2 2 0 0 0 1.85 -1.995v-2.804l2.428 1.403a2 2 0 0 0 2.732 -.732l1 -1.732l.073 -.138a2 2 0 0 0 -.805 -2.594l-2.428 -1.403l2.428 -1.402a2 2 0 0 0 .732 -2.732l-1 -1.732l-.083 -.132a2 2 0 0 0 -2.649 -.6l-2.428 1.4v-2.802a2 2 0 0 0 -2 -2h-2z" />
+  </g>
+    <text x="844" y="536" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="22" font-weight="bold" fill="#0B5D53">BLS研修セット</text>
+    <text x="808" y="572" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="18" fill="#566268">BLSマネキン・AEDトレーナー</text>
+    <text x="808" y="600" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="18" fill="#566268">BVM・タイマー・手袋・マット</text>
+  </g>
+
+  <g id="footer">
+    <line x1="64" y1="672" x2="1216" y2="672" stroke="#EAF1EF" stroke-width="1" />
+    <text x="64" y="698" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="16" fill="#8A979C">スキルズラボ予約システム｜事務担当者向けガイド　※画面はイメージです</text>
+    <text x="1216" y="698" text-anchor="end" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="16" fill="#8A979C">13 / 20</text>
+  </g>
+</svg>

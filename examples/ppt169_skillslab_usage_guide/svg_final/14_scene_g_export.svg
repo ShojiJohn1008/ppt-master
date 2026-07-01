@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <g id="bg"><rect x="0" y="0" width="1280" height="720" fill="#FFFFFF" /></g>
+
+  <g id="header">
+    <path fill="#0E7A6E" d="M68,48 H72 A4,4 0 0 1 76,52 V90 A4,4 0 0 1 72,94 H68 A4,4 0 0 1 64,90 V52 A4,4 0 0 1 68,48 Z" />
+    <text x="92" y="86" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="40" font-weight="bold" fill="#1F2A2E">エクスポートと変更履歴</text>
+    <text x="94" y="126" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="24" fill="#566268">実績集計は<tspan fill="#0E7A6E" font-weight="bold">ワンクリックでエクスポート</tspan>。変更は<tspan fill="#0E7A6E" font-weight="bold">操作ログ</tspan>に残ります。</text>
+    <path fill="#E08A2C" d="M1082,50 H1192 A24,24 0 0 1 1216,74 V74 A24,24 0 0 1 1192,98 H1082 A24,24 0 0 1 1058,74 V74 A24,24 0 0 1 1082,50 Z" />
+    <text x="1137" y="82" text-anchor="middle" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="24" font-weight="bold" fill="#FFFFFF">場面 G</text>
+  </g>
+
+  <g id="card-export">
+    <path fill="#F2F7F6" d="M80,176 H600 A16,16 0 0 1 616,192 V620 A16,16 0 0 1 600,636 H80 A16,16 0 0 1 64,620 V192 A16,16 0 0 1 80,176 Z" />
+    <circle cx="104" cy="222" r="24" fill="#0E7A6E" />
+  <g transform="translate(90, 208) scale(1.16667)" fill="#FFFFFF">
+    <path d="M20 16a1 1 0 0 1 1 1v2a3 3 0 0 1 -3 3h-12a3 3 0 0 1 -3 -3v-2a1 1 0 0 1 2 0v2a1 1 0 0 0 1 1h12a1 1 0 0 0 1 -1v-2a1 1 0 0 1 1 -1m-8 -13a1 1 0 0 1 1 1v9.585l3.293 -3.292a1 1 0 0 1 1.414 1.414l-5 5a1 1 0 0 1 -.09 .08l.09 -.08a1 1 0 0 1 -.674 .292l-.033 .001h-.032l-.054 -.004l.086 .004a1 1 0 0 1 -.617 -.213a1 1 0 0 1 -.09 -.08l-5 -5a1 1 0 0 1 1.414 -1.414l3.293 3.292v-9.585a1 1 0 0 1 1 -1" />
+  </g>
+    <text x="140" y="232" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="28" font-weight="bold" fill="#0B5D53">データエクスポート</text>
+    <text x="88" y="278" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="19" fill="#566268">人数・日時・品目を <tspan font-weight="bold" fill="#1F2A2E">SkillLab Exports</tspan> へ出力。</text>
+    <text x="88" y="306" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="19" fill="#566268">実績集計・報告にそのまま使えます。</text>
+
+    <path fill="#FFFFFF" stroke="#DCE6E4" stroke-width="1.2" d="M100,330 H580 A12,12 0 0 1 592,342 V498 A12,12 0 0 1 580,510 H100 A12,12 0 0 1 88,498 V342 A12,12 0 0 1 100,330 Z" />
+    <path fill="#E7F1EE" d="M100,330 H580 A12,12 0 0 1 592,342 V358 A12,12 0 0 1 580,370 H100 A12,12 0 0 1 88,358 V342 A12,12 0 0 1 100,330 Z" /><rect x="88" y="350" width="504" height="20" fill="#E7F1EE" />
+    <text x="120" y="356" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="16" font-weight="bold" fill="#0B5D53">利用日</text>
+    <text x="268" y="356" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="16" font-weight="bold" fill="#0B5D53">区画</text>
+    <text x="372" y="356" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="16" font-weight="bold" fill="#0B5D53">人数</text>
+    <text x="470" y="356" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="16" font-weight="bold" fill="#0B5D53">物品</text>
+    <line x1="248" y1="330" x2="248" y2="510" stroke="#EAF1EF" stroke-width="1" /><line x1="352" y1="330" x2="352" y2="510" stroke="#EAF1EF" stroke-width="1" /><line x1="450" y1="330" x2="450" y2="510" stroke="#EAF1EF" stroke-width="1" />
+    <text x="104" y="398" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="16" fill="#1F2A2E">6/18 09:00</text>
+    <text x="272" y="398" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="16" fill="#1F2A2E">A</text>
+    <text x="376" y="398" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="16" fill="#1F2A2E">5名</text>
+    <text x="470" y="398" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="16" fill="#1F2A2E">縫合ｾｯﾄ</text>
+    <line x1="88" y1="418" x2="592" y2="418" stroke="#EAF1EF" stroke-width="1" />
+    <text x="104" y="450" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="16" fill="#1F2A2E">6/18 14:00</text>
+    <text x="272" y="450" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="16" fill="#1F2A2E">B</text>
+    <text x="376" y="450" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="16" fill="#1F2A2E">8名</text>
+    <text x="470" y="450" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="16" fill="#1F2A2E">BLS一式</text>
+    <line x1="88" y1="470" x2="592" y2="470" stroke="#EAF1EF" stroke-width="1" />
+    <text x="104" y="498" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="16" fill="#8A979C">…</text>
+    <path fill="#0E7A6E" d="M404,536 H580 A12,12 0 0 1 592,548 V576 A12,12 0 0 1 580,588 H404 A12,12 0 0 1 392,576 V548 A12,12 0 0 1 404,536 Z" />
+    
+  <g transform="translate(426, 550)" fill="#FFFFFF">
+    <path d="M20 16a1 1 0 0 1 1 1v2a3 3 0 0 1 -3 3h-12a3 3 0 0 1 -3 -3v-2a1 1 0 0 1 2 0v2a1 1 0 0 0 1 1h12a1 1 0 0 0 1 -1v-2a1 1 0 0 1 1 -1m-8 -13a1 1 0 0 1 1 1v9.585l3.293 -3.292a1 1 0 0 1 1.414 1.414l-5 5a1 1 0 0 1 -.09 .08l.09 -.08a1 1 0 0 1 -.674 .292l-.033 .001h-.032l-.054 -.004l.086 .004a1 1 0 0 1 -.617 -.213a1 1 0 0 1 -.09 -.08l-5 -5a1 1 0 0 1 1.414 -1.414l3.293 3.292v-9.585a1 1 0 0 1 1 -1" />
+  </g>
+    <text x="510" y="569" text-anchor="middle" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="20" font-weight="bold" fill="#FFFFFF">エクスポート</text>
+  </g>
+
+  <g id="card-log">
+    <path fill="#F2F7F6" d="M680,176 H1200 A16,16 0 0 1 1216,192 V620 A16,16 0 0 1 1200,636 H680 A16,16 0 0 1 664,620 V192 A16,16 0 0 1 680,176 Z" />
+    <circle cx="704" cy="222" r="24" fill="#2F6FB0" />
+  <g transform="translate(690, 208) scale(1.16667)" fill="#FFFFFF">
+    <path d="M18 4h-6a3 3 0 0 0 -3 3v10a3 3 0 0 0 3 3h6a3 3 0 0 0 3 -3v-10a3 3 0 0 0 -3 -3z" />
+    <path d="M7 6a1 1 0 0 1 .993 .883l.007 .117v10a1 1 0 0 1 -1.993 .117l-.007 -.117v-10a1 1 0 0 1 1 -1z" />
+    <path d="M4 7a1 1 0 0 1 .993 .883l.007 .117v8a1 1 0 0 1 -1.993 .117l-.007 -.117v-8a1 1 0 0 1 1 -1z" />
+  </g>
+    <text x="740" y="232" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="28" font-weight="bold" fill="#1F4E79">操作ログ（監査）</text>
+    <text x="688" y="278" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="19" fill="#566268">誰が・いつ・何を変更/削除したかを記録します。</text>
+
+    <path fill="#FFFFFF" d="M698,300 H1182 A10,10 0 0 1 1192,310 V342 A10,10 0 0 1 1182,352 H698 A10,10 0 0 1 688,342 V310 A10,10 0 0 1 698,300 Z" />
+    <path fill="#2E9E6B" d="M716,314 H788 A12,12 0 0 1 800,326 V326 A12,12 0 0 1 788,338 H716 A12,12 0 0 1 704,326 V326 A12,12 0 0 1 716,314 Z" /><text x="752" y="331" text-anchor="middle" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="16" fill="#FFFFFF">承認</text>
+    <text x="814" y="323" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="16" fill="#1F2A2E">#1042 → 承認済　事務A</text>
+    <text x="1176" y="343" text-anchor="end" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="16" fill="#8A979C">6/17 10:22</text>
+    <path fill="#FFFFFF" d="M698,360 H1182 A10,10 0 0 1 1192,370 V402 A10,10 0 0 1 1182,412 H698 A10,10 0 0 1 688,402 V370 A10,10 0 0 1 698,360 Z" />
+    <path fill="#D45B4E" d="M716,374 H788 A12,12 0 0 1 800,386 V386 A12,12 0 0 1 788,398 H716 A12,12 0 0 1 704,386 V386 A12,12 0 0 1 716,374 Z" /><text x="752" y="391" text-anchor="middle" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="16" fill="#FFFFFF">強制入力</text>
+    <text x="814" y="383" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="16" fill="#1F2A2E">B区画 上書き（2件退避）　事務B</text>
+    <text x="1176" y="403" text-anchor="end" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="16" fill="#8A979C">6/18 08:05</text>
+    <path fill="#FFFFFF" d="M698,420 H1182 A10,10 0 0 1 1192,430 V462 A10,10 0 0 1 1182,472 H698 A10,10 0 0 1 688,462 V430 A10,10 0 0 1 698,420 Z" />
+    <path fill="#8A979C" d="M716,434 H788 A12,12 0 0 1 800,446 V446 A12,12 0 0 1 788,458 H716 A12,12 0 0 1 704,446 V446 A12,12 0 0 1 716,434 Z" /><text x="752" y="451" text-anchor="middle" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="16" fill="#FFFFFF">削除</text>
+    <text x="814" y="443" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="16" fill="#1F2A2E">予約 #0991 を取消　事務A</text>
+    <text x="1176" y="463" text-anchor="end" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="16" fill="#8A979C">6/16 15:40</text>
+    <path fill="#FFFFFF" d="M698,480 H1182 A10,10 0 0 1 1192,490 V522 A10,10 0 0 1 1182,532 H698 A10,10 0 0 1 688,522 V490 A10,10 0 0 1 698,480 Z" />
+    <path fill="#2F6FB0" d="M716,494 H788 A12,12 0 0 1 800,506 V506 A12,12 0 0 1 788,518 H716 A12,12 0 0 1 704,506 V506 A12,12 0 0 1 716,494 Z" /><text x="752" y="511" text-anchor="middle" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="16" fill="#FFFFFF">代理入力</text>
+    <text x="814" y="503" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="16" fill="#1F2A2E">クリクラ 20件を登録　事務B</text>
+    <text x="1176" y="523" text-anchor="end" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="16" fill="#8A979C">6/15 09:10</text>
+
+    
+  <g transform="translate(688, 560)" fill="#8A979C">
+    <path d="M12 2a5 5 0 1 1 -5 5l.005 -.217a5 5 0 0 1 4.995 -4.783z" />
+    <path d="M14 14a5 5 0 0 1 5 5v1a2 2 0 0 1 -2 2h-10a2 2 0 0 1 -2 -2v-1a5 5 0 0 1 5 -5h4z" />
+  </g>
+    <text x="722" y="578" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="18" fill="#566268">複数人での入力・操作にも対応しています。</text>
+  </g>
+
+  <g id="footer">
+    <line x1="64" y1="672" x2="1216" y2="672" stroke="#EAF1EF" stroke-width="1" />
+    <text x="64" y="698" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="16" fill="#8A979C">スキルズラボ予約システム｜事務担当者向けガイド　※画面はイメージです</text>
+    <text x="1216" y="698" text-anchor="end" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="16" fill="#8A979C">14 / 20</text>
+  </g>
+</svg>

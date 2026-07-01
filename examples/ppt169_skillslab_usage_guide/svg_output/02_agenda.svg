@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <g id="bg">
+    <rect x="0" y="0" width="1280" height="720" fill="#FFFFFF"/>
+    <rect x="0" y="0" width="1280" height="720" fill="#FFFFFF"/>
+  </g>
+
+  <g id="header">
+    <rect x="64" y="60" width="12" height="50" rx="4" fill="#0E7A6E"/>
+    <text x="92" y="102" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="40" font-weight="bold" fill="#1F2A2E">このガイドで分かること</text>
+    <text x="94" y="150" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="26" fill="#0E7A6E">「機能一覧」ではなく<tspan fill="#1F2A2E" font-weight="bold">「あなたの業務の場面ごと」</tspan>に、何をどう操作するかが分かります。</text>
+  </g>
+
+  <g id="part-1">
+    <rect x="64" y="196" width="1152" height="102" rx="14" fill="#F2F7F6"/>
+    <circle cx="126" cy="247" r="34" fill="#0E7A6E"/>
+    <text x="126" y="258" text-anchor="middle" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="30" font-weight="bold" fill="#FFFFFF">1</text>
+    <text x="184" y="242" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="28" font-weight="bold" fill="#1F2A2E"><tspan fill="#0E7A6E">PART 1</tspan>　導入 ― このシステムとは</text>
+    <text x="184" y="278" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="18" fill="#566268">なぜ導入するのか（紙→Excelのムダ削減）／申請→承認→カレンダー反映の全体の流れ</text>
+    <use data-icon="tabler-filled/info-circle" x="1150" y="223" width="46" height="46" fill="#0E7A6E"/>
+  </g>
+
+  <g id="part-2">
+    <rect x="64" y="308" width="1152" height="102" rx="14" fill="#F2F7F6"/>
+    <circle cx="126" cy="359" r="34" fill="#0E7A6E"/>
+    <text x="126" y="370" text-anchor="middle" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="30" font-weight="bold" fill="#FFFFFF">2</text>
+    <text x="184" y="354" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="28" font-weight="bold" fill="#1F2A2E"><tspan fill="#0E7A6E">PART 2</tspan>　機能の全体像</text>
+    <text x="184" y="390" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="18" fill="#566268">利用者向け／事務向け／共通基盤の機能マップと、事務ダッシュボードの見方</text>
+    <use data-icon="tabler-filled/dashboard" x="1150" y="335" width="46" height="46" fill="#0E7A6E"/>
+  </g>
+
+  <g id="part-3">
+    <rect x="64" y="420" width="1152" height="102" rx="14" fill="#E7F1EE"/>
+    <circle cx="126" cy="471" r="34" fill="#0E7A6E"/>
+    <text x="126" y="482" text-anchor="middle" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="30" font-weight="bold" fill="#FFFFFF">3</text>
+    <text x="184" y="466" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="28" font-weight="bold" fill="#1F2A2E"><tspan fill="#0E7A6E">PART 3</tspan>　使用場面別ガイド　<tspan fill="#E08A2C" font-size="20">★本編</tspan></text>
+    <text x="184" y="502" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="18" fill="#566268">承認／代理入力／臨時枠／複数予約／入室コード／物品準備／エクスポート ― 場面ごとに解説</text>
+    <use data-icon="tabler-filled/list-check" x="1150" y="447" width="46" height="46" fill="#0E7A6E"/>
+  </g>
+
+  <g id="part-4">
+    <rect x="64" y="532" width="1152" height="102" rx="14" fill="#F2F7F6"/>
+    <circle cx="126" cy="583" r="34" fill="#0E7A6E"/>
+    <text x="126" y="594" text-anchor="middle" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="30" font-weight="bold" fill="#FFFFFF">4</text>
+    <text x="184" y="578" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="28" font-weight="bold" fill="#1F2A2E"><tspan fill="#0E7A6E">PART 4</tspan>　仕組みと運用</text>
+    <text x="184" y="614" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="18" fill="#566268">重複が起きない仕組み／ステータスの見方／予約の優先順位／運用ルール／FAQ</text>
+    <use data-icon="tabler-filled/settings" x="1150" y="559" width="46" height="46" fill="#0E7A6E"/>
+  </g>
+
+  <g id="footer">
+    <line x1="64" y1="672" x2="1216" y2="672" stroke="#EAF1EF" stroke-width="1"/>
+    <text x="64" y="698" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="16" fill="#8A979C">スキルズラボ予約システム｜事務担当者向けガイド</text>
+    <text x="1216" y="698" text-anchor="end" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="16" fill="#8A979C">02 / 20</text>
+  </g>
+</svg>

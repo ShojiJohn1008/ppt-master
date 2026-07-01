@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <defs>
+    <filter id="cardSh" x="-10%" y="-10%" width="120%" height="120%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="9"/>
+      <feOffset dx="0" dy="5" result="off"/>
+      <feFlood flood-color="#0B5D53" flood-opacity="0.10" result="c"/>
+      <feComposite in="c" in2="off" operator="in" result="s"/>
+      <feMerge><feMergeNode in="s"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <g id="bg"><rect x="0" y="0" width="1280" height="720" fill="#FFFFFF"/></g>
+
+  <g id="header">
+    <rect x="64" y="48" width="12" height="46" rx="4" fill="#0E7A6E"/>
+    <text x="92" y="86" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="40" font-weight="bold" fill="#1F2A2E">スポット利用の承認</text>
+    <text x="94" y="126" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="24" fill="#566268">最も多い日常業務。届いた<tspan fill="#E0A72E" font-weight="bold">「保留中」</tspan>を確認して、<tspan fill="#0E7A6E" font-weight="bold">承認か差戻し</tspan>を押すだけ。</text>
+    <rect x="1058" y="50" width="158" height="48" rx="24" fill="#0E7A6E"/>
+    <text x="1137" y="82" text-anchor="middle" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="24" font-weight="bold" fill="#FFFFFF">場面 A</text>
+  </g>
+
+  <g id="steps">
+    <line x1="98" y1="212" x2="98" y2="452" stroke="#C6E0D8" stroke-width="3"/>
+    <circle cx="98" cy="216" r="26" fill="#0E7A6E"/><text x="98" y="225" text-anchor="middle" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="24" font-weight="bold" fill="#FFFFFF">1</text>
+    <text x="142" y="210" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="26" font-weight="bold" fill="#1F2A2E">承認待ちを開く</text>
+    <text x="142" y="242" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="19" fill="#566268">ダッシュボードの「承認待ち」一覧を確認</text>
+    <circle cx="98" cy="330" r="26" fill="#0E7A6E"/><text x="98" y="339" text-anchor="middle" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="24" font-weight="bold" fill="#FFFFFF">2</text>
+    <text x="142" y="324" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="26" font-weight="bold" fill="#1F2A2E">内容を確認</text>
+    <text x="142" y="356" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="19" fill="#566268">区画・日時・人数・目的・物品をチェック</text>
+    <circle cx="98" cy="444" r="26" fill="#0E7A6E"/><text x="98" y="453" text-anchor="middle" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="24" font-weight="bold" fill="#FFFFFF">3</text>
+    <text x="142" y="438" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="26" font-weight="bold" fill="#1F2A2E">承認 または 差戻し</text>
+    <text x="142" y="470" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="19" fill="#566268">承認 → カレンダー自動反映＋承認メール</text>
+  </g>
+
+  <g id="note-box">
+    <rect x="64" y="516" width="552" height="120" rx="14" fill="#F2F7F6"/>
+    <use data-icon="tabler-filled/info-circle" x="84" y="536" width="30" height="30" fill="#0E7A6E"/>
+    <text x="124" y="558" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="19" font-weight="bold" fill="#0B5D53">運用のポイント</text>
+    <text x="84" y="592" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="18" fill="#566268">スポット利用は紙・電話・口頭を廃止し、原則100%アプリ申請へ。</text>
+    <text x="84" y="618" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="18" fill="#566268">承認は毎週月曜のスタッフMTGのリズムでも運用できます。</text>
+  </g>
+
+  <g id="mock">
+    <rect x="664" y="180" width="552" height="456" rx="16" fill="#FFFFFF" stroke="#DCE6E4" stroke-width="1.5" filter="url(#cardSh)"/>
+    <path d="M664,196 H1200 Q1216,196 1216,212 V232 H664 V196 Z M680,180 H1200 Q1216,180 1216,196 H664 Q664,180 680,180 Z" fill="#0E7A6E"/>
+    <rect x="664" y="180" width="552" height="52" rx="16" fill="#0E7A6E"/>
+    <rect x="664" y="216" width="552" height="16" fill="#0E7A6E"/>
+    <use data-icon="tabler-filled/clipboard-check" x="684" y="194" width="24" height="24" fill="#FFFFFF"/>
+    <text x="716" y="214" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="20" font-weight="bold" fill="#FFFFFF">予約申請 #1042</text>
+    <rect x="1092" y="192" width="104" height="30" rx="15" fill="#E0A72E"/><text x="1144" y="212" text-anchor="middle" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF">保留中</text>
+
+    <text x="688" y="282" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="18" fill="#8A979C">申請者</text>
+    <text x="860" y="282" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="18" fill="#1F2A2E">田中 太郎（外科・医師）</text>
+    <line x1="688" y1="298" x2="1192" y2="298" stroke="#EAF1EF" stroke-width="1"/>
+    <text x="688" y="330" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="18" fill="#8A979C">区画</text>
+    <text x="860" y="330" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="18" font-weight="bold" fill="#1F2A2E">A区画</text>
+    <line x1="688" y1="346" x2="1192" y2="346" stroke="#EAF1EF" stroke-width="1"/>
+    <text x="688" y="378" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="18" fill="#8A979C">日時</text>
+    <text x="860" y="378" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="18" font-weight="bold" fill="#1F2A2E">6/18（木）09:00–12:00</text>
+    <line x1="688" y1="394" x2="1192" y2="394" stroke="#EAF1EF" stroke-width="1"/>
+    <text x="688" y="426" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="18" fill="#8A979C">人数</text>
+    <text x="860" y="426" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="18" fill="#1F2A2E">医師2・研修医3</text>
+    <line x1="688" y1="442" x2="1192" y2="442" stroke="#EAF1EF" stroke-width="1"/>
+    <text x="688" y="474" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="18" fill="#8A979C">目的</text>
+    <text x="860" y="474" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="18" fill="#1F2A2E">縫合トレーニング</text>
+
+    <rect x="688" y="516" width="240" height="60" rx="12" fill="#2E9E6B"/>
+    <use data-icon="tabler-filled/circle-check" x="742" y="532" width="28" height="28" fill="#FFFFFF"/>
+    <text x="826" y="554" text-anchor="middle" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="24" font-weight="bold" fill="#FFFFFF">承認</text>
+    <rect x="944" y="516" width="248" height="60" rx="12" fill="#FFFFFF" stroke="#D45B4E" stroke-width="2"/>
+    <use data-icon="tabler-filled/circle-x" x="998" y="532" width="28" height="28" fill="#D45B4E"/>
+    <text x="1088" y="554" text-anchor="middle" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="24" font-weight="bold" fill="#D45B4E">差戻し</text>
+    <text x="940" y="608" text-anchor="middle" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="16" fill="#8A979C">承認すると Google カレンダーへ自動登録され、申請者へ承認メールが届きます</text>
+  </g>
+
+  <g id="footer">
+    <line x1="64" y1="672" x2="1216" y2="672" stroke="#EAF1EF" stroke-width="1"/>
+    <text x="64" y="698" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="16" fill="#8A979C">スキルズラボ予約システム｜事務担当者向けガイド　※画面はイメージです</text>
+    <text x="1216" y="698" text-anchor="end" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="16" fill="#8A979C">08 / 20</text>
+  </g>
+</svg>

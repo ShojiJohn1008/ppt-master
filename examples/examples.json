@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "updated": "2026-05-24",
+  "updated": "2026-07-01",
   "stats": {
-    "examples": 21,
-    "pages": 280,
-    "templates": 21
+    "examples": 22,
+    "pages": 300,
+    "templates": 22
   },
   "projects": [
     {
@@ -1824,6 +1824,127 @@
           "file": "10_closing.svg",
           "title": "Closing",
           "desc": "Substantially safer"
+        }
+      ]
+    },
+    {
+      "id": "ppt169_skillslab_usage_guide",
+      "title": "スキルズラボ予約システム 使い方ガイド",
+      "description": "医療スキルズラボ予約システムの事務担当者向け使い方ガイド ― 使用場面別・soft-rounded・管理画面UIモックをネイティブSVGで再現",
+      "icon": "🏥",
+      "color": "#0E7A6E",
+      "style": "instructional",
+      "styleName": "Soft Rounded",
+      "desc": "Japanese admin usage guide for a medical Skills Lab reservation system. Organized by real office scenarios — approval, proxy input, override (臨時枠) slots, recurring-reservation approval, entry-code handling, item prep, and export/audit log — with native-SVG UI mockups of the admin dashboard and forms. 20 pages, speaker notes embedded.",
+      "tags": [
+        "Usage Guide",
+        "日本語",
+        "UI Mockups",
+        "Healthcare Admin"
+      ],
+      "isNew": true,
+      "folder": "ppt169_skillslab_usage_guide/svg_final",
+      "cover": "01_cover.svg",
+      "slides": [
+        {
+          "file": "01_cover.svg",
+          "title": "表紙",
+          "desc": "スキルズラボ予約システム 使い方ガイド（事務担当者向け）"
+        },
+        {
+          "file": "02_agenda.svg",
+          "title": "このガイドで分かること",
+          "desc": "使用場面ごとに機能と操作を解説"
+        },
+        {
+          "file": "03_before_after.svg",
+          "title": "導入の背景",
+          "desc": "紙→Excel転記のムダをなくす（Before/After）"
+        },
+        {
+          "file": "04_flow.svg",
+          "title": "全体の流れ",
+          "desc": "申請→承認→カレンダー反映の3レーン"
+        },
+        {
+          "file": "05_feature_map.svg",
+          "title": "機能マップ",
+          "desc": "利用者/事務/共通基盤の3分類"
+        },
+        {
+          "file": "06_dashboard.svg",
+          "title": "ダッシュボードの見方",
+          "desc": "承認待ち・予約・物品・コードを1画面で（モック）"
+        },
+        {
+          "file": "07_chapter_scenarios.svg",
+          "title": "使用場面別ガイド（章扉）",
+          "desc": "6つの場面"
+        },
+        {
+          "file": "08_scene_a_approval.svg",
+          "title": "場面A 承認",
+          "desc": "スポット利用の承認（モック）"
+        },
+        {
+          "file": "09_scene_b_proxy.svg",
+          "title": "場面B 代理入力",
+          "desc": "定期利用の代理入力（モック）"
+        },
+        {
+          "file": "10_scene_c_force.svg",
+          "title": "場面C 臨時枠",
+          "desc": "強制入力で最優先枠を確保（モック）"
+        },
+        {
+          "file": "11_scene_d_multi.svg",
+          "title": "場面D 複数予約",
+          "desc": "テンプレート→子予約の自動生成（モック）"
+        },
+        {
+          "file": "12_scene_e_code.svg",
+          "title": "場面E 入室コード",
+          "desc": "アプリ内表示＋月次ローテ（モック）"
+        },
+        {
+          "file": "13_scene_f_items.svg",
+          "title": "場面F 準備物品",
+          "desc": "予約から自動集計（モック）"
+        },
+        {
+          "file": "14_scene_g_export.svg",
+          "title": "場面G エクスポート・履歴",
+          "desc": "実績出力と操作ログ（モック）"
+        },
+        {
+          "file": "15_exclusion.svg",
+          "title": "二重予約が起きない仕組み",
+          "desc": "排他制御・早い者勝ち"
+        },
+        {
+          "file": "16_status.svg",
+          "title": "ステータスの見方",
+          "desc": "保留中/承認済み/差戻し/取消済"
+        },
+        {
+          "file": "17_priority.svg",
+          "title": "予約の優先順位",
+          "desc": "病院行事＞看護部＞定期＞スポット"
+        },
+        {
+          "file": "18_operation_rules.svg",
+          "title": "運用ルール・注意点",
+          "desc": "4つの約束事"
+        },
+        {
+          "file": "19_faq.svg",
+          "title": "よくある質問",
+          "desc": "現場のQ&A"
+        },
+        {
+          "file": "20_closing.svg",
+          "title": "まとめ",
+          "desc": "場面で覚える＋問い合わせ先"
         }
       ]
     }

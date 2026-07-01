@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <g id="bg"><rect x="0" y="0" width="1280" height="720" fill="#FFFFFF"/></g>
+
+  <g id="header">
+    <rect x="64" y="48" width="12" height="46" rx="4" fill="#0E7A6E"/>
+    <text x="92" y="86" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="40" font-weight="bold" fill="#1F2A2E">ステータスの見方</text>
+    <text x="94" y="126" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="24" fill="#566268"><tspan fill="#E0A72E" font-weight="bold">「保留中」だけが事務の要対応</tspan>。色で一目で分かります。</text>
+  </g>
+
+  <g id="card-pending">
+    <rect x="64" y="168" width="552" height="184" rx="16" fill="#F2F7F6"/>
+    <rect x="88" y="192" width="160" height="46" rx="23" fill="#E0A72E"/>
+    <text x="168" y="222" text-anchor="middle" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="22" font-weight="bold" fill="#FFFFFF">保留中</text>
+    <text x="272" y="214" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="18" fill="#8A979C">PENDING</text>
+    <text x="88" y="278" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="20" fill="#1F2A2E">意味：管理者の承認待ち</text>
+    <text x="88" y="322" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="20" fill="#1F2A2E">対応：<tspan font-weight="bold" fill="#E0A72E">要対応</tspan>（承認・差戻し）</text>
+  </g>
+
+  <g id="card-approved">
+    <rect x="664" y="168" width="552" height="184" rx="16" fill="#F2F7F6"/>
+    <rect x="688" y="192" width="160" height="46" rx="23" fill="#2E9E6B"/>
+    <text x="768" y="222" text-anchor="middle" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="22" font-weight="bold" fill="#FFFFFF">承認済み</text>
+    <text x="872" y="214" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="18" fill="#8A979C">APPROVED</text>
+    <text x="688" y="278" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="20" fill="#1F2A2E">意味：利用可能・カレンダー反映済</text>
+    <text x="688" y="322" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="20" fill="#1F2A2E">対応：準備物品を確認</text>
+  </g>
+
+  <g id="card-rejected">
+    <rect x="64" y="372" width="552" height="184" rx="16" fill="#F2F7F6"/>
+    <rect x="88" y="396" width="160" height="46" rx="23" fill="#D45B4E"/>
+    <text x="168" y="426" text-anchor="middle" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="22" font-weight="bold" fill="#FFFFFF">差戻し</text>
+    <text x="272" y="418" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="18" fill="#8A979C">REJECTED</text>
+    <text x="88" y="482" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="20" fill="#1F2A2E">意味：内容に問題があり差戻し</text>
+    <text x="88" y="526" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="20" fill="#1F2A2E">対応：利用者が再申請</text>
+  </g>
+
+  <g id="card-cancelled">
+    <rect x="664" y="372" width="552" height="184" rx="16" fill="#F2F7F6"/>
+    <rect x="688" y="396" width="160" height="46" rx="23" fill="#8A979C"/>
+    <text x="768" y="426" text-anchor="middle" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="22" font-weight="bold" fill="#FFFFFF">取消済</text>
+    <text x="872" y="418" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="18" fill="#8A979C">CANCELLED</text>
+    <text x="688" y="482" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="20" fill="#1F2A2E">意味：キャンセル済み</text>
+    <text x="688" y="526" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="20" fill="#1F2A2E">対応：不要</text>
+  </g>
+
+  <g id="note-box">
+    <rect x="64" y="576" width="1152" height="72" rx="14" fill="#FBF3E7"/>
+    <use data-icon="tabler-filled/info-circle" x="88" y="596" width="30" height="30" fill="#E08A2C"/>
+    <text x="130" y="620" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="19" fill="#1F2A2E">利用者画面は英語表示（PENDING 等）、管理画面は日本語 ― 表記の統一（<tspan font-weight="bold" fill="#E08A2C">日本語バッジ</tspan>）を検討中です。</text>
+  </g>
+
+  <g id="footer">
+    <line x1="64" y1="672" x2="1216" y2="672" stroke="#EAF1EF" stroke-width="1"/>
+    <text x="64" y="698" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="16" fill="#8A979C">スキルズラボ予約システム｜事務担当者向けガイド</text>
+    <text x="1216" y="698" text-anchor="end" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="16" fill="#8A979C">16 / 20</text>
+  </g>
+</svg>

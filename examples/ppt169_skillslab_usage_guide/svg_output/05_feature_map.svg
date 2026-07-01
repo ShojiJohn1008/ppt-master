@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <g id="bg">
+    <rect x="0" y="0" width="1280" height="720" fill="#FFFFFF"/>
+  </g>
+
+  <g id="header">
+    <rect x="64" y="52" width="12" height="48" rx="4" fill="#0E7A6E"/>
+    <text x="92" y="92" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="40" font-weight="bold" fill="#1F2A2E">何ができるのか ― 機能マップ</text>
+    <text x="94" y="136" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="26" fill="#566268">利用者は<tspan fill="#0E7A6E" font-weight="bold">「申請」</tspan>、事務は<tspan fill="#E08A2C" font-weight="bold">「承認と管理」</tspan>。その裏で<tspan fill="#2F6FB0" font-weight="bold">共通基盤</tspan>が自動で動く。</text>
+  </g>
+
+  <g id="col-user">
+    <rect x="64" y="176" width="368" height="476" rx="16" fill="#F2F7F6"/>
+    <circle cx="104" cy="222" r="24" fill="#0E7A6E"/>
+    <use data-icon="tabler-filled/user" x="90" y="208" width="28" height="28" fill="#FFFFFF"/>
+    <text x="140" y="232" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="26" font-weight="bold" fill="#0B5D53">利用者向け</text>
+    <line x1="88" y1="260" x2="408" y2="260" stroke="#C6E0D8" stroke-width="1.5"/>
+    <use data-icon="tabler-filled/circle-check" x="90" y="290" width="24" height="24" fill="#0E7A6E"/><text x="124" y="309" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="20" fill="#1F2A2E">空き状況の確認</text>
+    <use data-icon="tabler-filled/circle-check" x="90" y="342" width="24" height="24" fill="#0E7A6E"/><text x="124" y="361" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="20" fill="#1F2A2E">単発予約の申請</text>
+    <use data-icon="tabler-filled/circle-check" x="90" y="394" width="24" height="24" fill="#0E7A6E"/><text x="124" y="413" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="20" fill="#1F2A2E">複数予約（パターン/日付）</text>
+    <use data-icon="tabler-filled/circle-check" x="90" y="446" width="24" height="24" fill="#0E7A6E"/><text x="124" y="465" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="20" fill="#1F2A2E">予約一覧の確認</text>
+    <use data-icon="tabler-filled/circle-check" x="90" y="498" width="24" height="24" fill="#0E7A6E"/><text x="124" y="517" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="20" fill="#1F2A2E">予約のキャンセル</text>
+  </g>
+
+  <g id="col-admin">
+    <rect x="456" y="176" width="368" height="476" rx="16" fill="#E7F1EE"/>
+    <rect x="456" y="176" width="368" height="476" rx="16" fill="none" stroke="#0E7A6E" stroke-width="2"/>
+    <circle cx="496" cy="222" r="24" fill="#E08A2C"/>
+    <use data-icon="tabler-filled/clipboard-check" x="482" y="208" width="28" height="28" fill="#FFFFFF"/>
+    <text x="532" y="232" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="26" font-weight="bold" fill="#0B5D53">事務・管理者向け</text>
+    <line x1="480" y1="260" x2="800" y2="260" stroke="#C6E0D8" stroke-width="1.5"/>
+    <use data-icon="tabler-filled/circle-check" x="482" y="285" width="22" height="22" fill="#E08A2C"/><text x="514" y="302" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="19" fill="#1F2A2E">承認・差戻し・取消</text>
+    <use data-icon="tabler-filled/circle-check" x="482" y="329" width="22" height="22" fill="#E08A2C"/><text x="514" y="346" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="19" fill="#1F2A2E">予約の追加・編集・削除</text>
+    <use data-icon="tabler-filled/circle-check" x="482" y="373" width="22" height="22" fill="#E08A2C"/><text x="514" y="390" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="19" fill="#1F2A2E">定期予約の代理入力</text>
+    <use data-icon="tabler-filled/circle-check" x="482" y="417" width="22" height="22" fill="#E08A2C"/><text x="514" y="434" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="19" fill="#1F2A2E">臨時枠（強制入力）</text>
+    <use data-icon="tabler-filled/circle-check" x="482" y="461" width="22" height="22" fill="#E08A2C"/><text x="514" y="478" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="19" fill="#1F2A2E">入室コードの送付記録</text>
+    <use data-icon="tabler-filled/circle-check" x="482" y="505" width="22" height="22" fill="#E08A2C"/><text x="514" y="522" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="19" fill="#1F2A2E">物品セット管理</text>
+    <use data-icon="tabler-filled/circle-check" x="482" y="549" width="22" height="22" fill="#E08A2C"/><text x="514" y="566" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="19" fill="#1F2A2E">データエクスポート</text>
+    <use data-icon="tabler-filled/circle-check" x="482" y="593" width="22" height="22" fill="#E08A2C"/><text x="514" y="610" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="19" fill="#1F2A2E">操作ログ（監査）</text>
+  </g>
+
+  <g id="col-base">
+    <rect x="848" y="176" width="368" height="476" rx="16" fill="#F2F7F6"/>
+    <circle cx="888" cy="222" r="24" fill="#2F6FB0"/>
+    <use data-icon="tabler-filled/shield-check" x="874" y="208" width="28" height="28" fill="#FFFFFF"/>
+    <text x="924" y="232" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="26" font-weight="bold" fill="#1F4E79">共通基盤（裏側）</text>
+    <line x1="872" y1="260" x2="1192" y2="260" stroke="#C6D6E6" stroke-width="1.5"/>
+    <use data-icon="tabler-filled/circle-check" x="874" y="290" width="24" height="24" fill="#2F6FB0"/><text x="908" y="309" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="20" fill="#1F2A2E">重複チェック</text>
+    <use data-icon="tabler-filled/circle-check" x="874" y="342" width="24" height="24" fill="#2F6FB0"/><text x="908" y="361" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="20" fill="#1F2A2E">排他制御（早い者勝ち）</text>
+    <use data-icon="tabler-filled/circle-check" x="874" y="394" width="24" height="24" fill="#2F6FB0"/><text x="908" y="413" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="20" fill="#1F2A2E">カレンダー自動同期</text>
+    <use data-icon="tabler-filled/circle-check" x="874" y="446" width="24" height="24" fill="#2F6FB0"/><text x="908" y="465" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="20" fill="#1F2A2E">メール通知</text>
+    <use data-icon="tabler-filled/circle-check" x="874" y="498" width="24" height="24" fill="#2F6FB0"/><text x="908" y="517" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="20" fill="#1F2A2E">マスタ・操作ログ</text>
+  </g>
+
+  <g id="footer">
+    <line x1="64" y1="672" x2="1216" y2="672" stroke="#EAF1EF" stroke-width="1"/>
+    <text x="64" y="698" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="16" fill="#8A979C">スキルズラボ予約システム｜事務担当者向けガイド</text>
+    <text x="1216" y="698" text-anchor="end" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="16" fill="#8A979C">05 / 20</text>
+  </g>
+</svg>

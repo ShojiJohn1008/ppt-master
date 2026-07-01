@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <g id="bg"><rect x="0" y="0" width="1280" height="720" fill="#FFFFFF"/></g>
+
+  <g id="header">
+    <rect x="64" y="48" width="12" height="46" rx="4" fill="#0E7A6E"/>
+    <text x="92" y="86" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="40" font-weight="bold" fill="#1F2A2E">運用ルール・注意点</text>
+    <text x="94" y="126" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="24" fill="#566268">システムの外側で握っておくべき<tspan fill="#0E7A6E" font-weight="bold">4つの約束事</tspan>。</text>
+  </g>
+
+  <g id="rule-1">
+    <rect x="64" y="168" width="552" height="200" rx="16" fill="#F2F7F6"/>
+    <rect x="88" y="192" width="56" height="56" rx="14" fill="#E08A2C"/>
+    <use data-icon="tabler-filled/medical-cross" x="100" y="204" width="32" height="32" fill="#FFFFFF"/>
+    <text x="160" y="216" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="18" font-weight="bold" fill="#E08A2C">RULE 1</text>
+    <text x="160" y="244" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="26" font-weight="bold" fill="#1F2A2E">BLS研修は窓口申請</text>
+    <text x="88" y="298" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="19" fill="#566268">BLSはWebフォーム対象外の可能性。</text>
+    <text x="88" y="326" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="19" fill="#566268">Web申請画面に注意書きを検討します。</text>
+  </g>
+
+  <g id="rule-2">
+    <rect x="664" y="168" width="552" height="200" rx="16" fill="#F2F7F6"/>
+    <rect x="688" y="192" width="56" height="56" rx="14" fill="#0E7A6E"/>
+    <use data-icon="tabler-filled/search" x="700" y="204" width="32" height="32" fill="#FFFFFF"/>
+    <text x="760" y="216" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="18" font-weight="bold" fill="#0E7A6E">RULE 2</text>
+    <text x="760" y="244" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="26" font-weight="bold" fill="#1F2A2E">区画選択の目安づくり</text>
+    <text x="688" y="298" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="19" fill="#566268">「目的・人数 → 推奨区画」を明文化。</text>
+    <text x="688" y="326" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="19" fill="#566268">事務の暗黙知を形式知に（本DXの核心）。</text>
+  </g>
+
+  <g id="rule-3">
+    <rect x="64" y="388" width="552" height="200" rx="16" fill="#F2F7F6"/>
+    <rect x="88" y="412" width="56" height="56" rx="14" fill="#2F6FB0"/>
+    <use data-icon="tabler-filled/device-mobile" x="100" y="424" width="32" height="32" fill="#FFFFFF"/>
+    <text x="160" y="436" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="18" font-weight="bold" fill="#2F6FB0">RULE 3</text>
+    <text x="160" y="464" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="26" font-weight="bold" fill="#1F2A2E">端末制約への対応</text>
+    <text x="88" y="518" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="19" fill="#566268">院内スマホ・PHSは契約上限あり。</text>
+    <text x="88" y="546" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="19" fill="#566268">持てない職員は代理入力でフォールバック。</text>
+  </g>
+
+  <g id="rule-4">
+    <rect x="664" y="388" width="552" height="200" rx="16" fill="#F2F7F6"/>
+    <rect x="688" y="412" width="56" height="56" rx="14" fill="#0B5D53"/>
+    <use data-icon="tabler-filled/circle-arrow-right" x="700" y="424" width="32" height="32" fill="#FFFFFF"/>
+    <text x="760" y="436" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="18" font-weight="bold" fill="#0B5D53">RULE 4</text>
+    <text x="760" y="464" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="26" font-weight="bold" fill="#1F2A2E">段階的に展開する</text>
+    <text x="688" y="518" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="19" fill="#566268">まず一部部署でテスト → 効果測定 →</text>
+    <text x="688" y="546" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="19" fill="#566268">トップダウンで公式化（看護部がカギ）。</text>
+  </g>
+
+  <g id="footer">
+    <line x1="64" y1="672" x2="1216" y2="672" stroke="#EAF1EF" stroke-width="1"/>
+    <text x="64" y="698" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="16" fill="#8A979C">スキルズラボ予約システム｜事務担当者向けガイド</text>
+    <text x="1216" y="698" text-anchor="end" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="16" fill="#8A979C">18 / 20</text>
+  </g>
+</svg>

@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <defs>
+    <filter id="cardSh9" x="-10%" y="-10%" width="120%" height="120%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="9"/>
+      <feOffset dx="0" dy="5" result="off"/>
+      <feFlood flood-color="#0B5D53" flood-opacity="0.10" result="c"/>
+      <feComposite in="c" in2="off" operator="in" result="s"/>
+      <feMerge><feMergeNode in="s"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <g id="bg"><rect x="0" y="0" width="1280" height="720" fill="#FFFFFF"/></g>
+
+  <g id="header">
+    <rect x="64" y="48" width="12" height="46" rx="4" fill="#0E7A6E"/>
+    <text x="92" y="86" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="40" font-weight="bold" fill="#1F2A2E">定期利用の代理入力</text>
+    <text x="94" y="126" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="24" fill="#566268">病院行事・看護部行事・クリクラ等は、<tspan fill="#0E7A6E" font-weight="bold">事務が代理入力して枠を確保</tspan>します。</text>
+    <rect x="1058" y="50" width="158" height="48" rx="24" fill="#0E7A6E"/>
+    <text x="1137" y="82" text-anchor="middle" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="24" font-weight="bold" fill="#FFFFFF">場面 B</text>
+  </g>
+
+  <g id="target-box">
+    <rect x="64" y="176" width="552" height="126" rx="14" fill="#E7F1EE"/>
+    <use data-icon="tabler-filled/calendar-month" x="84" y="196" width="30" height="30" fill="#0E7A6E"/>
+    <text x="124" y="218" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="20" font-weight="bold" fill="#0B5D53">対象：事前提出される定期利用</text>
+    <rect x="84" y="240" width="150" height="44" rx="10" fill="#FFFFFF"/><text x="159" y="268" text-anchor="middle" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="18" fill="#1F2A2E">病院行事</text>
+    <rect x="244" y="240" width="150" height="44" rx="10" fill="#FFFFFF"/><text x="319" y="268" text-anchor="middle" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="18" fill="#1F2A2E">看護部行事</text>
+    <rect x="404" y="240" width="196" height="44" rx="10" fill="#FFFFFF"/><text x="502" y="268" text-anchor="middle" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="18" fill="#1F2A2E">クリクラ（実習）</text>
+  </g>
+
+  <g id="steps">
+    <circle cx="98" cy="352" r="24" fill="#0E7A6E"/><text x="98" y="360" text-anchor="middle" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="22" font-weight="bold" fill="#FFFFFF">1</text>
+    <text x="138" y="360" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="21" fill="#1F2A2E">「予約を追加」または「定期予約」を開く</text>
+    <circle cx="98" cy="410" r="24" fill="#0E7A6E"/><text x="98" y="418" text-anchor="middle" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="22" font-weight="bold" fill="#FFFFFF">2</text>
+    <text x="138" y="418" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="21" fill="#1F2A2E">区画・日時・人数・目的を入力</text>
+    <circle cx="98" cy="468" r="24" fill="#0E7A6E"/><text x="98" y="476" text-anchor="middle" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="22" font-weight="bold" fill="#FFFFFF">3</text>
+    <text x="138" y="476" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="21" fill="#1F2A2E">「即時承認で登録」を選んで確定</text>
+  </g>
+
+  <g id="note-box">
+    <rect x="64" y="516" width="552" height="120" rx="14" fill="#F2F7F6"/>
+    <use data-icon="tabler-filled/device-mobile" x="84" y="536" width="30" height="30" fill="#0E7A6E"/>
+    <text x="124" y="558" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="19" font-weight="bold" fill="#0B5D53">管理者ならではのポイント</text>
+    <text x="84" y="592" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="18" fill="#566268">1年以上先の予約も登録でき、即時承認も可能。</text>
+    <text x="84" y="618" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="18" fill="#566268">端末を持てない職員の代理申請フォールバックも兼ねます。</text>
+  </g>
+
+  <g id="mock-form">
+    <rect x="664" y="176" width="552" height="460" rx="16" fill="#FFFFFF" stroke="#DCE6E4" stroke-width="1.5" filter="url(#cardSh9)"/>
+    <path d="M664,192 H1200 Q1216,192 1216,208 V228 H664 V192 Z M680,176 H1200 Q1216,176 1216,192 H664 Q664,176 680,176 Z" fill="#0E7A6E"/>
+    <rect x="664" y="176" width="552" height="52" rx="16" fill="#0E7A6E"/>
+    <rect x="664" y="212" width="552" height="16" fill="#0E7A6E"/>
+    <use data-icon="tabler-filled/edit" x="684" y="190" width="24" height="24" fill="#FFFFFF"/>
+    <text x="716" y="210" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="20" font-weight="bold" fill="#FFFFFF">予約を追加（管理者）</text>
+
+    <text x="688" y="272" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="16" fill="#8A979C">申請者名</text>
+    <rect x="800" y="252" width="392" height="34" rx="8" fill="#FFFFFF" stroke="#DCE6E4" stroke-width="1.2"/><text x="814" y="274" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="16" fill="#1F2A2E">田中 太郎</text>
+    <text x="688" y="318" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="16" fill="#8A979C">所属</text>
+    <rect x="800" y="298" width="392" height="34" rx="8" fill="#FFFFFF" stroke="#DCE6E4" stroke-width="1.2"/><text x="814" y="320" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="16" fill="#1F2A2E">外科</text><text x="1176" y="320" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="16" fill="#8A979C">▾</text>
+    <text x="688" y="364" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="16" fill="#8A979C">区画</text>
+    <circle cx="808" cy="358" r="9" fill="#FFFFFF" stroke="#8A979C" stroke-width="1.5"/><text x="824" y="364" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="16" fill="#1F2A2E">A</text>
+    <circle cx="880" cy="358" r="9" fill="#0E7A6E"/><circle cx="880" cy="358" r="4" fill="#FFFFFF"/><text x="896" y="364" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="16" font-weight="bold" fill="#0E7A6E">B</text>
+    <circle cx="952" cy="358" r="9" fill="#FFFFFF" stroke="#8A979C" stroke-width="1.5"/><text x="968" y="364" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="16" fill="#1F2A2E">C</text>
+    <circle cx="1024" cy="358" r="9" fill="#FFFFFF" stroke="#8A979C" stroke-width="1.5"/><text x="1040" y="364" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="16" fill="#1F2A2E">全区画</text>
+    <text x="688" y="410" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="16" fill="#8A979C">利用日</text>
+    <rect x="800" y="390" width="180" height="34" rx="8" fill="#FFFFFF" stroke="#DCE6E4" stroke-width="1.2"/><text x="814" y="412" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="16" fill="#1F2A2E">2026-07-01</text>
+    <use data-icon="tabler-filled/calendar-event" x="946" y="398" width="20" height="20" fill="#8A979C"/>
+    <text x="688" y="456" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="16" fill="#8A979C">時間帯</text>
+    <rect x="800" y="436" width="120" height="34" rx="8" fill="#FFFFFF" stroke="#DCE6E4" stroke-width="1.2"/><text x="814" y="458" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="16" fill="#1F2A2E">09:00 ▾</text>
+    <text x="932" y="458" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="16" fill="#8A979C">–</text>
+    <rect x="956" y="436" width="120" height="34" rx="8" fill="#FFFFFF" stroke="#DCE6E4" stroke-width="1.2"/><text x="970" y="458" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="16" fill="#1F2A2E">12:00 ▾</text>
+    <text x="688" y="502" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="16" fill="#8A979C">目的</text>
+    <rect x="800" y="482" width="392" height="34" rx="8" fill="#FFFFFF" stroke="#DCE6E4" stroke-width="1.2"/><text x="814" y="504" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="16" fill="#1F2A2E">クリニカルクラークシップ実習</text>
+
+    <rect x="688" y="536" width="26" height="26" rx="6" fill="#0E7A6E"/>
+    <use data-icon="tabler-filled/circle-check" x="690" y="538" width="22" height="22" fill="#FFFFFF"/>
+    <text x="724" y="556" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="18" fill="#1F2A2E">即時承認で登録する</text>
+    <rect x="988" y="532" width="204" height="52" rx="12" fill="#0E7A6E"/>
+    <use data-icon="tabler-filled/send" x="1024" y="546" width="24" height="24" fill="#FFFFFF"/>
+    <text x="1104" y="565" text-anchor="middle" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="20" font-weight="bold" fill="#FFFFFF">追加する</text>
+  </g>
+
+  <g id="footer">
+    <line x1="64" y1="672" x2="1216" y2="672" stroke="#EAF1EF" stroke-width="1"/>
+    <text x="64" y="698" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="16" fill="#8A979C">スキルズラボ予約システム｜事務担当者向けガイド　※画面はイメージです</text>
+    <text x="1216" y="698" text-anchor="end" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="16" fill="#8A979C">09 / 20</text>
+  </g>
+</svg>

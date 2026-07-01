@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <defs>
+    <marker id="axArrow" markerWidth="10" markerHeight="10" refX="5" refY="8" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L10,0 L5,10 Z" fill="#0E7A6E" />
+    </marker>
+  </defs>
+
+  <g id="bg"><rect x="0" y="0" width="1280" height="720" fill="#FFFFFF" /></g>
+
+  <g id="header">
+    <path fill="#0E7A6E" d="M68,48 H72 A4,4 0 0 1 76,52 V90 A4,4 0 0 1 72,94 H68 A4,4 0 0 1 64,90 V52 A4,4 0 0 1 68,48 Z" />
+    <text x="92" y="86" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="40" font-weight="bold" fill="#1F2A2E">予約の優先順位</text>
+    <text x="94" y="126" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="24" fill="#566268">枠が競合したときの判断軸。<tspan fill="#0E7A6E" font-weight="bold">上ほど優先</tspan>されます。</text>
+  </g>
+
+  <g id="axis">
+    <text x="96" y="212" text-anchor="middle" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="20" font-weight="bold" fill="#0E7A6E">高</text>
+    <line x1="96" y1="228" x2="96" y2="520" stroke="#0E7A6E" stroke-width="3" marker-end="url(#axArrow)" />
+    <text x="96" y="556" text-anchor="middle" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="20" font-weight="bold" fill="#8A979C">低</text>
+    <text x="52" y="392" text-anchor="middle" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="18" fill="#8A979C" transform="rotate(-90,52,392)">優先度</text>
+  </g>
+
+  <g id="tier-1">
+    <path fill="#0B5D53" d="M280,196 H1000 A14,14 0 0 1 1014,210 V266 A14,14 0 0 1 1000,280 H280 A14,14 0 0 1 266,266 V210 A14,14 0 0 1 280,196 Z" />
+    <circle cx="316" cy="238" r="26" fill="#FFFFFF" /><text x="316" y="247" text-anchor="middle" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="24" font-weight="bold" fill="#0B5D53">1</text>
+    <text x="362" y="248" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="26" font-weight="bold" fill="#FFFFFF">病院行事　<tspan font-size="20" font-weight="normal" fill="#CFE7E1">（MMC共催・視察 など）</tspan></text>
+  </g>
+  <g id="tier-2">
+    <path fill="#0E7A6E" d="M330,296 H950 A14,14 0 0 1 964,310 V366 A14,14 0 0 1 950,380 H330 A14,14 0 0 1 316,366 V310 A14,14 0 0 1 330,296 Z" />
+    <circle cx="366" cy="338" r="26" fill="#FFFFFF" /><text x="366" y="347" text-anchor="middle" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="24" font-weight="bold" fill="#0E7A6E">2</text>
+    <text x="412" y="348" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="26" font-weight="bold" fill="#FFFFFF">看護部行事</text>
+  </g>
+  <g id="tier-3">
+    <path fill="#2E9E6B" d="M380,396 H900 A14,14 0 0 1 914,410 V466 A14,14 0 0 1 900,480 H380 A14,14 0 0 1 366,466 V410 A14,14 0 0 1 380,396 Z" />
+    <circle cx="416" cy="438" r="26" fill="#FFFFFF" /><text x="416" y="447" text-anchor="middle" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="24" font-weight="bold" fill="#2E9E6B">3</text>
+    <text x="462" y="448" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="26" font-weight="bold" fill="#FFFFFF">定期利用　<tspan font-size="20" font-weight="normal" fill="#E4F3EB">（クリクラ 等）</tspan></text>
+  </g>
+  <g id="tier-4">
+    <path fill="#E08A2C" d="M430,496 H850 A14,14 0 0 1 864,510 V566 A14,14 0 0 1 850,580 H430 A14,14 0 0 1 416,566 V510 A14,14 0 0 1 430,496 Z" />
+    <circle cx="466" cy="538" r="26" fill="#FFFFFF" /><text x="466" y="547" text-anchor="middle" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="24" font-weight="bold" fill="#E08A2C">4</text>
+    <text x="512" y="548" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="26" font-weight="bold" fill="#FFFFFF">スポット利用</text>
+  </g>
+
+  <g id="callout">
+    <path fill="#FBECEA" d="M278,606 H1002 A12,12 0 0 1 1014,618 V640 A12,12 0 0 1 1002,652 H278 A12,12 0 0 1 266,640 V618 A12,12 0 0 1 278,606 Z" />
+    
+  <g transform="translate(286, 618)" fill="#D45B4E">
+    <path d="M13 2l.018 .001l.016 .001l.083 .005l.011 .002h.011l.038 .009l.052 .008l.016 .006l.011 .001l.029 .011l.052 .014l.019 .009l.015 .004l.028 .014l.04 .017l.021 .012l.022 .01l.023 .015l.031 .017l.034 .024l.018 .011l.013 .012l.024 .017l.038 .034l.022 .017l.008 .01l.014 .012l.036 .041l.026 .027l.006 .009c.12 .147 .196 .322 .218 .513l.001 .012l.002 .041l.004 .064v6h5a1 1 0 0 1 .868 1.497l-.06 .091l-8 11c-.568 .783 -1.808 .38 -1.808 -.588v-6h-5a1 1 0 0 1 -.868 -1.497l.06 -.091l8 -11l.01 -.013l.018 -.024l.033 -.038l.018 -.022l.009 -.008l.013 -.014l.04 -.036l.028 -.026l.008 -.006a1 1 0 0 1 .402 -.199l.011 -.001l.027 -.005l.074 -.013l.011 -.001l.041 -.002z" />
+  </g>
+    <text x="320" y="635" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="18" fill="#7A3B34"><tspan font-weight="bold" fill="#C24236">臨時枠（場面C）</tspan>は、この最優先対応（1・2）のための手段です。</text>
+  </g>
+
+  <g id="footer">
+    <line x1="64" y1="672" x2="1216" y2="672" stroke="#EAF1EF" stroke-width="1" />
+    <text x="64" y="698" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="16" fill="#8A979C">スキルズラボ予約システム｜事務担当者向けガイド</text>
+    <text x="1216" y="698" text-anchor="end" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="16" fill="#8A979C">17 / 20</text>
+  </g>
+</svg>

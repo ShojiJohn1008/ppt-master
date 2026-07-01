@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <defs>
+    <filter id="cardSh13" x="-10%" y="-10%" width="120%" height="120%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="9"/>
+      <feOffset dx="0" dy="5" result="off"/>
+      <feFlood flood-color="#0B5D53" flood-opacity="0.10" result="c"/>
+      <feComposite in="c" in2="off" operator="in" result="s"/>
+      <feMerge><feMergeNode in="s"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <g id="bg"><rect x="0" y="0" width="1280" height="720" fill="#FFFFFF"/></g>
+
+  <g id="header">
+    <rect x="64" y="48" width="12" height="46" rx="4" fill="#0E7A6E"/>
+    <text x="92" y="86" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="40" font-weight="bold" fill="#1F2A2E">準備物品の確認</text>
+    <text x="94" y="126" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="24" fill="#566268">対象日の予約から<tspan fill="#0E7A6E" font-weight="bold">必要物品を自動集計</tspan>。準備がダッシュボードで完結。</text>
+    <rect x="1058" y="50" width="158" height="48" rx="24" fill="#E08A2C"/>
+    <text x="1137" y="82" text-anchor="middle" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="24" font-weight="bold" fill="#FFFFFF">場面 F</text>
+  </g>
+
+  <g id="mock-items">
+    <rect x="64" y="176" width="696" height="460" rx="16" fill="#FFFFFF" stroke="#DCE6E4" stroke-width="1.5" filter="url(#cardSh13)"/>
+    <path d="M64,192 H744 Q760,192 760,208 V228 H64 V192 Z M80,176 H744 Q760,176 760,192 H64 Q64,176 80,176 Z" fill="#0E7A6E"/>
+    <rect x="64" y="176" width="696" height="52" rx="16" fill="#0E7A6E"/>
+    <rect x="64" y="212" width="696" height="16" fill="#0E7A6E"/>
+    <use data-icon="tabler-filled/basket" x="84" y="190" width="24" height="24" fill="#FFFFFF"/>
+    <text x="116" y="210" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="20" font-weight="bold" fill="#FFFFFF">準備物品リスト ― 6/18（木）自動集計</text>
+
+    <rect x="88" y="256" width="648" height="48" rx="10" fill="#F2F7F6"/>
+    <rect x="104" y="270" width="22" height="22" rx="5" fill="#2E9E6B"/><use data-icon="tabler-filled/circle-check" x="105" y="271" width="20" height="20" fill="#FFFFFF"/>
+    <text x="140" y="286" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="19" fill="#1F2A2E">縫合セット</text>
+    <rect x="668" y="268" width="56" height="28" rx="8" fill="#0E7A6E"/><text x="696" y="288" text-anchor="middle" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="18" font-weight="bold" fill="#FFFFFF">×1</text>
+    <rect x="88" y="312" width="648" height="48" rx="10" fill="#F2F7F6"/>
+    <rect x="104" y="326" width="22" height="22" rx="5" fill="#2E9E6B"/><use data-icon="tabler-filled/circle-check" x="105" y="327" width="20" height="20" fill="#FFFFFF"/>
+    <text x="140" y="342" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="19" fill="#1F2A2E">持針器</text>
+    <rect x="668" y="324" width="56" height="28" rx="8" fill="#0E7A6E"/><text x="696" y="344" text-anchor="middle" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="18" font-weight="bold" fill="#FFFFFF">×2</text>
+    <rect x="88" y="368" width="648" height="48" rx="10" fill="#F2F7F6"/>
+    <rect x="104" y="382" width="22" height="22" rx="5" fill="#FFFFFF" stroke="#8A979C" stroke-width="1.5"/>
+    <text x="140" y="398" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="19" fill="#1F2A2E">ガーゼ</text>
+    <rect x="668" y="380" width="56" height="28" rx="8" fill="#0E7A6E"/><text x="696" y="400" text-anchor="middle" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="18" font-weight="bold" fill="#FFFFFF">×3</text>
+    <rect x="88" y="424" width="648" height="48" rx="10" fill="#F2F7F6"/>
+    <rect x="104" y="438" width="22" height="22" rx="5" fill="#FFFFFF" stroke="#8A979C" stroke-width="1.5"/>
+    <text x="140" y="454" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="19" fill="#1F2A2E">BLSマネキン</text>
+    <rect x="668" y="436" width="56" height="28" rx="8" fill="#0E7A6E"/><text x="696" y="456" text-anchor="middle" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="18" font-weight="bold" fill="#FFFFFF">×2</text>
+    <rect x="88" y="480" width="648" height="48" rx="10" fill="#F2F7F6"/>
+    <rect x="104" y="494" width="22" height="22" rx="5" fill="#FFFFFF" stroke="#8A979C" stroke-width="1.5"/>
+    <text x="140" y="510" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="19" fill="#1F2A2E">AEDトレーナー</text>
+    <rect x="668" y="492" width="56" height="28" rx="8" fill="#0E7A6E"/><text x="696" y="512" text-anchor="middle" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="18" font-weight="bold" fill="#FFFFFF">×1</text>
+    <use data-icon="tabler-filled/info-circle" x="88" y="556" width="24" height="24" fill="#8A979C"/>
+    <text x="122" y="574" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="18" fill="#8A979C">予約から品目×数量を自動集計。チェックで準備済みを管理できます。</text>
+  </g>
+
+  <g id="set-suture">
+    <rect x="788" y="176" width="428" height="144" rx="14" fill="#F2F7F6"/>
+    <use data-icon="tabler-filled/medical-cross" x="808" y="196" width="26" height="26" fill="#E08A2C"/>
+    <text x="844" y="216" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="22" font-weight="bold" fill="#0B5D53">縫合練習セット</text>
+    <text x="808" y="252" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="18" fill="#566268">縫合練習台・縫合糸・持針器</text>
+    <text x="808" y="280" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="18" fill="#566268">鑷子・剪刀・ガーゼ・手袋</text>
+  </g>
+  <g id="set-lap">
+    <rect x="788" y="336" width="428" height="144" rx="14" fill="#F2F7F6"/>
+    <use data-icon="tabler-filled/medical-cross" x="808" y="356" width="26" height="26" fill="#E08A2C"/>
+    <text x="844" y="376" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="22" font-weight="bold" fill="#0B5D53">腹腔鏡練習セット</text>
+    <text x="808" y="412" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="18" fill="#566268">トレーニングボックス・カメラ</text>
+    <text x="808" y="440" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="18" fill="#566268">モニター・鉗子・光源</text>
+  </g>
+  <g id="set-bls">
+    <rect x="788" y="496" width="428" height="140" rx="14" fill="#F2F7F6"/>
+    <use data-icon="tabler-filled/medical-cross" x="808" y="516" width="26" height="26" fill="#E08A2C"/>
+    <text x="844" y="536" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="22" font-weight="bold" fill="#0B5D53">BLS研修セット</text>
+    <text x="808" y="572" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="18" fill="#566268">BLSマネキン・AEDトレーナー</text>
+    <text x="808" y="600" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="18" fill="#566268">BVM・タイマー・手袋・マット</text>
+  </g>
+
+  <g id="footer">
+    <line x1="64" y1="672" x2="1216" y2="672" stroke="#EAF1EF" stroke-width="1"/>
+    <text x="64" y="698" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="16" fill="#8A979C">スキルズラボ予約システム｜事務担当者向けガイド　※画面はイメージです</text>
+    <text x="1216" y="698" text-anchor="end" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="16" fill="#8A979C">13 / 20</text>
+  </g>
+</svg>

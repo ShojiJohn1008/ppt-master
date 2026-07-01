@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <defs>
+    <marker id="arrowD" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#0E7A6E"/>
+    </marker>
+    <filter id="cardSh11" x="-10%" y="-10%" width="120%" height="120%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="9"/>
+      <feOffset dx="0" dy="5" result="off"/>
+      <feFlood flood-color="#0B5D53" flood-opacity="0.10" result="c"/>
+      <feComposite in="c" in2="off" operator="in" result="s"/>
+      <feMerge><feMergeNode in="s"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <g id="bg"><rect x="0" y="0" width="1280" height="720" fill="#FFFFFF"/></g>
+
+  <g id="header">
+    <rect x="64" y="48" width="12" height="46" rx="4" fill="#0E7A6E"/>
+    <text x="92" y="86" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="40" font-weight="bold" fill="#1F2A2E">複数予約（定期）の承認</text>
+    <text x="94" y="126" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="24" fill="#566268">承認すると、<tspan fill="#0E7A6E" font-weight="bold">重複しない日付だけ</tspan>個別予約（子）が自動生成されます。</text>
+    <rect x="1058" y="50" width="158" height="48" rx="24" fill="#0E7A6E"/>
+    <text x="1137" y="82" text-anchor="middle" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="24" font-weight="bold" fill="#FFFFFF">場面 D</text>
+  </g>
+
+  <g id="kind-box">
+    <rect x="64" y="176" width="552" height="96" rx="14" fill="#F2F7F6"/>
+    <use data-icon="tabler-filled/stack" x="84" y="196" width="28" height="28" fill="#0E7A6E"/>
+    <text x="122" y="218" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="20" font-weight="bold" fill="#0B5D53">2つの指定方法</text>
+    <rect x="84" y="230" width="256" height="32" rx="8" fill="#E7F1EE"/><text x="212" y="252" text-anchor="middle" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="18" fill="#1F2A2E">パターン（毎週・隔週・毎月）</text>
+    <rect x="350" y="230" width="250" height="32" rx="8" fill="#E7F1EE"/><text x="475" y="252" text-anchor="middle" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="18" fill="#1F2A2E">日付指定（自由に選択）</text>
+  </g>
+
+  <g id="parent-child">
+    <rect x="64" y="300" width="200" height="120" rx="14" fill="#E7F1EE"/>
+    <use data-icon="tabler-filled/stack" x="150" y="322" width="30" height="30" fill="#0E7A6E"/>
+    <text x="164" y="378" text-anchor="middle" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="19" font-weight="bold" fill="#0B5D53">テンプレート</text>
+    <text x="164" y="402" text-anchor="middle" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="18" fill="#566268">（親）毎週火曜</text>
+    <line x1="272" y1="360" x2="340" y2="360" stroke="#0E7A6E" stroke-width="2.5" marker-end="url(#arrowD)"/>
+    <text x="306" y="348" text-anchor="middle" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="16" fill="#8A979C">承認</text>
+    <rect x="352" y="304" width="264" height="34" rx="8" fill="#FFFFFF" stroke="#2E9E6B" stroke-width="1.5"/><text x="368" y="326" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="18" fill="#1F2A2E">① 2/04（火）個別予約</text>
+    <rect x="352" y="343" width="264" height="34" rx="8" fill="#FFFFFF" stroke="#2E9E6B" stroke-width="1.5"/><text x="368" y="365" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="18" fill="#1F2A2E">② 2/11（火）個別予約</text>
+    <rect x="352" y="382" width="264" height="34" rx="8" fill="#FFFFFF" stroke="#2E9E6B" stroke-width="1.5"/><text x="368" y="404" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="18" fill="#1F2A2E">③ 2/25（火）個別予約</text>
+  </g>
+
+  <g id="limit-box">
+    <rect x="64" y="450" width="552" height="186" rx="14" fill="#FBF3E7"/>
+    <use data-icon="tabler-filled/info-circle" x="84" y="470" width="28" height="28" fill="#E08A2C"/>
+    <text x="122" y="492" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="19" font-weight="bold" fill="#1F2A2E">承認時のふるまい・上限</text>
+    <text x="84" y="528" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="18" fill="#566268">承認時にも再度重複チェック → 重複日はスキップ。</text>
+    <text x="84" y="558" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="18" fill="#566268">「N件が重複」と警告し、承認メールに生成件数を記載。</text>
+    <text x="84" y="596" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="18" fill="#1F2A2E">上限：<tspan font-weight="bold" fill="#0E7A6E">1申請100件</tspan>・パターンは<tspan font-weight="bold" fill="#0E7A6E">最長1年</tspan></text>
+  </g>
+
+  <g id="mock-preview">
+    <rect x="664" y="176" width="552" height="460" rx="16" fill="#FFFFFF" stroke="#DCE6E4" stroke-width="1.5" filter="url(#cardSh11)"/>
+    <path d="M664,192 H1200 Q1216,192 1216,208 V228 H664 V192 Z M680,176 H1200 Q1216,176 1216,192 H664 Q664,176 680,176 Z" fill="#0E7A6E"/>
+    <rect x="664" y="176" width="552" height="52" rx="16" fill="#0E7A6E"/>
+    <rect x="664" y="212" width="552" height="16" fill="#0E7A6E"/>
+    <use data-icon="tabler-filled/calendar-month" x="684" y="190" width="24" height="24" fill="#FFFFFF"/>
+    <text x="716" y="210" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="20" font-weight="bold" fill="#FFFFFF">複数予約プレビュー</text>
+    <text x="1192" y="210" text-anchor="end" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="18" fill="#FFFFFF">合計 20件</text>
+
+    <rect x="688" y="252" width="504" height="40" rx="8" fill="#E4F3EB"/>
+    <use data-icon="tabler-filled/circle-check" x="700" y="260" width="24" height="24" fill="#2E9E6B"/>
+    <text x="734" y="278" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="18" fill="#1F2A2E">2025-02-04（火）09:00–12:00　利用可能</text>
+    <rect x="688" y="298" width="504" height="40" rx="8" fill="#E4F3EB"/>
+    <use data-icon="tabler-filled/circle-check" x="700" y="306" width="24" height="24" fill="#2E9E6B"/>
+    <text x="734" y="324" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="18" fill="#1F2A2E">2025-02-11（火）09:00–12:00　利用可能</text>
+    <rect x="688" y="344" width="504" height="64" rx="8" fill="#FBECEA"/>
+    <use data-icon="tabler-filled/circle-x" x="700" y="352" width="24" height="24" fill="#D45B4E"/>
+    <text x="734" y="370" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="18" fill="#1F2A2E">2025-02-18（火）09:00–12:00　<tspan fill="#C24236" font-weight="bold">重複あり</tspan></text>
+    <text x="734" y="394" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="16" fill="#7A3B34">└ 09:00–11:00 が既存予約と重複 → 生成されません</text>
+    <rect x="688" y="414" width="504" height="40" rx="8" fill="#E4F3EB"/>
+    <use data-icon="tabler-filled/circle-check" x="700" y="422" width="24" height="24" fill="#2E9E6B"/>
+    <text x="734" y="440" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="18" fill="#1F2A2E">2025-02-25（火）09:00–12:00　利用可能</text>
+
+    <line x1="688" y1="474" x2="1192" y2="474" stroke="#EAF1EF" stroke-width="1"/>
+    <text x="688" y="506" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="18" fill="#1F2A2E">利用可能 <tspan fill="#2E9E6B" font-weight="bold">19件</tspan>　/　重複 <tspan fill="#D45B4E" font-weight="bold">1件</tspan></text>
+    <rect x="964" y="484" width="228" height="52" rx="12" fill="#0E7A6E"/>
+    <use data-icon="tabler-filled/circle-check" x="998" y="498" width="24" height="24" fill="#FFFFFF"/>
+    <text x="1088" y="517" text-anchor="middle" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="20" font-weight="bold" fill="#FFFFFF">承認する</text>
+    <text x="688" y="576" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="16" fill="#8A979C">承認すると、利用可能な19件が個別予約として自動生成されます</text>
+  </g>
+
+  <g id="footer">
+    <line x1="64" y1="672" x2="1216" y2="672" stroke="#EAF1EF" stroke-width="1"/>
+    <text x="64" y="698" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="16" fill="#8A979C">スキルズラボ予約システム｜事務担当者向けガイド　※画面はイメージです</text>
+    <text x="1216" y="698" text-anchor="end" font-family="'Yu Gothic','Hiragino Kaku Gothic ProN','Meiryo','Microsoft YaHei',sans-serif" font-size="16" fill="#8A979C">11 / 20</text>
+  </g>
+</svg>
