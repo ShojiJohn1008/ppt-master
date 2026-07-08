@@ -28,6 +28,23 @@ def _content_type_root(root: ET.Element) -> ET.Element:
     return root
 
 
+def _content_type_bytes(root: ET.Element) -> bytes:
+    """Serialize ``[Content_Types].xml`` with the content-types namespace as default.
+
+    ElementTree holds a single global default-prefix slot, and ``ooxml.py``
+    assigns it to ``REL_NS`` for relationship parts. Serializing the
+    content-types root under that mapping emits an ``ns0:``-prefixed document,
+    which strict OPC readers (LibreOffice among them) refuse to load. Swap the
+    default prefix to ``CT_NS`` for this one serialization and restore
+    ``REL_NS`` afterwards.
+    """
+    ET.register_namespace("", CT_NS)
+    try:
+        return ET.tostring(root, encoding="utf-8", xml_declaration=True)
+    finally:
+        ET.register_namespace("", REL_NS)
+
+
 def _add_content_type_override(content_root: ET.Element, part_name: str, content_type: str) -> None:
     part_name = "/" + part_name.lstrip("/")
     for override in content_root.findall(_qn(CT_NS, "Override")):

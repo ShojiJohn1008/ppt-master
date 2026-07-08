@@ -22,6 +22,7 @@ from .ooxml import NS, REL_NS, SLIDE_REL_TYPE, _parse_slide_refs, _qn, _xml_byte
 from .package import (
     _add_notes_override,
     _add_slide_override,
+    _content_type_bytes,
     _content_type_root,
     _empty_relationships_root,
     _max_numeric_rid,
@@ -88,6 +89,10 @@ def apply_plan(
         new_rid = f"rId{next_rel_number + offset}"
 
         slide_root = ET.fromstring(entries[source_ref.part_name])
+        # Templates ship optional pages as hidden slides (show="0", e.g. Google
+        # Slides "skip"); a plan entry is an explicit request to present the
+        # page, so cloned slides always become visible.
+        slide_root.attrib.pop("show", None)
         replacements = item.get("replacements", [])
         if not isinstance(replacements, list):
             raise RuntimeError(f"Slide {source_slide} replacements must be a list")
@@ -170,7 +175,7 @@ def apply_plan(
     entries["ppt/presentation.xml"] = _xml_bytes(pres_root)
     entries["ppt/_rels/presentation.xml.rels"] = _xml_bytes(pres_rels_root)
     _prune_unreferenced_parts(entries, content_root)
-    entries["[Content_Types].xml"] = _xml_bytes(content_root)
+    entries["[Content_Types].xml"] = _content_type_bytes(content_root)
 
     output_path.parent.mkdir(parents=True, exist_ok=True)
     with zipfile.ZipFile(output_path, "w", compression=zipfile.ZIP_DEFLATED) as out:

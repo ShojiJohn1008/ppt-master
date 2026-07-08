@@ -276,6 +276,7 @@ The script:
 | Behavior | Result |
 |---|---|
 | Clones selected source slides | Original slide design, relationships, images, layouts, and animations are preserved where PowerPoint supports them |
+| Clears source hidden-slide flags | A plan entry is an explicit request to present that page, so cloned slides drop the source `show="0"` marker (templates often ship optional pages as hidden/skipped slides) |
 | Replaces text nodes | Text frames remain editable in PowerPoint |
 | Writes `notes` fields | Speaker notes are embedded as native PowerPoint notes slides |
 | Applies `--transition` / per-slide `transition` | Populates each slide's `<p:transition>` with a native PowerPoint page transition |
