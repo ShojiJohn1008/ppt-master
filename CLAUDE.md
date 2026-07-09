@@ -26,6 +26,10 @@ PPT Master is an AI-driven presentation generation system. Multi-role collaborat
 - Canvas choices live in [`skills/ppt-master/references/canvas-formats.md`](skills/ppt-master/references/canvas-formats.md).
 - Icon library details live in [`skills/ppt-master/templates/icons/README.md`](skills/ppt-master/templates/icons/README.md).
 
+## User Standing Preferences
+
+- **Page titles are center-aligned** in every generated deck (user instruction, 2026-07-09). Record this in each project's `design_spec.md` §V and `spec_lock.md` (`title_align: center`) unless the user explicitly overrides it for a specific deck.
+
 ## Required Conventions
 
 - **Repo-wide style rules** — when editing prompt files under [`skills/ppt-master/references/`](skills/ppt-master/references/), Python under [`skills/ppt-master/scripts/`](skills/ppt-master/scripts/), or any other code/prose in the repo, follow the matching style rule in [`docs/rules/`](docs/rules/).

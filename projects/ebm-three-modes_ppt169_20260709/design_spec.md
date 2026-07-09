@@ -106,7 +106,7 @@
 
 ### Page Structure
 
-- **Header area**: 上部 約90px — ページ見出し(60px bold、左揃え)+ 見出し下の細罫線(任意)
+- **Header area**: 上部 約90px — ページ見出し(60px bold、**中央揃え** — ユーザー恒常指示 2026-07-09)
 - **Content area**: 中央 約540px — 各ページ共通の「5Stepストリップ図」(高さ約110px)+ 定義赤枠ボックス + 本文ブロック
 - **Footer area**: 下部 約30px — 出典(18px、グレー、左揃え)
 

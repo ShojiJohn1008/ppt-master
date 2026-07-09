@@ -13,7 +13,7 @@
   </g>
 
   <g id="header">
-    <text x="60" y="88" font-family="Meiryo, 'Hiragino Kaku Gothic ProN', sans-serif" font-size="60" font-weight="bold" fill="#000000">Using mode ── 吟味を二次資料に委ねる</text>
+    <text x="640" y="88" text-anchor="middle" font-family="Meiryo, 'Hiragino Kaku Gothic ProN', sans-serif" font-size="60" font-weight="bold" fill="#000000">Using mode ── 吟味を二次資料に委ねる</text>
   </g>
 
   <g id="ebm-step-flow">
@@ -29,7 +29,7 @@
     <text x="635" y="242" font-family="Meiryo, 'Hiragino Kaku Gothic ProN', sans-serif" font-size="24" font-weight="bold" fill="#E60000" text-anchor="middle">↑ 二次資料に委ねる</text>
     
     <rect x="780" y="142" width="190" height="72" fill="#FFFFFF" stroke="#000000" stroke-width="2" />
-    <text text-anchor="middle" fill="#000000" font-family="Meiryo, 'Hiragino Kaku Gothic ProN', sans-serif" font-size="24" x="875" y="176">エビデンスの</text><text text-anchor="middle" fill="#000000" font-family="Meiryo, 'Hiragino Kaku Gothic ProN', sans-serif" font-size="24" x="875" y="204">患者への適用</text><rect x="1020" y="142" width="190" height="72" fill="#FFFFFF" stroke="#000000" stroke-width="2" />
+    <text font-size="24" fill="#000000" font-family="Meiryo, 'Hiragino Kaku Gothic ProN', sans-serif" text-anchor="middle" x="875" y="176">エビデンスの</text><text font-size="24" fill="#000000" font-family="Meiryo, 'Hiragino Kaku Gothic ProN', sans-serif" text-anchor="middle" x="875" y="204">患者への適用</text><rect x="1020" y="142" width="190" height="72" fill="#FFFFFF" stroke="#000000" stroke-width="2" />
     <text x="1115" y="187" font-family="Meiryo, 'Hiragino Kaku Gothic ProN', sans-serif" font-size="24" fill="#000000" text-anchor="middle">振り返り</text>
 
     
@@ -47,13 +47,13 @@
   <g id="points-sources">
     <text x="60" y="384" font-family="Meiryo, 'Hiragino Kaku Gothic ProN', sans-serif" font-size="32" font-weight="bold" fill="#000000"><tspan fill="#E60000">信頼できる二次資料</tspan>とは?</text>
     <line x1="60" y1="400" x2="600" y2="400" stroke="#B7B7B7" stroke-width="1.5" />
-    <text fill="#000000" font-family="Meiryo, 'Hiragino Kaku Gothic ProN', sans-serif" font-size="32" x="60" y="446" font-weight="bold">・UpToDate</text><text fill="#000000" font-family="Meiryo, 'Hiragino Kaku Gothic ProN', sans-serif" font-size="32" x="60" y="492" font-weight="bold">・DynaMed</text><text fill="#000000" font-family="Meiryo, 'Hiragino Kaku Gothic ProN', sans-serif" font-size="32" x="60" y="538" font-weight="bold">・BMJ Best Practice</text><text fill="#595959" font-family="Meiryo, 'Hiragino Kaku Gothic ProN', sans-serif" font-size="24" x="60" y="584">専門家が吟味してまとめ直した“プロのまとめサイト”</text><text fill="#595959" font-family="Meiryo, 'Hiragino Kaku Gothic ProN', sans-serif" font-size="24" x="60" y="616">定期更新・査読プロセスあり ── 質が高い</text></g>
+    <text font-size="32" fill="#000000" font-family="Meiryo, 'Hiragino Kaku Gothic ProN', sans-serif" x="60" y="446" font-weight="bold">・UpToDate</text><text font-size="32" fill="#000000" font-family="Meiryo, 'Hiragino Kaku Gothic ProN', sans-serif" x="60" y="492" font-weight="bold">・DynaMed</text><text font-size="32" fill="#000000" font-family="Meiryo, 'Hiragino Kaku Gothic ProN', sans-serif" x="60" y="538" font-weight="bold">・BMJ Best Practice</text><text font-size="24" fill="#595959" font-family="Meiryo, 'Hiragino Kaku Gothic ProN', sans-serif" x="60" y="584">専門家が吟味してまとめ直した“プロのまとめサイト”</text><text font-size="24" fill="#595959" font-family="Meiryo, 'Hiragino Kaku Gothic ProN', sans-serif" x="60" y="616">定期更新・査読プロセスあり ── 質が高い</text></g>
 
   <g id="points-why">
     <text x="650" y="384" font-family="Meiryo, 'Hiragino Kaku Gothic ProN', sans-serif" font-size="32" font-weight="bold" fill="#000000">なぜ“王道”なのか</text>
     <line x1="650" y1="400" x2="1220" y2="400" stroke="#B7B7B7" stroke-width="1.5" />
-    <text fill="#000000" font-family="Meiryo, 'Hiragino Kaku Gothic ProN', sans-serif" font-size="32" x="650" y="446"><tspan>・外来10人 = 疑問<tspan fill="#E60000" font-weight="bold">10個</tspan></tspan>
-      </text><text fill="#000000" font-family="Meiryo, 'Hiragino Kaku Gothic ProN', sans-serif" font-size="32" x="682" y="490">── すべて読むのは非現実的</text><text fill="#000000" font-family="Meiryo, 'Hiragino Kaku Gothic ProN', sans-serif" font-size="32" x="650" y="536">・診療の質を高め、検索時間を</text><text fill="#000000" font-family="Meiryo, 'Hiragino Kaku Gothic ProN', sans-serif" font-size="32" x="682" y="580">短縮したというエビデンスあり</text><text fill="#000000" font-family="Meiryo, 'Hiragino Kaku Gothic ProN', sans-serif" font-size="32" x="650" y="626">・「パンのため小麦畑へ行くか?」</text><line x1="624" y1="366" x2="624" y2="632" stroke="#B7B7B7" stroke-width="1" />
+    <text font-size="32" fill="#000000" font-family="Meiryo, 'Hiragino Kaku Gothic ProN', sans-serif" x="650" y="446"><tspan>・外来10人 = 疑問<tspan fill="#E60000" font-weight="bold">10個</tspan></tspan>
+      </text><text font-size="32" fill="#000000" font-family="Meiryo, 'Hiragino Kaku Gothic ProN', sans-serif" x="682" y="490">── すべて読むのは非現実的</text><text font-size="32" fill="#000000" font-family="Meiryo, 'Hiragino Kaku Gothic ProN', sans-serif" x="650" y="536">・診療の質を高め、検索時間を</text><text font-size="32" fill="#000000" font-family="Meiryo, 'Hiragino Kaku Gothic ProN', sans-serif" x="682" y="580">短縮したというエビデンスあり</text><text font-size="32" fill="#000000" font-family="Meiryo, 'Hiragino Kaku Gothic ProN', sans-serif" x="650" y="626">・「パンのため小麦畑へ行くか?」</text><line x1="624" y1="366" x2="624" y2="632" stroke="#B7B7B7" stroke-width="1" />
   </g>
 
   <g id="takeaway">
