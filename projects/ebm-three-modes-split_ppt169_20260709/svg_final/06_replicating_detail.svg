@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <g id="background">
+    <rect x="0" y="0" width="1280" height="720" fill="#FFFFFF" />
+  </g>
+
+  <g id="header">
+    <text x="640" y="88" text-anchor="middle" font-family="Meiryo, 'Hiragino Kaku Gothic ProN', sans-serif" font-size="60" font-weight="bold" fill="#000000">Replicating mode ── 注意と使い分け</text>
+  </g>
+
+  <g id="points-scenes">
+    <text x="60" y="176" font-family="Meiryo, 'Hiragino Kaku Gothic ProN', sans-serif" font-size="32" font-weight="bold" fill="#000000">役立つ場面 ── 最も安全で合理的</text>
+    <line x1="60" y1="194" x2="600" y2="194" stroke="#B7B7B7" stroke-width="1.5" />
+    <text font-family="Meiryo, 'Hiragino Kaku Gothic ProN', sans-serif" fill="#000000" font-size="32" x="60" y="240"><tspan>・患者の急変で<tspan fill="#E60000" font-weight="bold">一刻を争う</tspan>とき</tspan>
+      </text><text font-family="Meiryo, 'Hiragino Kaku Gothic ProN', sans-serif" fill="#000000" font-size="32" x="60" y="288">・何を検索すべきか見当がつかない</text></g>
+
+  <g id="points-caution">
+    <text x="650" y="176" font-family="Meiryo, 'Hiragino Kaku Gothic ProN', sans-serif" font-size="32" font-weight="bold" fill="#000000"><tspan fill="#E60000">注意</tspan> ── 頼りきらない</text>
+    <line x1="650" y1="194" x2="1220" y2="194" stroke="#B7B7B7" stroke-width="1.5" />
+    <text font-family="Meiryo, 'Hiragino Kaku Gothic ProN', sans-serif" fill="#000000" font-size="32" x="650" y="240">・頼りきると「考えない人」になる</text><text font-family="Meiryo, 'Hiragino Kaku Gothic ProN', sans-serif" fill="#000000" font-size="32" x="650" y="288">・後で「なぜ?」を必ず振り返る</text><line x1="624" y1="156" x2="624" y2="300" stroke="#B7B7B7" stroke-width="1" />
+  </g>
+
+  <g id="summary-table">
+    <rect x="60" y="368" width="1160" height="40" fill="#EFEFEF" />
+    <line x1="60" y1="368" x2="1220" y2="368" stroke="#000000" stroke-width="2" />
+    <line x1="60" y1="408" x2="1220" y2="408" stroke="#000000" stroke-width="1.5" />
+    <line x1="60" y1="448" x2="1220" y2="448" stroke="#B7B7B7" stroke-width="1" />
+    <line x1="60" y1="488" x2="1220" y2="488" stroke="#B7B7B7" stroke-width="1" />
+    <line x1="60" y1="528" x2="1220" y2="528" stroke="#000000" stroke-width="2" />
+    <line x1="260" y1="368" x2="260" y2="528" stroke="#B7B7B7" stroke-width="1" />
+    <line x1="560" y1="368" x2="560" y2="528" stroke="#B7B7B7" stroke-width="1" />
+    <line x1="880" y1="368" x2="880" y2="528" stroke="#B7B7B7" stroke-width="1" />
+
+    <text x="76" y="395" font-family="Meiryo, 'Hiragino Kaku Gothic ProN', sans-serif" font-size="24" font-weight="bold" fill="#000000">モード</text>
+    <text x="276" y="395" font-family="Meiryo, 'Hiragino Kaku Gothic ProN', sans-serif" font-size="24" font-weight="bold" fill="#000000">自分でやるStep</text>
+    <text x="576" y="395" font-family="Meiryo, 'Hiragino Kaku Gothic ProN', sans-serif" font-size="24" font-weight="bold" fill="#000000">主な出番</text>
+    <text x="896" y="395" font-family="Meiryo, 'Hiragino Kaku Gothic ProN', sans-serif" font-size="24" font-weight="bold" fill="#000000">位置づけ</text>
+
+    <text x="76" y="435" font-family="Meiryo, 'Hiragino Kaku Gothic ProN', sans-serif" font-size="24" font-weight="bold" fill="#000000">Doing</text>
+    <text x="276" y="435" font-family="Meiryo, 'Hiragino Kaku Gothic ProN', sans-serif" font-size="24" fill="#000000">5Stepすべて</text>
+    <text x="576" y="435" font-family="Meiryo, 'Hiragino Kaku Gothic ProN', sans-serif" font-size="24" fill="#000000">方針見直し・学会・GL検討</text>
+    <text x="896" y="435" font-family="Meiryo, 'Hiragino Kaku Gothic ProN', sans-serif" font-size="24" fill="#000000">いざという時に抜く刀</text>
+
+    <text x="76" y="475" font-family="Meiryo, 'Hiragino Kaku Gothic ProN', sans-serif" font-size="24" font-weight="bold" fill="#E60000">Using</text>
+    <text x="276" y="475" font-family="Meiryo, 'Hiragino Kaku Gothic ProN', sans-serif" font-size="24" fill="#000000">吟味以外(委ねる)</text>
+    <text x="576" y="475" font-family="Meiryo, 'Hiragino Kaku Gothic ProN', sans-serif" font-size="24" fill="#000000">日常臨床のほぼすべて</text>
+    <text x="896" y="475" font-family="Meiryo, 'Hiragino Kaku Gothic ProN', sans-serif" font-size="24" font-weight="bold" fill="#E60000">EBMの王道(ベース)</text>
+
+    <text x="76" y="515" font-family="Meiryo, 'Hiragino Kaku Gothic ProN', sans-serif" font-size="24" font-weight="bold" fill="#000000">Replicating</text>
+    <text x="276" y="515" font-family="Meiryo, 'Hiragino Kaku Gothic ProN', sans-serif" font-size="24" fill="#000000">定式化・適用・振り返り</text>
+    <text x="576" y="515" font-family="Meiryo, 'Hiragino Kaku Gothic ProN', sans-serif" font-size="24" fill="#000000">急変・見当がつかない時</text>
+    <text x="896" y="515" font-family="Meiryo, 'Hiragino Kaku Gothic ProN', sans-serif" font-size="24" fill="#000000">あくまで通過点</text>
+  </g>
+
+  <g id="takeaway">
+    <text x="640" y="620" text-anchor="middle" font-family="Meiryo, 'Hiragino Kaku Gothic ProN', sans-serif" font-size="32" font-weight="bold" fill="#000000">日常は<tspan fill="#E60000">Using</tspan>、いざは<tspan fill="#E60000">Doing</tspan>、困ったら<tspan fill="#E60000">Replicating</tspan> ── そして必ず振り返る</text>
+  </g>
+</svg>

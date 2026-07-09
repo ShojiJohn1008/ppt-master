@@ -21,7 +21,6 @@
 
 ## typography
 - font_family: Meiryo, "Hiragino Kaku Gothic ProN", sans-serif
-- title_align: center
 - body: 32
 - title: 60
 - lead: 36

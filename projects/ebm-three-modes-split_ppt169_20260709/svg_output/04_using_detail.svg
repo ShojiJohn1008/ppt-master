@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <g id="background">
+    <rect x="0" y="0" width="1280" height="720" fill="#FFFFFF"/>
+  </g>
+
+  <g id="header">
+    <text x="640" y="88" text-anchor="middle" font-family="Meiryo, 'Hiragino Kaku Gothic ProN', sans-serif" font-size="60" font-weight="bold" fill="#000000">Using mode ── なぜ“王道”なのか</text>
+  </g>
+
+  <g id="points-sources">
+    <text x="60" y="184" font-family="Meiryo, 'Hiragino Kaku Gothic ProN', sans-serif" font-size="32" font-weight="bold" fill="#000000"><tspan fill="#E60000">信頼できる二次資料</tspan>とは?</text>
+    <line x1="60" y1="202" x2="600" y2="202" stroke="#B7B7B7" stroke-width="1.5"/>
+    <text x="60" y="252" font-family="Meiryo, 'Hiragino Kaku Gothic ProN', sans-serif" font-size="32" fill="#000000">
+      <tspan x="60" y="252" font-weight="bold">・UpToDate</tspan>
+      <tspan x="60" y="304" font-weight="bold">・DynaMed</tspan>
+      <tspan x="60" y="356" font-weight="bold">・BMJ Best Practice</tspan>
+    </text>
+    <text x="60" y="412" font-family="Meiryo, 'Hiragino Kaku Gothic ProN', sans-serif" font-size="24" fill="#595959">
+      <tspan x="60" y="412">専門家が吟味してまとめ直した“プロのまとめサイト”</tspan>
+      <tspan x="60" y="448">定期更新・査読プロセスあり ── 質が高い</tspan>
+    </text>
+  </g>
+
+  <g id="points-why">
+    <text x="650" y="184" font-family="Meiryo, 'Hiragino Kaku Gothic ProN', sans-serif" font-size="32" font-weight="bold" fill="#000000">日常の疑問は、まず二次資料から</text>
+    <line x1="650" y1="202" x2="1220" y2="202" stroke="#B7B7B7" stroke-width="1.5"/>
+    <text x="650" y="252" font-family="Meiryo, 'Hiragino Kaku Gothic ProN', sans-serif" font-size="32" fill="#000000">
+      <tspan x="650" y="252">・外来10人 = 疑問<tspan fill="#E60000" font-weight="bold">10個</tspan></tspan>
+      <tspan x="682" y="304">── すべて読むのは非現実的</tspan>
+      <tspan x="650" y="356">・診療の質を高め、検索時間を</tspan>
+      <tspan x="682" y="408">短縮したというエビデンスあり</tspan>
+      <tspan x="650" y="460">・「パンのため小麦畑へ行くか?」</tspan>
+    </text>
+    <line x1="624" y1="164" x2="624" y2="470" stroke="#B7B7B7" stroke-width="1"/>
+  </g>
+
+  <g id="takeaway">
+    <text x="60" y="640" font-family="Meiryo, 'Hiragino Kaku Gothic ProN', sans-serif" font-size="32" font-weight="bold" fill="#000000">Using modeを実践するあなたは<tspan fill="#E60000">「エビデンスユーザー」</tspan>── EBMの王道</text>
+  </g>
+
+  <g id="footer">
+    <text x="60" y="696" font-family="Meiryo, 'Hiragino Kaku Gothic ProN', sans-serif" font-size="18" fill="#595959">Isaac T, et al. J Hosp Med. 7(2): 85-90, 2012</text>
+  </g>
+</svg>

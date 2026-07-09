@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <g id="background">
+    <rect x="0" y="0" width="1280" height="720" fill="#FFFFFF"/>
+  </g>
+
+  <g id="header">
+    <text x="640" y="88" text-anchor="middle" font-family="Meiryo, 'Hiragino Kaku Gothic ProN', sans-serif" font-size="60" font-weight="bold" fill="#000000">Doing mode ── 強みと限界</text>
+  </g>
+
+  <g id="points-strengths">
+    <text x="60" y="184" font-family="Meiryo, 'Hiragino Kaku Gothic ProN', sans-serif" font-size="32" font-weight="bold" fill="#000000"><tspan fill="#E60000">強み</tspan> ── 大きな武器になる場面</text>
+    <line x1="60" y1="202" x2="600" y2="202" stroke="#B7B7B7" stroke-width="1.5"/>
+    <text x="60" y="252" font-family="Meiryo, 'Hiragino Kaku Gothic ProN', sans-serif" font-size="32" fill="#000000">
+      <tspan x="60" y="252">・診療方針を見直したいとき</tspan>
+      <tspan x="60" y="304">・難解なケースで、納得できる</tspan>
+      <tspan x="92" y="356">判断をしたいとき</tspan>
+      <tspan x="60" y="408">・学会発表・診療ガイドラインの</tspan>
+      <tspan x="92" y="460">批判的検討</tspan>
+    </text>
+  </g>
+
+  <g id="points-limits">
+    <text x="650" y="184" font-family="Meiryo, 'Hiragino Kaku Gothic ProN', sans-serif" font-size="32" font-weight="bold" fill="#000000"><tspan fill="#E60000">限界</tspan> ── 万能ではない</text>
+    <line x1="650" y1="202" x2="1220" y2="202" stroke="#B7B7B7" stroke-width="1.5"/>
+    <text x="650" y="252" font-family="Meiryo, 'Hiragino Kaku Gothic ProN', sans-serif" font-size="32" fill="#000000">
+      <tspan x="650" y="252">・患者1人につき疑問 <tspan fill="#E60000" font-weight="bold">約1個</tspan> <tspan font-size="24" fill="#595959">(0.16〜1.85)</tspan></tspan>
+      <tspan x="682" y="304">→ すべてDoingでは日が暮れる</tspan>
+      <tspan x="650" y="356">・“知識”だけでなく<tspan fill="#E60000" font-weight="bold">“経験”</tspan>も問われる</tspan>
+      <tspan x="650" y="408">・経験が浅い時期・専門外では</tspan>
+      <tspan x="682" y="460">誤解や危険につながることも</tspan>
+    </text>
+    <line x1="624" y1="164" x2="624" y2="470" stroke="#B7B7B7" stroke-width="1"/>
+  </g>
+
+  <g id="takeaway">
+    <text x="60" y="640" font-family="Meiryo, 'Hiragino Kaku Gothic ProN', sans-serif" font-size="32" font-weight="bold" fill="#000000">万能ツールではなく<tspan fill="#E60000">「いざというときに抜く刀」</tspan>── 継続的に磨いておく</text>
+  </g>
+
+  <g id="footer">
+    <text x="60" y="696" font-family="Meiryo, 'Hiragino Kaku Gothic ProN', sans-serif" font-size="18" fill="#595959">Del Fiol G, et al. JAMA Intern Med. 174(5): 710-718, 2014</text>
+  </g>
+</svg>

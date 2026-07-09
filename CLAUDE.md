@@ -28,7 +28,12 @@ PPT Master is an AI-driven presentation generation system. Multi-role collaborat
 
 ## User Standing Preferences
 
-- **Page titles are center-aligned** in every generated deck (user instruction, 2026-07-09). Record this in each project's `design_spec.md` §V and `spec_lock.md` (`title_align: center`) unless the user explicitly overrides it for a specific deck.
+- **Favorite deck identity (default recommendation, 2026-07-09)** — the user loves this look; present it as the default in the Eight Confirmations (they may override per deck):
+  - Colors: white background `#FFFFFF`, black text `#000000`, red-only accent `#E60000`, neutrals `#EFEFEF` / `#B7B7B7` / `#595959`. No gradients, no shadows, no rounded corners (swiss-minimal).
+  - Typography: Meiryo for headings and body (`Meiryo, "Hiragino Kaku Gothic ProN", sans-serif`); title 60 / body 32 on PPT 16:9 `presentation` decks.
+  - Idiom: red-bordered definition boxes, thin gray hairline dividers, red bold for emphasis only.
+- **Images are user-inserted placeholders by default (2026-07-09)** — when a deck calls for images, reserve the layout space with `placeholder` rows (dashed-border area + short description in the SVG) so the user can paste their own pictures into the exported PPTX. Only generate AI/web images when the user explicitly asks.
+- **Page titles are center-aligned** in every generated deck (user instruction, 2026-07-09). Record this in each project's `design_spec.md` §IV/§V and render titles with `text-anchor="middle"` at the canvas center, unless the user explicitly overrides it for a specific deck. (Do not add custom keys to `spec_lock.md typography` — the checker requires numeric-only size lines there.)
 
 ## Required Conventions
 
