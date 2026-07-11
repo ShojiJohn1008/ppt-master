@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+    <!-- P01 カイゼンは「工程全体」で考える — instructional × soft-rounded / Meiryo -->
+    <rect x="0" y="0" width="1280" height="720" fill="#FFFFFF"/>
+
+    <g id="header">
+        <rect x="60" y="48" width="10" height="44" rx="5" fill="#1F4E79"/>
+        <text x="86" y="84" font-family='Meiryo, "Hiragino Kaku Gothic ProN", "Yu Gothic", "Microsoft YaHei"' font-size="40" font-weight="bold" fill="#1F4E79">カイゼンは<tspan fill="#B5500D">「工程全体」</tspan>で考える</text>
+        <text x="86" y="128" font-family='Meiryo, "Hiragino Kaku Gothic ProN", "Yu Gothic", "Microsoft YaHei"' font-size="28" fill="#333333">自分の工程「だけ」の改善は、<tspan font-weight="bold" fill="#C0392B">新たなムダ</tspan>を生むことがある。目指すのは<tspan font-weight="bold" fill="#1F4E79">全体最適</tspan>。</text>
+    </g>
+
+    <g id="process-flow">
+        <rect x="60" y="156" width="1160" height="148" rx="14" fill="#EEF4F9"/>
+        <text x="84" y="186" font-family='Meiryo, "Hiragino Kaku Gothic ProN", "Yu Gothic", "Microsoft YaHei"' font-size="18" font-weight="bold" fill="#5F6B76">工程の流れ</text>
+        <rect x="84" y="204" width="228" height="88" rx="12" fill="#FFFFFF" stroke="#2E75B6" stroke-width="1.5"/>
+        <text x="198" y="242" font-family='Meiryo, "Hiragino Kaku Gothic ProN", "Yu Gothic", "Microsoft YaHei"' font-size="24" font-weight="bold" fill="#2E75B6" text-anchor="middle">前工程</text>
+        <text x="198" y="272" font-family='Meiryo, "Hiragino Kaku Gothic ProN", "Yu Gothic", "Microsoft YaHei"' font-size="18" fill="#5F6B76" text-anchor="middle">材料・部品を送る側</text>
+        <polygon points="316,236 336,236 336,224 352,248 336,272 336,260 316,260" fill="#2E75B6"/>
+        <rect x="356" y="204" width="228" height="88" rx="12" fill="#1F4E79"/>
+        <use data-icon="tabler-filled/settings" x="416" y="222" width="26" height="26" fill="#FFFFFF"/>
+        <text x="452" y="242" font-family='Meiryo, "Hiragino Kaku Gothic ProN", "Yu Gothic", "Microsoft YaHei"' font-size="24" font-weight="bold" fill="#FFFFFF">自工程</text>
+        <text x="470" y="272" font-family='Meiryo, "Hiragino Kaku Gothic ProN", "Yu Gothic", "Microsoft YaHei"' font-size="18" fill="#EEF4F9" text-anchor="middle">自分の担当工程</text>
+        <rect x="500" y="190" width="96" height="28" rx="14" fill="#B5500D"/>
+        <text x="548" y="209" font-family='Meiryo, "Hiragino Kaku Gothic ProN", "Yu Gothic", "Microsoft YaHei"' font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle">カイゼン!</text>
+        <polygon points="588,236 608,236 608,224 624,248 608,272 608,260 588,260" fill="#2E75B6"/>
+        <rect x="628" y="204" width="228" height="88" rx="12" fill="#B5500D"/>
+        <use data-icon="tabler-filled/user" x="688" y="222" width="26" height="26" fill="#FFFFFF"/>
+        <text x="724" y="242" font-family='Meiryo, "Hiragino Kaku Gothic ProN", "Yu Gothic", "Microsoft YaHei"' font-size="24" font-weight="bold" fill="#FFFFFF">後工程</text>
+        <text x="742" y="272" font-family='Meiryo, "Hiragino Kaku Gothic ProN", "Yu Gothic", "Microsoft YaHei"' font-size="18" font-weight="bold" fill="#FFFFFF" text-anchor="middle">＝ お客様</text>
+    </g>
+
+    <g id="viewpoint">
+        <line x1="880" y1="180" x2="880" y2="292" stroke="#D5DEE7" stroke-width="2" stroke-dasharray="4,4"/>
+        <use data-icon="tabler-filled/binoculars" x="904" y="214" width="40" height="40" fill="#1F4E79"/>
+        <text x="956" y="224" font-family='Meiryo, "Hiragino Kaku Gothic ProN", "Yu Gothic", "Microsoft YaHei"' font-size="18" fill="#5F6B76"><tspan x="956" dy="0">自工程だけでなく</tspan><tspan x="956" dy="30" font-weight="bold" fill="#1F4E79">工程全体に注目する</tspan></text>
+    </g>
+
+    <g id="panel-ng">
+        <rect x="60" y="328" width="568" height="216" rx="14" fill="#FFFFFF" stroke="#D5DEE7" stroke-width="1.5"/>
+        <use data-icon="tabler-filled/circle-x" x="84" y="342" width="28" height="28" fill="#C0392B"/>
+        <text x="124" y="364" font-family='Meiryo, "Hiragino Kaku Gothic ProN", "Yu Gothic", "Microsoft YaHei"' font-size="26" font-weight="bold" fill="#C0392B">自分の工程だけを見ると</text>
+        <rect x="516" y="342" width="88" height="28" rx="14" fill="#C0392B" fill-opacity="0.08"/>
+        <text x="560" y="361" font-family='Meiryo, "Hiragino Kaku Gothic ProN", "Yu Gothic", "Microsoft YaHei"' font-size="16" font-weight="bold" fill="#C0392B" text-anchor="middle">部分最適</text>
+        <line x1="84" y1="384" x2="604" y2="384" stroke="#D5DEE7" stroke-width="1.5"/>
+        <use data-icon="tabler-filled/box-multiple" x="84" y="397" width="24" height="24" fill="#C0392B"/>
+        <text x="120" y="416" font-family='Meiryo, "Hiragino Kaku Gothic ProN", "Yu Gothic", "Microsoft YaHei"' font-size="24" fill="#333333">速く造りすぎて<tspan font-weight="bold" fill="#C0392B">「造り過ぎのムダ」</tspan>が発生</text>
+        <use data-icon="tabler-filled/truck" x="84" y="433" width="24" height="24" fill="#C0392B"/>
+        <text x="120" y="452" font-family='Meiryo, "Hiragino Kaku Gothic ProN", "Yu Gothic", "Microsoft YaHei"' font-size="24" fill="#333333">余分な<tspan font-weight="bold" fill="#C0392B">運搬・一時保管</tspan>のムダが増える</text>
+        <use data-icon="tabler-filled/alert-triangle" x="84" y="469" width="24" height="24" fill="#C0392B"/>
+        <text x="120" y="488" font-family='Meiryo, "Hiragino Kaku Gothic ProN", "Yu Gothic", "Microsoft YaHei"' font-size="24" fill="#333333">先入れ先出しも困難に ― <tspan font-weight="bold" fill="#C0392B">本末転倒</tspan></text>
+        <text x="84" y="522" font-family='Meiryo, "Hiragino Kaku Gothic ProN", "Yu Gothic", "Microsoft YaHei"' font-size="18" fill="#5F6B76">例: 2倍造れるように! → 後工程「場所がない…」</text>
+    </g>
+
+    <g id="panel-ok">
+        <rect x="652" y="328" width="568" height="216" rx="14" fill="#FFFFFF" stroke="#D5DEE7" stroke-width="1.5"/>
+        <use data-icon="tabler-filled/circle-check" x="676" y="342" width="28" height="28" fill="#257247"/>
+        <text x="716" y="364" font-family='Meiryo, "Hiragino Kaku Gothic ProN", "Yu Gothic", "Microsoft YaHei"' font-size="26" font-weight="bold" fill="#257247">工程全体を見ると</text>
+        <rect x="1108" y="342" width="88" height="28" rx="14" fill="#257247" fill-opacity="0.08"/>
+        <text x="1152" y="361" font-family='Meiryo, "Hiragino Kaku Gothic ProN", "Yu Gothic", "Microsoft YaHei"' font-size="16" font-weight="bold" fill="#257247" text-anchor="middle">全体最適</text>
+        <line x1="676" y1="384" x2="1196" y2="384" stroke="#D5DEE7" stroke-width="1.5"/>
+        <use data-icon="tabler-filled/eye" x="676" y="397" width="24" height="24" fill="#1F4E79"/>
+        <text x="712" y="416" font-family='Meiryo, "Hiragino Kaku Gothic ProN", "Yu Gothic", "Microsoft YaHei"' font-size="24" fill="#333333">工程全体の<tspan font-weight="bold" fill="#1F4E79">作業バランス</tspan>を取る</text>
+        <use data-icon="tabler-filled/bulb" x="676" y="433" width="24" height="24" fill="#1F4E79"/>
+        <text x="712" y="452" font-family='Meiryo, "Hiragino Kaku Gothic ProN", "Yu Gothic", "Microsoft YaHei"' font-size="24" fill="#333333"><tspan font-weight="bold" fill="#1F4E79">売れるスピード(タクトタイム)</tspan>で造る</text>
+        <use data-icon="tabler-filled/message" x="676" y="469" width="24" height="24" fill="#1F4E79"/>
+        <text x="712" y="488" font-family='Meiryo, "Hiragino Kaku Gothic ProN", "Yu Gothic", "Microsoft YaHei"' font-size="24" fill="#333333">前後工程と<tspan font-weight="bold" fill="#1F4E79">相談</tspan>し、作業を引き受ける</text>
+        <text x="676" y="522" font-family='Meiryo, "Hiragino Kaku Gothic ProN", "Yu Gothic", "Microsoft YaHei"' font-size="18" fill="#5F6B76">自工程を速くしすぎない ― 全体を売れるスピードで</text>
+    </g>
+
+    <g id="takeaway-band">
+        <rect x="60" y="568" width="1160" height="84" rx="14" fill="#B5500D"/>
+        <circle cx="122" cy="610" r="28" fill="#FFFFFF"/>
+        <use data-icon="tabler-filled/user" x="106" y="594" width="32" height="32" fill="#B5500D"/>
+        <text x="170" y="620" font-family='Meiryo, "Hiragino Kaku Gothic ProN", "Yu Gothic", "Microsoft YaHei"' font-size="30" font-weight="bold" fill="#FFFFFF">後工程はお客様</text>
+        <line x1="404" y1="584" x2="404" y2="636" stroke="#FFFFFF" stroke-width="1.5" stroke-opacity="0.4"/>
+        <text x="428" y="602" font-family='Meiryo, "Hiragino Kaku Gothic ProN", "Yu Gothic", "Microsoft YaHei"' font-size="24" fill="#FFFFFF"><tspan x="428" dy="0">自分の仕事の品質は、自分の工程で保証する(<tspan font-weight="bold">自工程完結</tspan>)</tspan><tspan x="428" dy="34">不良もムダも、後工程には<tspan font-weight="bold">流さない</tspan></tspan></text>
+    </g>
+
+    <g id="footer">
+        <text x="60" y="684" font-family='Meiryo, "Hiragino Kaku Gothic ProN", "Yu Gothic", "Microsoft YaHei"' font-size="16" fill="#8A939B">カイゼンの取り組み方 ― 社内共有資料</text>
+    </g>
+</svg>
