@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <radialGradient id="coverDecorTR" cx="85%" cy="8%" r="55%">
+      <stop offset="0%" stop-color="#00796B" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#00796B" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="coverDecorBL" cx="4%" cy="96%" r="45%">
+      <stop offset="0%" stop-color="#4DB6AC" stop-opacity="0.10" />
+      <stop offset="100%" stop-color="#4DB6AC" stop-opacity="0" />
+    </radialGradient>
+    <marker id="flowArrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#00796B" />
+    </marker>
+  </defs>
+  <g id="bg-decor">
+    <rect width="1280" height="720" fill="#FFFFFF" />
+    <rect width="1280" height="720" fill="url(#coverDecorTR)" />
+    <rect width="1280" height="720" fill="url(#coverDecorBL)" />
+    <rect x="0" y="0" width="1280" height="12" fill="#00796B" />
+    <circle cx="1150" cy="150" r="6" fill="#4DB6AC" fill-opacity="0.55" />
+    <circle cx="1200" cy="220" r="10" fill="#F5A623" fill-opacity="0.45" />
+    <circle cx="1090" cy="90" r="4" fill="#00796B" fill-opacity="0.4" />
+  </g>
+  <g id="cover-kicker">
+    <path fill="#E3F0EE" d="M103,112 H475 A23,23 0 0 1 498,135 V135 A23,23 0 0 1 475,158 H103 A23,23 0 0 1 80,135 V135 A23,23 0 0 1 103,112 Z" />
+    <text x="289" y="142" text-anchor="middle" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="18" font-weight="bold" fill="#00796B">診療科LINEグループ × 自動アーカイブ</text>
+  </g>
+  <g id="cover-title">
+    <text x="80" y="252" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="72" font-weight="bold" fill="#263238">LINEに貼るだけで、</text>
+    <text x="80" y="348" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="72" font-weight="bold" fill="#263238">資料が<tspan fill="#00796B">「探せる資産」</tspan>になる</text>
+    <path fill="#F5A623" d="M87,378 H313 A5,5 0 0 1 318,383 V383 A5,5 0 0 1 313,388 H87 A5,5 0 0 1 82,383 V383 A5,5 0 0 1 87,378 Z" />
+  </g>
+  <g id="cover-subtitle">
+    <text x="80" y="440" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="32" font-weight="bold" fill="#004D40">LINE資料アーカイブシステム 診療科導入のご提案</text>
+  </g>
+  <g id="cover-motif">
+    <path fill="#F2F8F7" d="M96,478 H1184 A16,16 0 0 1 1200,494 V590 A16,16 0 0 1 1184,606 H96 A16,16 0 0 1 80,590 V494 A16,16 0 0 1 96,478 Z" />
+    
+  <g transform="translate(128, 512) scale(2.41667)" fill="#06C755">
+    <path d="M19.365 9.863c.349 0 .63.285.63.631 0 .345-.281.63-.63.63H17.61v1.125h1.755c.349 0 .63.283.63.63 0 .344-.281.629-.63.629h-2.386c-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63h2.386c.346 0 .627.285.627.63 0 .349-.281.63-.63.63H17.61v1.125h1.755zm-3.855 3.016c0 .27-.174.51-.432.596-.064.021-.133.031-.199.031-.211 0-.391-.09-.51-.25l-2.443-3.317v2.94c0 .344-.279.629-.631.629-.346 0-.626-.285-.626-.629V8.108c0-.27.173-.51.43-.595.06-.023.136-.033.194-.033.195 0 .375.104.495.254l2.462 3.33V8.108c0-.345.282-.63.63-.63.345 0 .63.285.63.63v4.771zm-5.741 0c0 .344-.282.629-.631.629-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63.346 0 .628.285.628.63v4.771zm-2.466.629H4.917c-.345 0-.63-.285-.63-.629V8.108c0-.345.285-.63.63-.63.348 0 .63.285.63.63v4.141h1.756c.348 0 .629.283.629.63 0 .344-.282.629-.629.629M24 10.314C24 4.943 18.615.572 12 .572S0 4.943 0 10.314c0 4.811 4.27 8.842 10.035 9.608.391.082.923.258 1.058.59.12.301.079.766.038 1.08l-.164 1.02c-.045.301-.24 1.186 1.049.645 1.291-.539 6.916-4.078 9.436-6.975C23.176 14.393 24 12.458 24 10.314" />
+  </g>
+    <text x="210" y="534" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="24" font-weight="bold" fill="#263238">グループに投稿</text>
+    <text x="210" y="566" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="18" fill="#5C6B70">今まで通り貼るだけ</text>
+    <line x1="418" y1="541" x2="482" y2="541" stroke="#00796B" stroke-width="3" marker-end="url(#flowArrow)" />
+    
+  <g transform="translate(512, 512) scale(2.41667)" fill="#00796B">
+    <path d="M16 19a1 1 0 0 1 0 -2a1 1 0 0 0 1 -1c0 -1.333 2 -1.333 2 0a1 1 0 0 0 1 1c1.333 0 1.333 2 0 2a1 1 0 0 0 -1 1c0 1.333 -2 1.333 -2 0a1 1 0 0 0 -1 -1" />
+    <path d="M3 11a5 5 0 0 0 5 -5c0 -1.333 2 -1.333 2 0a5 5 0 0 0 5 5c1.333 0 1.333 2 0 2a5 5 0 0 0 -5 5a1 1 0 0 1 -2 0a5 5 0 0 0 -5 -5c-1.333 0 -1.333 -2 0 -2" />
+    <path d="M16 7a1 1 0 0 1 0 -2a1 1 0 0 0 1 -1c0 -1.333 2 -1.333 2 0a1 1 0 0 0 1 1c1.333 0 1.333 2 0 2a1 1 0 0 0 -1 1c0 1.333 -2 1.333 -2 0a1 1 0 0 0 -1 -1" />
+  </g>
+    <text x="594" y="534" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="24" font-weight="bold" fill="#263238">AIが要約・整理</text>
+    <text x="594" y="566" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="18" fill="#5C6B70">命名・分類・索引まで自動</text>
+    <line x1="822" y1="541" x2="886" y2="541" stroke="#00796B" stroke-width="3" marker-end="url(#flowArrow)" />
+    
+  <g transform="translate(912, 512) scale(2.41667)" fill="#00796B">
+    <path d="M12.01 1.485c-2.082 0-3.754.02-3.743.047.01.02 1.708 3.001 3.774 6.62l3.76 6.574h3.76c2.081 0 3.753-.02 3.742-.047-.005-.02-1.708-3.001-3.775-6.62l-3.76-6.574zm-4.76 1.73a789.828 789.861 0 0 0-3.63 6.319L0 15.868l1.89 3.298 1.885 3.297 3.62-6.335 3.618-6.33-1.88-3.287C8.1 4.704 7.255 3.22 7.25 3.214zm2.259 12.653-.203.348c-.114.198-.96 1.672-1.88 3.287a423.93 423.948 0 0 1-1.698 2.97c-.01.026 3.24.042 7.222.042h7.244l1.796-3.157c.992-1.734 1.85-3.23 1.906-3.323l.104-.167h-7.249z" />
+  </g>
+    <text x="992" y="534" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="24" font-weight="bold" fill="#263238">Driveに自動保存</text>
+    <text x="992" y="566" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="18" fill="#5C6B70">データは自科の手元に残る</text>
+  </g>
+  <g id="cover-footer">
+    <text x="80" y="668" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="18" fill="#5C6B70">2026年7月 · 診療科カンファレンス資料</text>
+    <text x="1200" y="668" text-anchor="end" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="18" fill="#5C6B70">提案者:〇〇 〇〇(診療科)</text>
+  </g>
+</svg>

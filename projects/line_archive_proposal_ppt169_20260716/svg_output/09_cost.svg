@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <g id="bg">
+    <rect width="1280" height="720" fill="#FFFFFF"/>
+  </g>
+  <g id="header">
+    <rect x="60" y="56" width="8" height="76" rx="4" fill="#00796B"/>
+    <text x="88" y="98" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="42" font-weight="bold" fill="#004D40">科側の費用負担なしで始められる</text>
+    <text x="88" y="140" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="30" fill="#263238">抄読会・カンファ規模(週数件)なら<tspan font-weight="bold" fill="#F5A623">月50件の無料枠</tspan>に収まる想定</text>
+  </g>
+  <g id="kpi-card-1">
+    <rect x="60" y="170" width="570" height="190" rx="16" fill="#FFFFFF" stroke="#D5E5E2" stroke-width="1.5"/>
+    <rect x="84" y="194" width="6" height="70" rx="3" fill="#F5A623"/>
+    <use data-icon="tabler-filled/rosette-discount-check" x="550" y="194" width="44" height="44" fill="#F5A623"/>
+    <text x="112" y="226" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="24" font-weight="bold" fill="#263238">月間無料枠</text>
+    <text x="112" y="298" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="48" font-weight="bold" fill="#00796B">50件<tspan font-size="24" fill="#5C6B70"> /月</tspan></text>
+    <text x="112" y="336" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="18" fill="#5C6B70">要約・保存の件数(グループ単位・JST月次)</text>
+  </g>
+  <g id="kpi-card-2">
+    <rect x="650" y="170" width="570" height="190" rx="16" fill="#FFFFFF" stroke="#D5E5E2" stroke-width="1.5"/>
+    <rect x="674" y="194" width="6" height="70" rx="3" fill="#00796B"/>
+    <use data-icon="tabler-filled/coin-yen" x="1140" y="194" width="44" height="44" fill="#00796B"/>
+    <text x="702" y="226" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="24" font-weight="bold" fill="#263238">初期費用</text>
+    <text x="702" y="298" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="48" font-weight="bold" fill="#00796B">¥0</text>
+    <text x="702" y="336" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="18" fill="#5C6B70">アカウント作成と接続のみ・機材購入なし</text>
+  </g>
+  <g id="kpi-card-3">
+    <rect x="60" y="380" width="570" height="190" rx="16" fill="#FFFFFF" stroke="#D5E5E2" stroke-width="1.5"/>
+    <rect x="84" y="404" width="6" height="70" rx="3" fill="#4DB6AC"/>
+    <use data-icon="tabler-filled/circle-check" x="550" y="404" width="44" height="44" fill="#4DB6AC"/>
+    <text x="112" y="436" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="24" font-weight="bold" fill="#263238">追加機器</text>
+    <text x="112" y="508" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="48" font-weight="bold" fill="#00796B">不要</text>
+    <text x="112" y="546" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="18" fill="#5C6B70">既存のLINEグループとGoogle Driveをそのまま使う</text>
+  </g>
+  <g id="kpi-card-4">
+    <rect x="650" y="380" width="570" height="190" rx="16" fill="#FFFFFF" stroke="#D5E5E2" stroke-width="1.5"/>
+    <rect x="674" y="404" width="6" height="70" rx="3" fill="#00796B"/>
+    <use data-icon="tabler-filled/cloud" x="1140" y="404" width="44" height="44" fill="#00796B"/>
+    <text x="702" y="436" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="24" font-weight="bold" fill="#263238">ストレージ費</text>
+    <text x="702" y="508" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="48" font-weight="bold" fill="#00796B">¥0</text>
+    <text x="702" y="546" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="18" fill="#5C6B70">保存先は自科のDrive(提供側は資料を保存しない)</text>
+  </g>
+  <g id="cost-structure-note">
+    <rect x="60" y="592" width="1160" height="56" rx="14" fill="#E3F0EE"/>
+    <use data-icon="tabler-filled/bulb" x="88" y="606" width="30" height="30" fill="#00796B"/>
+    <text x="136" y="628" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="18" fill="#263238">従量コストは<tspan font-weight="bold" fill="#00796B">AI要約とサーバーのみで提供側が負担・管理</tspan>。50件/月を超える利用が定着した場合のみ有料プランを別途ご相談</text>
+  </g>
+  <g id="footer">
+    <text x="60" y="684" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="16" fill="#90A4AE">※ 無料枠を超えた場合はグループに通知が届く(枠は翌月に自動リセット)</text>
+    <text x="1220" y="684" text-anchor="end" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="16" fill="#90A4AE">09 / 12</text>
+  </g>
+</svg>

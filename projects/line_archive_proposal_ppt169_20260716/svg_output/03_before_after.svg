@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <g id="bg">
+    <rect width="1280" height="720" fill="#FFFFFF"/>
+  </g>
+  <g id="header">
+    <rect x="60" y="56" width="8" height="76" rx="4" fill="#00796B"/>
+    <text x="88" y="98" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="42" font-weight="bold" fill="#004D40">提案:LINEに貼るだけで、あとは全部自動</text>
+    <text x="88" y="140" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="30" fill="#263238">投稿者の操作は<tspan font-weight="bold" fill="#00796B">今と変わらない</tspan> — 変わるのは後工程だけ</text>
+  </g>
+  <g id="table-header">
+    <rect x="60" y="168" width="230" height="56" rx="10" fill="#F2F8F7"/>
+    <text x="175" y="204" text-anchor="middle" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="24" font-weight="bold" fill="#5C6B70">項目</text>
+    <rect x="306" y="168" width="430" height="56" rx="10" fill="#5C6B70"/>
+    <text x="521" y="204" text-anchor="middle" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="24" font-weight="bold" fill="#FFFFFF">現状(Before)</text>
+    <rect x="752" y="168" width="468" height="56" rx="10" fill="#00796B"/>
+    <text x="966" y="204" text-anchor="middle" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="24" font-weight="bold" fill="#FFFFFF">導入後(After)</text>
+    <rect x="1108" y="156" width="100" height="26" rx="13" fill="#F5A623"/>
+    <text x="1158" y="174" text-anchor="middle" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF">全自動に</text>
+  </g>
+  <g id="row-1">
+    <rect x="60" y="236" width="230" height="58" rx="8" fill="#F2F8F7"/>
+    <text x="175" y="273" text-anchor="middle" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="24" font-weight="bold" fill="#263238">投稿者の操作</text>
+    <rect x="306" y="236" width="430" height="58" rx="8" fill="#FFFFFF" stroke="#D5E5E2" stroke-width="1"/>
+    <text x="521" y="273" text-anchor="middle" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="24" fill="#5C6B70">LINEに貼る + Dropbox再共有</text>
+    <rect x="752" y="236" width="468" height="58" rx="8" fill="#E3F0EE" stroke="#00796B" stroke-width="1.5"/>
+    <use data-icon="tabler-filled/circle-check" x="772" y="252" width="26" height="26" fill="#2E7D32"/>
+    <text x="812" y="273" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="24" font-weight="bold" fill="#263238">LINEに貼る<tspan fill="#00796B">だけ</tspan></text>
+  </g>
+  <g id="row-2">
+    <rect x="60" y="300" width="230" height="58" rx="8" fill="#F2F8F7"/>
+    <text x="175" y="337" text-anchor="middle" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="24" font-weight="bold" fill="#263238">命名</text>
+    <rect x="306" y="300" width="430" height="58" rx="8" fill="#FFFFFF" stroke="#D5E5E2" stroke-width="1"/>
+    <text x="521" y="337" text-anchor="middle" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="24" fill="#5C6B70">手作業</text>
+    <rect x="752" y="300" width="468" height="58" rx="8" fill="#E3F0EE" stroke="#00796B" stroke-width="1.5"/>
+    <use data-icon="tabler-filled/circle-check" x="772" y="316" width="26" height="26" fill="#2E7D32"/>
+    <text x="812" y="337" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="24" font-weight="bold" fill="#263238">自動(日付_種別_内容ラベル)</text>
+  </g>
+  <g id="row-3">
+    <rect x="60" y="364" width="230" height="58" rx="8" fill="#F2F8F7"/>
+    <text x="175" y="401" text-anchor="middle" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="24" font-weight="bold" fill="#263238">整理</text>
+    <rect x="306" y="364" width="430" height="58" rx="8" fill="#FFFFFF" stroke="#D5E5E2" stroke-width="1"/>
+    <text x="521" y="401" text-anchor="middle" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="24" fill="#5C6B70">手作業 / されない</text>
+    <rect x="752" y="364" width="468" height="58" rx="8" fill="#E3F0EE" stroke="#00796B" stroke-width="1.5"/>
+    <use data-icon="tabler-filled/circle-check" x="772" y="380" width="26" height="26" fill="#2E7D32"/>
+    <text x="812" y="401" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="24" font-weight="bold" fill="#263238">月別フォルダに自動分類</text>
+  </g>
+  <g id="row-4">
+    <rect x="60" y="428" width="230" height="58" rx="8" fill="#F2F8F7"/>
+    <text x="175" y="465" text-anchor="middle" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="24" font-weight="bold" fill="#263238">要約</text>
+    <rect x="306" y="428" width="430" height="58" rx="8" fill="#FFFFFF" stroke="#D5E5E2" stroke-width="1"/>
+    <text x="521" y="465" text-anchor="middle" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="24" fill="#5C6B70">なし</text>
+    <rect x="752" y="428" width="468" height="58" rx="8" fill="#E3F0EE" stroke="#00796B" stroke-width="1.5"/>
+    <use data-icon="tabler-filled/circle-check" x="772" y="444" width="26" height="26" fill="#2E7D32"/>
+    <text x="812" y="465" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="24" font-weight="bold" fill="#263238">AIが日本語の要点+タグを生成</text>
+  </g>
+  <g id="row-5">
+    <rect x="60" y="492" width="230" height="58" rx="8" fill="#F2F8F7"/>
+    <text x="175" y="529" text-anchor="middle" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="24" font-weight="bold" fill="#263238">探す</text>
+    <rect x="306" y="492" width="430" height="58" rx="8" fill="#FFFFFF" stroke="#D5E5E2" stroke-width="1"/>
+    <text x="521" y="529" text-anchor="middle" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="24" fill="#5C6B70">LINEを遡る / Dropboxを探す</text>
+    <rect x="752" y="492" width="468" height="58" rx="8" fill="#E3F0EE" stroke="#00796B" stroke-width="1.5"/>
+    <use data-icon="tabler-filled/circle-check" x="772" y="508" width="26" height="26" fill="#2E7D32"/>
+    <text x="812" y="529" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="24" font-weight="bold" fill="#263238">索引を時系列で一覧・検索</text>
+  </g>
+  <g id="row-6">
+    <rect x="60" y="556" width="230" height="58" rx="8" fill="#F2F8F7"/>
+    <text x="175" y="593" text-anchor="middle" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="24" font-weight="bold" fill="#263238">継続性</text>
+    <rect x="306" y="556" width="430" height="58" rx="8" fill="#FFFFFF" stroke="#D5E5E2" stroke-width="1"/>
+    <text x="521" y="593" text-anchor="middle" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="24" fill="#5C6B70">担当者の善意に依存</text>
+    <rect x="752" y="556" width="468" height="58" rx="8" fill="#E3F0EE" stroke="#00796B" stroke-width="1.5"/>
+    <use data-icon="tabler-filled/circle-check" x="772" y="572" width="26" height="26" fill="#2E7D32"/>
+    <text x="812" y="593" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="24" font-weight="bold" fill="#263238">投稿するだけで自動継続</text>
+  </g>
+  <g id="footer">
+    <text x="60" y="684" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="16" fill="#90A4AE">※ 投稿する側の操作・ルールは現状と同一 — 追加の手順は一切発生しない</text>
+    <text x="1220" y="684" text-anchor="end" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="16" fill="#90A4AE">03 / 12</text>
+  </g>
+</svg>

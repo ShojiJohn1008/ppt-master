@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <g id="bg">
+    <rect width="1280" height="720" fill="#FFFFFF" />
+  </g>
+  <g id="header">
+    <path fill="#00796B" d="M64,56 H64 A4,4 0 0 1 68,60 V128 A4,4 0 0 1 64,132 H64 A4,4 0 0 1 60,128 V60 A4,4 0 0 1 64,56 Z" />
+    <text x="88" y="98" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="42" font-weight="bold" fill="#004D40">提案:LINEに貼るだけで、あとは全部自動</text>
+    <text x="88" y="140" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="30" fill="#263238">投稿者の操作は<tspan font-weight="bold" fill="#00796B">今と変わらない</tspan> — 変わるのは後工程だけ</text>
+  </g>
+  <g id="table-header">
+    <path fill="#F2F8F7" d="M70,168 H280 A10,10 0 0 1 290,178 V214 A10,10 0 0 1 280,224 H70 A10,10 0 0 1 60,214 V178 A10,10 0 0 1 70,168 Z" />
+    <text x="175" y="204" text-anchor="middle" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="24" font-weight="bold" fill="#5C6B70">項目</text>
+    <path fill="#5C6B70" d="M316,168 H726 A10,10 0 0 1 736,178 V214 A10,10 0 0 1 726,224 H316 A10,10 0 0 1 306,214 V178 A10,10 0 0 1 316,168 Z" />
+    <text x="521" y="204" text-anchor="middle" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="24" font-weight="bold" fill="#FFFFFF">現状(Before)</text>
+    <path fill="#00796B" d="M762,168 H1210 A10,10 0 0 1 1220,178 V214 A10,10 0 0 1 1210,224 H762 A10,10 0 0 1 752,214 V178 A10,10 0 0 1 762,168 Z" />
+    <text x="966" y="204" text-anchor="middle" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="24" font-weight="bold" fill="#FFFFFF">導入後(After)</text>
+    <path fill="#F5A623" d="M1121,156 H1195 A13,13 0 0 1 1208,169 V169 A13,13 0 0 1 1195,182 H1121 A13,13 0 0 1 1108,169 V169 A13,13 0 0 1 1121,156 Z" />
+    <text x="1158" y="174" text-anchor="middle" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF">全自動に</text>
+  </g>
+  <g id="row-1">
+    <path fill="#F2F8F7" d="M68,236 H282 A8,8 0 0 1 290,244 V286 A8,8 0 0 1 282,294 H68 A8,8 0 0 1 60,286 V244 A8,8 0 0 1 68,236 Z" />
+    <text x="175" y="273" text-anchor="middle" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="24" font-weight="bold" fill="#263238">投稿者の操作</text>
+    <path fill="#FFFFFF" stroke="#D5E5E2" stroke-width="1" d="M314,236 H728 A8,8 0 0 1 736,244 V286 A8,8 0 0 1 728,294 H314 A8,8 0 0 1 306,286 V244 A8,8 0 0 1 314,236 Z" />
+    <text x="521" y="273" text-anchor="middle" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="24" fill="#5C6B70">LINEに貼る + Dropbox再共有</text>
+    <path fill="#E3F0EE" stroke="#00796B" stroke-width="1.5" d="M760,236 H1212 A8,8 0 0 1 1220,244 V286 A8,8 0 0 1 1212,294 H760 A8,8 0 0 1 752,286 V244 A8,8 0 0 1 760,236 Z" />
+    
+  <g transform="translate(772, 252) scale(1.08333)" fill="#2E7D32">
+    <path d="M17 3.34a10 10 0 1 1 -14.995 8.984l-.005 -.324l.005 -.324a10 10 0 0 1 14.995 -8.336zm-1.293 5.953a1 1 0 0 0 -1.32 -.083l-.094 .083l-3.293 3.292l-1.293 -1.292l-.094 -.083a1 1 0 0 0 -1.403 1.403l.083 .094l2 2l.094 .083a1 1 0 0 0 1.226 0l.094 -.083l4 -4l.083 -.094a1 1 0 0 0 -.083 -1.32z" />
+  </g>
+    <text x="812" y="273" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="24" font-weight="bold" fill="#263238">LINEに貼る<tspan fill="#00796B">だけ</tspan></text>
+  </g>
+  <g id="row-2">
+    <path fill="#F2F8F7" d="M68,300 H282 A8,8 0 0 1 290,308 V350 A8,8 0 0 1 282,358 H68 A8,8 0 0 1 60,350 V308 A8,8 0 0 1 68,300 Z" />
+    <text x="175" y="337" text-anchor="middle" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="24" font-weight="bold" fill="#263238">命名</text>
+    <path fill="#FFFFFF" stroke="#D5E5E2" stroke-width="1" d="M314,300 H728 A8,8 0 0 1 736,308 V350 A8,8 0 0 1 728,358 H314 A8,8 0 0 1 306,350 V308 A8,8 0 0 1 314,300 Z" />
+    <text x="521" y="337" text-anchor="middle" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="24" fill="#5C6B70">手作業</text>
+    <path fill="#E3F0EE" stroke="#00796B" stroke-width="1.5" d="M760,300 H1212 A8,8 0 0 1 1220,308 V350 A8,8 0 0 1 1212,358 H760 A8,8 0 0 1 752,350 V308 A8,8 0 0 1 760,300 Z" />
+    
+  <g transform="translate(772, 316) scale(1.08333)" fill="#2E7D32">
+    <path d="M17 3.34a10 10 0 1 1 -14.995 8.984l-.005 -.324l.005 -.324a10 10 0 0 1 14.995 -8.336zm-1.293 5.953a1 1 0 0 0 -1.32 -.083l-.094 .083l-3.293 3.292l-1.293 -1.292l-.094 -.083a1 1 0 0 0 -1.403 1.403l.083 .094l2 2l.094 .083a1 1 0 0 0 1.226 0l.094 -.083l4 -4l.083 -.094a1 1 0 0 0 -.083 -1.32z" />
+  </g>
+    <text x="812" y="337" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="24" font-weight="bold" fill="#263238">自動(日付_種別_内容ラベル)</text>
+  </g>
+  <g id="row-3">
+    <path fill="#F2F8F7" d="M68,364 H282 A8,8 0 0 1 290,372 V414 A8,8 0 0 1 282,422 H68 A8,8 0 0 1 60,414 V372 A8,8 0 0 1 68,364 Z" />
+    <text x="175" y="401" text-anchor="middle" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="24" font-weight="bold" fill="#263238">整理</text>
+    <path fill="#FFFFFF" stroke="#D5E5E2" stroke-width="1" d="M314,364 H728 A8,8 0 0 1 736,372 V414 A8,8 0 0 1 728,422 H314 A8,8 0 0 1 306,414 V372 A8,8 0 0 1 314,364 Z" />
+    <text x="521" y="401" text-anchor="middle" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="24" fill="#5C6B70">手作業 / されない</text>
+    <path fill="#E3F0EE" stroke="#00796B" stroke-width="1.5" d="M760,364 H1212 A8,8 0 0 1 1220,372 V414 A8,8 0 0 1 1212,422 H760 A8,8 0 0 1 752,414 V372 A8,8 0 0 1 760,364 Z" />
+    
+  <g transform="translate(772, 380) scale(1.08333)" fill="#2E7D32">
+    <path d="M17 3.34a10 10 0 1 1 -14.995 8.984l-.005 -.324l.005 -.324a10 10 0 0 1 14.995 -8.336zm-1.293 5.953a1 1 0 0 0 -1.32 -.083l-.094 .083l-3.293 3.292l-1.293 -1.292l-.094 -.083a1 1 0 0 0 -1.403 1.403l.083 .094l2 2l.094 .083a1 1 0 0 0 1.226 0l.094 -.083l4 -4l.083 -.094a1 1 0 0 0 -.083 -1.32z" />
+  </g>
+    <text x="812" y="401" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="24" font-weight="bold" fill="#263238">月別フォルダに自動分類</text>
+  </g>
+  <g id="row-4">
+    <path fill="#F2F8F7" d="M68,428 H282 A8,8 0 0 1 290,436 V478 A8,8 0 0 1 282,486 H68 A8,8 0 0 1 60,478 V436 A8,8 0 0 1 68,428 Z" />
+    <text x="175" y="465" text-anchor="middle" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="24" font-weight="bold" fill="#263238">要約</text>
+    <path fill="#FFFFFF" stroke="#D5E5E2" stroke-width="1" d="M314,428 H728 A8,8 0 0 1 736,436 V478 A8,8 0 0 1 728,486 H314 A8,8 0 0 1 306,478 V436 A8,8 0 0 1 314,428 Z" />
+    <text x="521" y="465" text-anchor="middle" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="24" fill="#5C6B70">なし</text>
+    <path fill="#E3F0EE" stroke="#00796B" stroke-width="1.5" d="M760,428 H1212 A8,8 0 0 1 1220,436 V478 A8,8 0 0 1 1212,486 H760 A8,8 0 0 1 752,478 V436 A8,8 0 0 1 760,428 Z" />
+    
+  <g transform="translate(772, 444) scale(1.08333)" fill="#2E7D32">
+    <path d="M17 3.34a10 10 0 1 1 -14.995 8.984l-.005 -.324l.005 -.324a10 10 0 0 1 14.995 -8.336zm-1.293 5.953a1 1 0 0 0 -1.32 -.083l-.094 .083l-3.293 3.292l-1.293 -1.292l-.094 -.083a1 1 0 0 0 -1.403 1.403l.083 .094l2 2l.094 .083a1 1 0 0 0 1.226 0l.094 -.083l4 -4l.083 -.094a1 1 0 0 0 -.083 -1.32z" />
+  </g>
+    <text x="812" y="465" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="24" font-weight="bold" fill="#263238">AIが日本語の要点+タグを生成</text>
+  </g>
+  <g id="row-5">
+    <path fill="#F2F8F7" d="M68,492 H282 A8,8 0 0 1 290,500 V542 A8,8 0 0 1 282,550 H68 A8,8 0 0 1 60,542 V500 A8,8 0 0 1 68,492 Z" />
+    <text x="175" y="529" text-anchor="middle" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="24" font-weight="bold" fill="#263238">探す</text>
+    <path fill="#FFFFFF" stroke="#D5E5E2" stroke-width="1" d="M314,492 H728 A8,8 0 0 1 736,500 V542 A8,8 0 0 1 728,550 H314 A8,8 0 0 1 306,542 V500 A8,8 0 0 1 314,492 Z" />
+    <text x="521" y="529" text-anchor="middle" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="24" fill="#5C6B70">LINEを遡る / Dropboxを探す</text>
+    <path fill="#E3F0EE" stroke="#00796B" stroke-width="1.5" d="M760,492 H1212 A8,8 0 0 1 1220,500 V542 A8,8 0 0 1 1212,550 H760 A8,8 0 0 1 752,542 V500 A8,8 0 0 1 760,492 Z" />
+    
+  <g transform="translate(772, 508) scale(1.08333)" fill="#2E7D32">
+    <path d="M17 3.34a10 10 0 1 1 -14.995 8.984l-.005 -.324l.005 -.324a10 10 0 0 1 14.995 -8.336zm-1.293 5.953a1 1 0 0 0 -1.32 -.083l-.094 .083l-3.293 3.292l-1.293 -1.292l-.094 -.083a1 1 0 0 0 -1.403 1.403l.083 .094l2 2l.094 .083a1 1 0 0 0 1.226 0l.094 -.083l4 -4l.083 -.094a1 1 0 0 0 -.083 -1.32z" />
+  </g>
+    <text x="812" y="529" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="24" font-weight="bold" fill="#263238">索引を時系列で一覧・検索</text>
+  </g>
+  <g id="row-6">
+    <path fill="#F2F8F7" d="M68,556 H282 A8,8 0 0 1 290,564 V606 A8,8 0 0 1 282,614 H68 A8,8 0 0 1 60,606 V564 A8,8 0 0 1 68,556 Z" />
+    <text x="175" y="593" text-anchor="middle" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="24" font-weight="bold" fill="#263238">継続性</text>
+    <path fill="#FFFFFF" stroke="#D5E5E2" stroke-width="1" d="M314,556 H728 A8,8 0 0 1 736,564 V606 A8,8 0 0 1 728,614 H314 A8,8 0 0 1 306,606 V564 A8,8 0 0 1 314,556 Z" />
+    <text x="521" y="593" text-anchor="middle" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="24" fill="#5C6B70">担当者の善意に依存</text>
+    <path fill="#E3F0EE" stroke="#00796B" stroke-width="1.5" d="M760,556 H1212 A8,8 0 0 1 1220,564 V606 A8,8 0 0 1 1212,614 H760 A8,8 0 0 1 752,606 V564 A8,8 0 0 1 760,556 Z" />
+    
+  <g transform="translate(772, 572) scale(1.08333)" fill="#2E7D32">
+    <path d="M17 3.34a10 10 0 1 1 -14.995 8.984l-.005 -.324l.005 -.324a10 10 0 0 1 14.995 -8.336zm-1.293 5.953a1 1 0 0 0 -1.32 -.083l-.094 .083l-3.293 3.292l-1.293 -1.292l-.094 -.083a1 1 0 0 0 -1.403 1.403l.083 .094l2 2l.094 .083a1 1 0 0 0 1.226 0l.094 -.083l4 -4l.083 -.094a1 1 0 0 0 -.083 -1.32z" />
+  </g>
+    <text x="812" y="593" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="24" font-weight="bold" fill="#263238">投稿するだけで自動継続</text>
+  </g>
+  <g id="footer">
+    <text x="60" y="684" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="16" fill="#90A4AE">※ 投稿する側の操作・ルールは現状と同一 — 追加の手順は一切発生しない</text>
+    <text x="1220" y="684" text-anchor="end" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="16" fill="#90A4AE">03 / 12</text>
+  </g>
+</svg>

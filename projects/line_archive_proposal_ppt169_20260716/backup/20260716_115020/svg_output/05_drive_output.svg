@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <g id="bg">
+    <rect width="1280" height="720" fill="#FFFFFF"/>
+  </g>
+  <g id="header">
+    <rect x="60" y="56" width="8" height="76" rx="4" fill="#00796B"/>
+    <text x="88" y="98" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="42" font-weight="bold" fill="#004D40">命名・分類・索引まで済んだ状態で残る</text>
+    <text x="88" y="140" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="30" fill="#263238">日付+内容ラベルで命名、月別に分類、<tspan font-weight="bold" fill="#00796B">要約つき索引</tspan>から引ける</text>
+  </g>
+  <g id="drive-tree-panel">
+    <rect x="60" y="176" width="430" height="436" rx="14" fill="#004D40"/>
+    <use data-icon="tabler-filled/folder" x="88" y="198" width="32" height="32" fill="#F5A623"/>
+    <text x="134" y="222" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="24" font-weight="bold" fill="#FFFFFF">診療科のGoogle Drive</text>
+    <line x1="88" y1="244" x2="462" y2="244" stroke="#00796B" stroke-width="2"/>
+    <text x="88" y="282" font-family="Consolas, 'Courier New', monospace" font-size="16" fill="#FFFFFF">
+      <tspan x="88" dy="0" font-weight="bold" fill="#4DB6AC">LINE資料アーカイブ/</tspan>
+      <tspan x="88" dy="28">├─ <tspan fill="#F5A623" font-weight="bold">references.md</tspan> ← 時系列索引</tspan>
+      <tspan x="88" dy="28">├─ <tspan fill="#4DB6AC">files/</tspan></tspan>
+      <tspan x="88" dy="28">│   └─ <tspan fill="#4DB6AC">2026-06/</tspan></tspan>
+      <tspan x="88" dy="28">│      ├─ 2026-06-27_PDF_糖尿病診療</tspan>
+      <tspan x="88" dy="28">│      │   ガイドラインの外来管理.pdf</tspan>
+      <tspan x="88" dy="28">│      └─ 2026-06-30_FILE_勉強会資料.pptx</tspan>
+      <tspan x="88" dy="28">└─ <tspan fill="#4DB6AC">web/</tspan></tspan>
+      <tspan x="88" dy="28">    └─ <tspan fill="#4DB6AC">2026-06/</tspan></tspan>
+      <tspan x="88" dy="28">       └─ 2026-06-27_URL_抗菌薬選択</tspan>
+      <tspan x="88" dy="28">           の初期対応.md</tspan>
+    </text>
+    <text x="88" y="592" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="18" fill="#D5E5E2">ファイル名 = <tspan font-weight="bold" fill="#F5A623">日付_種別_内容ラベル</tspan> で自動命名</text>
+  </g>
+  <g id="references-card">
+    <rect x="520" y="176" width="700" height="436" rx="14" fill="#F2F8F7"/>
+    <use data-icon="tabler-filled/file-description" x="548" y="198" width="32" height="32" fill="#00796B"/>
+    <text x="594" y="222" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="24" font-weight="bold" fill="#263238">references.md(時系列の索引)</text>
+    <rect x="1090" y="196" width="106" height="32" rx="16" fill="#F5A623"/>
+    <text x="1143" y="218" text-anchor="middle" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF">自動追記</text>
+    <rect x="544" y="244" width="652" height="298" rx="12" fill="#FFFFFF"/>
+    <text x="572" y="286" font-family="Consolas, 'Courier New', monospace" font-size="18" font-weight="bold" fill="#00796B">## 2026-06-27</text>
+    <text x="572" y="320" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="18" font-weight="bold" fill="#263238">PDF: 糖尿病診療ガイドラインの外来管理</text>
+    <text x="572" y="352" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="18" fill="#5C6B70">投稿日時: 2026-06-27 13:25 · 投稿者: T先生</text>
+    <text x="572" y="380" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="18" fill="#5C6B70">保存先: Driveリンク(ワンクリックで原本へ)</text>
+    <rect x="572" y="398" width="104" height="30" rx="15" fill="#E3F0EE"/>
+    <text x="624" y="419" text-anchor="middle" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="16" font-weight="bold" fill="#00796B">#糖尿病</text>
+    <rect x="688" y="398" width="88" height="30" rx="15" fill="#E3F0EE"/>
+    <text x="732" y="419" text-anchor="middle" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="16" font-weight="bold" fill="#00796B">#外来</text>
+    <text x="572" y="462" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="18" font-weight="bold" fill="#263238">要約:</text>
+    <text x="572" y="492" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="18" fill="#263238">・外来での血糖管理目標の考え方を整理</text>
+    <text x="572" y="520" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="18" fill="#263238">・高齢者では低血糖リスクを重視</text>
+    <text x="548" y="590" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="18" fill="#5C6B70">開かなくても要点がわかる → <tspan font-weight="bold" fill="#00796B">抄読会の準備・振り返りが速い</tspan></text>
+  </g>
+  <g id="footer">
+    <text x="60" y="684" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="16" fill="#90A4AE">内容ラベルはAI要約の先頭要点から自動生成(要約不可時は元タイトル/ファイル名)</text>
+    <text x="1220" y="684" text-anchor="end" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="16" fill="#90A4AE">05 / 12</text>
+  </g>
+</svg>

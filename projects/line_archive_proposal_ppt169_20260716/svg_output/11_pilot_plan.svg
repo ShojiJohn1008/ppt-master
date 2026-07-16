@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <g id="bg">
+    <rect width="1280" height="720" fill="#FFFFFF"/>
+  </g>
+  <g id="header">
+    <rect x="60" y="56" width="8" height="76" rx="4" fill="#00796B"/>
+    <text x="88" y="98" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="42" font-weight="bold" fill="#004D40">まず3ヶ月、試験導入させてください</text>
+    <text x="88" y="140" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="30" fill="#263238">導入5分・運用負担ゼロ・<tspan font-weight="bold" fill="#00796B">いつでも停止可能</tspan> — 実データで判断できる</text>
+  </g>
+  <g id="phase-chevrons">
+    <polygon points="60,176 400,176 430,223 400,270 60,270" fill="#00796B"/>
+    <text x="230" y="216" text-anchor="middle" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="24" font-weight="bold" fill="#FFFFFF">フェーズ1 導入日</text>
+    <text x="230" y="248" text-anchor="middle" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="18" fill="#E3F0EE">所要 約5分</text>
+    <polygon points="440,176 790,176 820,223 790,270 440,270 470,223" fill="#00796B"/>
+    <text x="640" y="216" text-anchor="middle" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="24" font-weight="bold" fill="#FFFFFF">フェーズ2 運用</text>
+    <text x="640" y="248" text-anchor="middle" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="18" fill="#E3F0EE">約3ヶ月</text>
+    <polygon points="830,176 1180,176 1210,223 1180,270 830,270 860,223" fill="#004D40"/>
+    <text x="1030" y="216" text-anchor="middle" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="24" font-weight="bold" fill="#FFFFFF">フェーズ3 評価</text>
+    <text x="1030" y="248" text-anchor="middle" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="18" fill="#E3F0EE">継続の判断</text>
+  </g>
+  <g id="phase-card-1">
+    <rect x="60" y="290" width="340" height="230" rx="14" fill="#F2F8F7"/>
+    <rect x="60" y="290" width="340" height="6" rx="3" fill="#00796B"/>
+    <use data-icon="tabler-filled/flag" x="84" y="316" width="36" height="36" fill="#00796B"/>
+    <text x="136" y="342" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="18" font-weight="bold" fill="#00796B">やること</text>
+    <text x="84" y="404" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="24" fill="#263238">
+      <tspan x="84" dy="0">・Botをグループに追加</tspan>
+      <tspan x="84" dy="40">・Drive接続(許可1回)</tspan>
+    </text>
+  </g>
+  <g id="phase-card-2">
+    <rect x="470" y="290" width="340" height="230" rx="14" fill="#F2F8F7"/>
+    <rect x="470" y="290" width="340" height="6" rx="3" fill="#00796B"/>
+    <use data-icon="tabler-filled/calendar-event" x="494" y="316" width="36" height="36" fill="#00796B"/>
+    <text x="546" y="342" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="18" font-weight="bold" fill="#00796B">やること</text>
+    <text x="494" y="404" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="24" fill="#263238">
+      <tspan x="494" dy="0">・通常どおり共有するだけ</tspan>
+      <tspan x="494" dy="40">・運用負担ゼロで自動蓄積</tspan>
+    </text>
+  </g>
+  <g id="phase-card-3">
+    <rect x="880" y="290" width="340" height="230" rx="14" fill="#F2F8F7"/>
+    <rect x="880" y="290" width="340" height="6" rx="3" fill="#004D40"/>
+    <use data-icon="tabler-filled/zoom-check" x="904" y="316" width="36" height="36" fill="#004D40"/>
+    <text x="956" y="342" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="18" font-weight="bold" fill="#004D40">評価の観点</text>
+    <text x="904" y="396" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="24" fill="#263238">
+      <tspan x="904" dy="0">・二重投稿が消えたか</tspan>
+      <tspan x="904" dy="40">・蓄積件数と参照のされ方</tspan>
+      <tspan x="904" dy="40">・メンバーの体感</tspan>
+    </text>
+  </g>
+  <g id="reassurance-note">
+    <rect x="60" y="544" width="1160" height="88" rx="14" fill="#E3F0EE"/>
+    <use data-icon="tabler-filled/circle-check" x="88" y="570" width="36" height="36" fill="#2E7D32"/>
+    <text x="144" y="582" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="24" fill="#263238">いつでも停止可能。停止しても<tspan font-weight="bold" fill="#00796B">アーカイブは全て診療科のDriveに残る</tspan></text>
+    <text x="144" y="614" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="18" fill="#5C6B70">開発者が科内にいるため、不具合対応・要望の反映は迅速に行える</text>
+  </g>
+  <g id="footer">
+    <text x="1220" y="684" text-anchor="end" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="16" fill="#90A4AE">11 / 12</text>
+  </g>
+</svg>

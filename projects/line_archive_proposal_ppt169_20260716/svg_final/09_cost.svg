@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <g id="bg">
+    <rect width="1280" height="720" fill="#FFFFFF" />
+  </g>
+  <g id="header">
+    <path fill="#00796B" d="M64,56 H64 A4,4 0 0 1 68,60 V128 A4,4 0 0 1 64,132 H64 A4,4 0 0 1 60,128 V60 A4,4 0 0 1 64,56 Z" />
+    <text x="88" y="98" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="42" font-weight="bold" fill="#004D40">科側の費用負担なしで始められる</text>
+    <text x="88" y="140" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="30" fill="#263238">抄読会・カンファ規模(週数件)なら<tspan font-weight="bold" fill="#F5A623">月50件の無料枠</tspan>に収まる想定</text>
+  </g>
+  <g id="kpi-card-1">
+    <path fill="#FFFFFF" stroke="#D5E5E2" stroke-width="1.5" d="M76,170 H614 A16,16 0 0 1 630,186 V344 A16,16 0 0 1 614,360 H76 A16,16 0 0 1 60,344 V186 A16,16 0 0 1 76,170 Z" />
+    <path fill="#F5A623" d="M87,194 H87 A3,3 0 0 1 90,197 V261 A3,3 0 0 1 87,264 H87 A3,3 0 0 1 84,261 V197 A3,3 0 0 1 87,194 Z" />
+    
+  <g transform="translate(550, 194) scale(1.83333)" fill="#F5A623">
+    <path d="M12.01 2.011a3.2 3.2 0 0 1 2.113 .797l.154 .145l.698 .698a1.2 1.2 0 0 0 .71 .341l.135 .008h1a3.2 3.2 0 0 1 3.195 3.018l.005 .182v1c0 .27 .092 .533 .258 .743l.09 .1l.697 .698a3.2 3.2 0 0 1 .147 4.382l-.145 .154l-.698 .698a1.2 1.2 0 0 0 -.341 .71l-.008 .135v1a3.2 3.2 0 0 1 -3.018 3.195l-.182 .005h-1a1.2 1.2 0 0 0 -.743 .258l-.1 .09l-.698 .697a3.2 3.2 0 0 1 -4.382 .147l-.154 -.145l-.698 -.698a1.2 1.2 0 0 0 -.71 -.341l-.135 -.008h-1a3.2 3.2 0 0 1 -3.195 -3.018l-.005 -.182v-1a1.2 1.2 0 0 0 -.258 -.743l-.09 -.1l-.697 -.698a3.2 3.2 0 0 1 -.147 -4.382l.145 -.154l.698 -.698a1.2 1.2 0 0 0 .341 -.71l.008 -.135v-1l.005 -.182a3.2 3.2 0 0 1 3.013 -3.013l.182 -.005h1a1.2 1.2 0 0 0 .743 -.258l.1 -.09l.698 -.697a3.2 3.2 0 0 1 2.269 -.944zm3.697 7.282a1 1 0 0 0 -1.414 0l-3.293 3.292l-1.293 -1.292l-.094 -.083a1 1 0 0 0 -1.32 1.497l2 2l.094 .083a1 1 0 0 0 1.32 -.083l4 -4l.083 -.094a1 1 0 0 0 -.083 -1.32z" />
+  </g>
+    <text x="112" y="226" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="24" font-weight="bold" fill="#263238">月間無料枠</text>
+    <text x="112" y="298" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="48" font-weight="bold" fill="#00796B">50件<tspan font-size="24" fill="#5C6B70"> /月</tspan></text>
+    <text x="112" y="336" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="18" fill="#5C6B70">要約・保存の件数(グループ単位・JST月次)</text>
+  </g>
+  <g id="kpi-card-2">
+    <path fill="#FFFFFF" stroke="#D5E5E2" stroke-width="1.5" d="M666,170 H1204 A16,16 0 0 1 1220,186 V344 A16,16 0 0 1 1204,360 H666 A16,16 0 0 1 650,344 V186 A16,16 0 0 1 666,170 Z" />
+    <path fill="#00796B" d="M677,194 H677 A3,3 0 0 1 680,197 V261 A3,3 0 0 1 677,264 H677 A3,3 0 0 1 674,261 V197 A3,3 0 0 1 677,194 Z" />
+    
+  <g transform="translate(1140, 194) scale(1.83333)" fill="#00796B">
+    <path d="M17 3.34a10 10 0 1 1 -15 8.66l.005 -.324a10 10 0 0 1 14.995 -8.336zm-1.445 3.828a1 1 0 0 0 -1.387 .277l-2.168 3.251l-2.168 -3.25a1 1 0 0 0 -1.286 -.337l-.1 .059a1 1 0 0 0 -.278 1.387l1.63 2.445h-.798a1 1 0 0 0 -.993 .883l-.007 .117a1 1 0 0 0 1 1h2v1h-2a1 1 0 0 0 -.993 .883l-.007 .117a1 1 0 0 0 1 1h2v1a1 1 0 0 0 .883 .993l.117 .007l.117 -.007a1 1 0 0 0 .883 -.993v-1h2a1 1 0 0 0 .993 -.883l.007 -.117a1 1 0 0 0 -1 -1h-2v-1h2a1 1 0 0 0 .993 -.883l.007 -.117a1 1 0 0 0 -1 -1h-.799l1.631 -2.445a1 1 0 0 0 -.184 -1.317l-.093 -.07z" />
+  </g>
+    <text x="702" y="226" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="24" font-weight="bold" fill="#263238">初期費用</text>
+    <text x="702" y="298" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="48" font-weight="bold" fill="#00796B">¥0</text>
+    <text x="702" y="336" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="18" fill="#5C6B70">アカウント作成と接続のみ・機材購入なし</text>
+  </g>
+  <g id="kpi-card-3">
+    <path fill="#FFFFFF" stroke="#D5E5E2" stroke-width="1.5" d="M76,380 H614 A16,16 0 0 1 630,396 V554 A16,16 0 0 1 614,570 H76 A16,16 0 0 1 60,554 V396 A16,16 0 0 1 76,380 Z" />
+    <path fill="#4DB6AC" d="M87,404 H87 A3,3 0 0 1 90,407 V471 A3,3 0 0 1 87,474 H87 A3,3 0 0 1 84,471 V407 A3,3 0 0 1 87,404 Z" />
+    
+  <g transform="translate(550, 404) scale(1.83333)" fill="#4DB6AC">
+    <path d="M17 3.34a10 10 0 1 1 -14.995 8.984l-.005 -.324l.005 -.324a10 10 0 0 1 14.995 -8.336zm-1.293 5.953a1 1 0 0 0 -1.32 -.083l-.094 .083l-3.293 3.292l-1.293 -1.292l-.094 -.083a1 1 0 0 0 -1.403 1.403l.083 .094l2 2l.094 .083a1 1 0 0 0 1.226 0l.094 -.083l4 -4l.083 -.094a1 1 0 0 0 -.083 -1.32z" />
+  </g>
+    <text x="112" y="436" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="24" font-weight="bold" fill="#263238">追加機器</text>
+    <text x="112" y="508" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="48" font-weight="bold" fill="#00796B">不要</text>
+    <text x="112" y="546" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="18" fill="#5C6B70">既存のLINEグループとGoogle Driveをそのまま使う</text>
+  </g>
+  <g id="kpi-card-4">
+    <path fill="#FFFFFF" stroke="#D5E5E2" stroke-width="1.5" d="M666,380 H1204 A16,16 0 0 1 1220,396 V554 A16,16 0 0 1 1204,570 H666 A16,16 0 0 1 650,554 V396 A16,16 0 0 1 666,380 Z" />
+    <path fill="#00796B" d="M677,404 H677 A3,3 0 0 1 680,407 V471 A3,3 0 0 1 677,474 H677 A3,3 0 0 1 674,471 V407 A3,3 0 0 1 677,404 Z" />
+    
+  <g transform="translate(1140, 404) scale(1.83333)" fill="#00796B">
+    <path d="M10.04 4.305c2.195 -.667 4.615 -.224 6.36 1.176c1.386 1.108 2.188 2.686 2.252 4.34l.003 .212l.091 .003c2.3 .107 4.143 1.961 4.25 4.27l.004 .211c0 2.407 -1.885 4.372 -4.255 4.482l-.21 .005h-11.878l-.222 -.008c-2.94 -.11 -5.317 -2.399 -5.43 -5.263l-.005 -.216c0 -2.747 2.08 -5.01 4.784 -5.417l.114 -.016l.07 -.181c.663 -1.62 2.056 -2.906 3.829 -3.518l.244 -.08z" />
+  </g>
+    <text x="702" y="436" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="24" font-weight="bold" fill="#263238">ストレージ費</text>
+    <text x="702" y="508" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="48" font-weight="bold" fill="#00796B">¥0</text>
+    <text x="702" y="546" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="18" fill="#5C6B70">保存先は自科のDrive(提供側は資料を保存しない)</text>
+  </g>
+  <g id="cost-structure-note">
+    <path fill="#E3F0EE" d="M74,592 H1206 A14,14 0 0 1 1220,606 V634 A14,14 0 0 1 1206,648 H74 A14,14 0 0 1 60,634 V606 A14,14 0 0 1 74,592 Z" />
+    
+  <g transform="translate(88, 606) scale(1.25)" fill="#00796B">
+    <path d="M4 11a1 1 0 0 1 .117 1.993l-.117 .007h-1a1 1 0 0 1 -.117 -1.993l.117 -.007h1z" />
+    <path d="M12 2a1 1 0 0 1 .993 .883l.007 .117v1a1 1 0 0 1 -1.993 .117l-.007 -.117v-1a1 1 0 0 1 1 -1z" />
+    <path d="M21 11a1 1 0 0 1 .117 1.993l-.117 .007h-1a1 1 0 0 1 -.117 -1.993l.117 -.007h1z" />
+    <path d="M4.893 4.893a1 1 0 0 1 1.32 -.083l.094 .083l.7 .7a1 1 0 0 1 -1.32 1.497l-.094 -.083l-.7 -.7a1 1 0 0 1 0 -1.414z" />
+    <path d="M17.693 4.893a1 1 0 0 1 1.497 1.32l-.083 .094l-.7 .7a1 1 0 0 1 -1.497 -1.32l.083 -.094l.7 -.7z" />
+    <path d="M14 18a1 1 0 0 1 1 1a3 3 0 0 1 -6 0a1 1 0 0 1 .883 -.993l.117 -.007h4z" />
+    <path d="M12 6a6 6 0 0 1 3.6 10.8a1 1 0 0 1 -.471 .192l-.129 .008h-6a1 1 0 0 1 -.6 -.2a6 6 0 0 1 3.6 -10.8z" />
+  </g>
+    <text x="136" y="628" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="18" fill="#263238">従量コストは<tspan font-weight="bold" fill="#00796B">AI要約とサーバーのみで提供側が負担・管理</tspan>。50件/月を超える利用が定着した場合のみ有料プランを別途ご相談</text>
+  </g>
+  <g id="footer">
+    <text x="60" y="684" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="16" fill="#90A4AE">※ 無料枠を超えた場合はグループに通知が届く(枠は翌月に自動リセット)</text>
+    <text x="1220" y="684" text-anchor="end" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="16" fill="#90A4AE">09 / 12</text>
+  </g>
+</svg>

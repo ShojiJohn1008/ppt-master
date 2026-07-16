@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <radialGradient id="closeDecorTR" cx="88%" cy="6%" r="50%">
+      <stop offset="0%" stop-color="#00796B" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#00796B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="closeDecorBL" cx="4%" cy="96%" r="42%">
+      <stop offset="0%" stop-color="#4DB6AC" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#4DB6AC" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <g id="bg-decor">
+    <rect width="1280" height="720" fill="#FFFFFF"/>
+    <rect width="1280" height="720" fill="url(#closeDecorTR)"/>
+    <rect width="1280" height="720" fill="url(#closeDecorBL)"/>
+    <rect x="0" y="0" width="1280" height="12" fill="#00796B"/>
+  </g>
+  <g id="closing-kicker">
+    <rect x="548" y="108" width="184" height="46" rx="23" fill="#E3F0EE"/>
+    <text x="640" y="138" text-anchor="middle" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="18" font-weight="bold" fill="#00796B">本日のお願い</text>
+  </g>
+  <g id="closing-message">
+    <text x="640" y="256" text-anchor="middle" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="72" font-weight="bold" fill="#263238">診療科LINEグループでの</text>
+    <text x="640" y="352" text-anchor="middle" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="72" font-weight="bold" fill="#263238"><tspan fill="#00796B">3ヶ月の試験導入</tspan>のご承認を</text>
+    <rect x="520" y="382" width="240" height="10" rx="5" fill="#F5A623"/>
+  </g>
+  <g id="benefit-1">
+    <use data-icon="tabler-filled/bolt" x="230" y="452" width="40" height="40" fill="#F5A623"/>
+    <text x="250" y="534" text-anchor="middle" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="24" font-weight="bold" fill="#263238">手作業ゼロ</text>
+    <text x="250" y="566" text-anchor="middle" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="18" fill="#5C6B70">二重投稿・手作業整理の廃止</text>
+  </g>
+  <g id="benefit-2">
+    <use data-icon="tabler-filled/archive" x="620" y="452" width="40" height="40" fill="#00796B"/>
+    <text x="640" y="534" text-anchor="middle" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="24" font-weight="bold" fill="#263238">流れず蓄積</text>
+    <text x="640" y="566" text-anchor="middle" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="18" fill="#5C6B70">共有知が自動で資産になる</text>
+  </g>
+  <g id="benefit-3">
+    <use data-icon="tabler-filled/bulb" x="1010" y="452" width="40" height="40" fill="#4DB6AC"/>
+    <text x="1030" y="534" text-anchor="middle" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="24" font-weight="bold" fill="#263238">すぐ探せる</text>
+    <text x="1030" y="566" text-anchor="middle" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="18" fill="#5C6B70">要約つき索引で検索・準備が速い</text>
+  </g>
+  <g id="closing-reassurance">
+    <text x="640" y="640" text-anchor="middle" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="18" fill="#5C6B70">パイロットはいつでも停止できます。それまでのアーカイブは全て診療科のDriveに残ります。</text>
+  </g>
+  <g id="footer">
+    <text x="1220" y="684" text-anchor="end" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="16" fill="#90A4AE">12 / 12</text>
+  </g>
+</svg>

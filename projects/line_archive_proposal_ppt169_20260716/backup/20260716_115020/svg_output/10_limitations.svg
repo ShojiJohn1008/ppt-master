@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <g id="bg">
+    <rect width="1280" height="720" fill="#FFFFFF"/>
+  </g>
+  <g id="header">
+    <rect x="60" y="56" width="8" height="76" rx="4" fill="#00796B"/>
+    <text x="88" y="98" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="42" font-weight="bold" fill="#004D40">現時点の制約は5つ — すべて把握済み</text>
+    <text x="88" y="140" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="30" fill="#263238">できないことを<tspan font-weight="bold" fill="#00796B">先に共有</tspan> — 利用状況を見ながら優先順位をつけて対応する</text>
+  </g>
+  <g id="limit-track">
+    <line x1="100" y1="210" x2="100" y2="554" stroke="#D5E5E2" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <g id="limit-item-1">
+    <circle cx="100" cy="210" r="22" fill="#C05621"/>
+    <text x="100" y="217" text-anchor="middle" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="20" font-weight="bold" fill="#FFFFFF">1</text>
+    <rect x="150" y="173" width="1070" height="74" rx="10" fill="#F2F8F7"/>
+    <rect x="150" y="173" width="6" height="74" rx="3" fill="#C05621"/>
+    <text x="184" y="204" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="24" font-weight="bold" fill="#263238">導入前の履歴は取得できない</text>
+    <text x="184" y="234" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="18" fill="#5C6B70">アーカイブの対象はBotがグループに参加した後の投稿から</text>
+    <rect x="1064" y="194" width="132" height="32" rx="16" fill="#FFFFFF"/>
+    <text x="1130" y="216" text-anchor="middle" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="16" font-weight="bold" fill="#00796B">運用前提</text>
+  </g>
+  <g id="limit-item-2">
+    <circle cx="100" cy="296" r="22" fill="#C05621"/>
+    <text x="100" y="303" text-anchor="middle" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="20" font-weight="bold" fill="#FFFFFF">2</text>
+    <rect x="150" y="259" width="1070" height="74" rx="10" fill="#F2F8F7"/>
+    <rect x="150" y="259" width="6" height="74" rx="3" fill="#C05621"/>
+    <text x="184" y="290" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="24" font-weight="bold" fill="#263238">スキャン(画像)PDFのOCR未対応</text>
+    <text x="184" y="320" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="18" fill="#5C6B70">画像だけのPDFは保存のみで、要約は付かない</text>
+    <rect x="1064" y="280" width="132" height="32" rx="16" fill="#FFFFFF"/>
+    <text x="1130" y="302" text-anchor="middle" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="16" font-weight="bold" fill="#00796B">今後対応</text>
+  </g>
+  <g id="limit-item-3">
+    <circle cx="100" cy="382" r="22" fill="#C05621"/>
+    <text x="100" y="389" text-anchor="middle" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="20" font-weight="bold" fill="#FFFFFF">3</text>
+    <rect x="150" y="345" width="1070" height="74" rx="10" fill="#F2F8F7"/>
+    <rect x="150" y="345" width="6" height="74" rx="3" fill="#C05621"/>
+    <text x="184" y="376" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="24" font-weight="bold" fill="#263238">長文PDFは冒頭部分からの要約</text>
+    <text x="184" y="406" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="18" fill="#5C6B70">要約は先頭部分に基づく(保存自体は全文がそのまま残る)</text>
+    <rect x="1064" y="366" width="132" height="32" rx="16" fill="#FFFFFF"/>
+    <text x="1130" y="388" text-anchor="middle" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="16" font-weight="bold" fill="#00796B">今後対応</text>
+  </g>
+  <g id="limit-item-4">
+    <circle cx="100" cy="468" r="22" fill="#C05621"/>
+    <text x="100" y="475" text-anchor="middle" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="20" font-weight="bold" fill="#FFFFFF">4</text>
+    <rect x="150" y="431" width="1070" height="74" rx="10" fill="#F2F8F7"/>
+    <rect x="150" y="431" width="6" height="74" rx="3" fill="#C05621"/>
+    <text x="184" y="462" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="24" font-weight="bold" fill="#263238">同一資料の重複排除は未対応</text>
+    <text x="184" y="492" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="18" fill="#5C6B70">同じURL・ファイルを2回貼ると2件保存される</text>
+    <rect x="1064" y="452" width="132" height="32" rx="16" fill="#FFFFFF"/>
+    <text x="1130" y="474" text-anchor="middle" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="16" font-weight="bold" fill="#00796B">今後対応</text>
+  </g>
+  <g id="limit-item-5">
+    <circle cx="100" cy="554" r="22" fill="#C05621"/>
+    <text x="100" y="561" text-anchor="middle" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="20" font-weight="bold" fill="#FFFFFF">5</text>
+    <rect x="150" y="517" width="1070" height="74" rx="10" fill="#F2F8F7"/>
+    <rect x="150" y="517" width="6" height="74" rx="3" fill="#C05621"/>
+    <text x="184" y="548" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="24" font-weight="bold" fill="#263238">メッセージの送信取消に未対応</text>
+    <text x="184" y="578" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="18" fill="#5C6B70">取消しても保存済みの資料は残る(必要ならDrive上で手動削除できる)</text>
+    <rect x="1064" y="538" width="132" height="32" rx="16" fill="#FFFFFF"/>
+    <text x="1130" y="560" text-anchor="middle" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="16" font-weight="bold" fill="#00796B">運用でカバー</text>
+  </g>
+  <g id="footer">
+    <text x="60" y="684" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="16" fill="#90A4AE">導入判断の材料として、現時点でできないことも透明に共有します</text>
+    <text x="1220" y="684" text-anchor="end" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="16" fill="#90A4AE">10 / 12</text>
+  </g>
+</svg>

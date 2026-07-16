@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <g id="bg">
+    <rect width="1280" height="720" fill="#FFFFFF" />
+  </g>
+  <g id="header">
+    <path fill="#00796B" d="M64,56 H64 A4,4 0 0 1 68,60 V128 A4,4 0 0 1 64,132 H64 A4,4 0 0 1 60,128 V60 A4,4 0 0 1 64,56 Z" />
+    <text x="88" y="98" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="42" font-weight="bold" fill="#004D40">蓄積した資料を「探せる」画面へ</text>
+    <text x="88" y="140" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="30" fill="#263238">Driveに貯まった索引を<tspan font-weight="bold" fill="#00796B">検索・絞り込み・要約つき</tspan>で一覧できる閲覧画面を開発中</text>
+  </g>
+  <g id="browser-mock">
+    <path fill="#FFFFFF" stroke="#D5E5E2" stroke-width="2" d="M204,168 H1076 A14,14 0 0 1 1090,182 V544 A14,14 0 0 1 1076,558 H204 A14,14 0 0 1 190,544 V182 A14,14 0 0 1 204,168 Z" />
+    <path d="M 204 168 h 872 a 14 14 0 0 1 14 14 v 34 h -900 v -34 a 14 14 0 0 1 14 -14 Z" fill="#E3F0EE" />
+    <circle cx="222" cy="192" r="6" fill="#C05621" />
+    <circle cx="246" cy="192" r="6" fill="#F5A623" />
+    <circle cx="270" cy="192" r="6" fill="#2E7D32" />
+    <path fill="#FFFFFF" d="M314,178 H706 A14,14 0 0 1 720,192 V192 A14,14 0 0 1 706,206 H314 A14,14 0 0 1 300,192 V192 A14,14 0 0 1 314,178 Z" />
+    <text x="510" y="197" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="16" fill="#5C6B70">archive-dashboard.example.jp</text>
+    <path fill="#F5A623" d="M998,178 H1058 A14,14 0 0 1 1072,192 V192 A14,14 0 0 1 1058,206 H998 A14,14 0 0 1 984,192 V192 A14,14 0 0 1 998,178 Z" />
+    <text x="1028" y="197" text-anchor="middle" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF">開発中</text>
+    <path fill="#F2F8F7" d="M242,236 H718 A22,22 0 0 1 740,258 V258 A22,22 0 0 1 718,280 H242 A22,22 0 0 1 220,258 V258 A22,22 0 0 1 242,236 Z" />
+    
+  <g transform="translate(240, 246)" fill="#90A4AE">
+    <path d="M14 3.072a8 8 0 0 1 2.32 11.834l5.387 5.387a1 1 0 0 1 -1.414 1.414l-5.388 -5.387a8 8 0 1 1 -.905 -13.249" />
+  </g>
+    <text x="280" y="266" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="18" fill="#90A4AE">キーワード・タグで検索…</text>
+    <path fill="#E3F0EE" d="M779,243 H849 A15,15 0 0 1 864,258 V258 A15,15 0 0 1 849,273 H779 A15,15 0 0 1 764,258 V258 A15,15 0 0 1 779,243 Z" />
+    <text x="814" y="264" text-anchor="middle" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="16" font-weight="bold" fill="#00796B">#糖尿病</text>
+    <path fill="#E3F0EE" d="M887,243 H957 A15,15 0 0 1 972,258 V258 A15,15 0 0 1 957,273 H887 A15,15 0 0 1 872,258 V258 A15,15 0 0 1 887,243 Z" />
+    <text x="922" y="264" text-anchor="middle" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="16" font-weight="bold" fill="#00796B">#感染症</text>
+    <path fill="#E3F0EE" d="M995,243 H1049 A15,15 0 0 1 1064,258 V258 A15,15 0 0 1 1049,273 H995 A15,15 0 0 1 980,258 V258 A15,15 0 0 1 995,243 Z" />
+    <text x="1022" y="264" text-anchor="middle" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="16" font-weight="bold" fill="#00796B">#救急</text>
+    <line x1="220" y1="296" x2="1060" y2="296" stroke="#D5E5E2" stroke-width="1" />
+    <path fill="#00796B" d="M226,312 H270 A6,6 0 0 1 276,318 V334 A6,6 0 0 1 270,340 H226 A6,6 0 0 1 220,334 V318 A6,6 0 0 1 226,312 Z" />
+    <text x="248" y="332" text-anchor="middle" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF">PDF</text>
+    <text x="292" y="332" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="24" font-weight="bold" fill="#263238">糖尿病診療ガイドラインの外来管理</text>
+    <text x="292" y="360" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="18" fill="#5C6B70">外来での血糖管理目標の考え方を整理</text>
+    <text x="1000" y="332" text-anchor="end" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="16" fill="#90A4AE">2026-06-27</text>
+    
+  <g transform="translate(1024, 314)" fill="#00796B">
+    <path d="M12 5a1 1 0 0 1 0 2h-6a1 1 0 0 0 -1 1v10a1 1 0 0 0 1 1h10a1 1 0 0 0 1 -1v-6a1 1 0 0 1 2 0v6a3 3 0 0 1 -3 3h-10a3 3 0 0 1 -3 -3v-10a3 3 0 0 1 3 -3zm3 -2h5l.075 .003l.126 .017l.111 .03l.111 .044l.098 .052l.096 .067l.09 .08q .054 .053 .097 .112l.071 .11l.054 .114l.035 .105l.03 .148l.006 .118v5a1 1 0 0 1 -2 0v-2.586l-7.293 7.293a1 1 0 0 1 -1.414 -1.414l7.291 -7.293h-2.584a1 1 0 0 1 0 -2" />
+  </g>
+    <line x1="220" y1="376" x2="1060" y2="376" stroke="#D5E5E2" stroke-width="1" />
+    <path fill="#4DB6AC" d="M226,392 H270 A6,6 0 0 1 276,398 V414 A6,6 0 0 1 270,420 H226 A6,6 0 0 1 220,414 V398 A6,6 0 0 1 226,392 Z" />
+    <text x="248" y="412" text-anchor="middle" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF">URL</text>
+    <text x="292" y="412" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="24" font-weight="bold" fill="#263238">抗菌薬選択の初期対応</text>
+    <text x="292" y="440" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="18" fill="#5C6B70">初期対応での抗菌薬選択フローを解説</text>
+    <text x="1000" y="412" text-anchor="end" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="16" fill="#90A4AE">2026-06-27</text>
+    
+  <g transform="translate(1024, 394)" fill="#00796B">
+    <path d="M12 5a1 1 0 0 1 0 2h-6a1 1 0 0 0 -1 1v10a1 1 0 0 0 1 1h10a1 1 0 0 0 1 -1v-6a1 1 0 0 1 2 0v6a3 3 0 0 1 -3 3h-10a3 3 0 0 1 -3 -3v-10a3 3 0 0 1 3 -3zm3 -2h5l.075 .003l.126 .017l.111 .03l.111 .044l.098 .052l.096 .067l.09 .08q .054 .053 .097 .112l.071 .11l.054 .114l.035 .105l.03 .148l.006 .118v5a1 1 0 0 1 -2 0v-2.586l-7.293 7.293a1 1 0 0 1 -1.414 -1.414l7.291 -7.293h-2.584a1 1 0 0 1 0 -2" />
+  </g>
+    <line x1="220" y1="456" x2="1060" y2="456" stroke="#D5E5E2" stroke-width="1" />
+    <path fill="#00796B" d="M226,472 H270 A6,6 0 0 1 276,478 V494 A6,6 0 0 1 270,500 H226 A6,6 0 0 1 220,494 V478 A6,6 0 0 1 226,472 Z" />
+    <text x="248" y="492" text-anchor="middle" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF">PDF</text>
+    <text x="292" y="492" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="24" font-weight="bold" fill="#263238">高齢者救急のトリアージ基準</text>
+    <text x="292" y="520" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="18" fill="#5C6B70">高齢者特有のリスク評価の視点を整理</text>
+    <text x="1000" y="492" text-anchor="end" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="16" fill="#90A4AE">2026-06-21</text>
+    
+  <g transform="translate(1024, 474)" fill="#00796B">
+    <path d="M12 5a1 1 0 0 1 0 2h-6a1 1 0 0 0 -1 1v10a1 1 0 0 0 1 1h10a1 1 0 0 0 1 -1v-6a1 1 0 0 1 2 0v6a3 3 0 0 1 -3 3h-10a3 3 0 0 1 -3 -3v-10a3 3 0 0 1 3 -3zm3 -2h5l.075 .003l.126 .017l.111 .03l.111 .044l.098 .052l.096 .067l.09 .08q .054 .053 .097 .112l.071 .11l.054 .114l.035 .105l.03 .148l.006 .118v5a1 1 0 0 1 -2 0v-2.586l-7.293 7.293a1 1 0 0 1 -1.414 -1.414l7.291 -7.293h-2.584a1 1 0 0 1 0 -2" />
+  </g>
+  </g>
+  <g id="feature-line">
+    
+  <g transform="translate(140, 596) scale(1.16667)" fill="#00796B">
+    <path d="M22 5a1 1 0 0 1 -1 1h-8a1 1 0 0 1 0 -2h8a1 1 0 0 1 1 1m-3 4a1 1 0 0 1 -1 1h-5a1 1 0 0 1 0 -2h5a1 1 0 0 1 1 1m3 6a1 1 0 0 1 -1 1h-8a1 1 0 0 1 0 -2h8a1 1 0 0 1 1 1m-3 4a1 1 0 0 1 -1 1h-5a1 1 0 0 1 0 -2h5a1 1 0 0 1 1 1m-11 -16a2 2 0 0 1 2 2v4a2 2 0 0 1 -2 2h-4a2 2 0 0 1 -2 -2l.001 -4.051l.004 -.051a1.996 1.996 0 0 1 1.995 -1.898zm0 10a2 2 0 0 1 2 2v4a2 2 0 0 1 -2 2h-4a2 2 0 0 1 -2 -2l.001 -4.051l.004 -.051a1.996 1.996 0 0 1 1.995 -1.898z" />
+  </g>
+    <text x="180" y="618" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="18" fill="#263238">時系列一覧</text>
+    
+  <g transform="translate(350, 596) scale(1.16667)" fill="#00796B">
+    <path d="M14 3.072a8 8 0 0 1 2.32 11.834l5.387 5.387a1 1 0 0 1 -1.414 1.414l-5.388 -5.387a8 8 0 1 1 -.905 -13.249" />
+  </g>
+    <text x="390" y="618" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="18" fill="#263238">タグ・キーワード検索</text>
+    
+  <g transform="translate(644, 596) scale(1.16667)" fill="#00796B">
+    <path d="M16 19a1 1 0 0 1 0 -2a1 1 0 0 0 1 -1c0 -1.333 2 -1.333 2 0a1 1 0 0 0 1 1c1.333 0 1.333 2 0 2a1 1 0 0 0 -1 1c0 1.333 -2 1.333 -2 0a1 1 0 0 0 -1 -1" />
+    <path d="M3 11a5 5 0 0 0 5 -5c0 -1.333 2 -1.333 2 0a5 5 0 0 0 5 5c1.333 0 1.333 2 0 2a5 5 0 0 0 -5 5a1 1 0 0 1 -2 0a5 5 0 0 0 -5 -5c-1.333 0 -1.333 -2 0 -2" />
+    <path d="M16 7a1 1 0 0 1 0 -2a1 1 0 0 0 1 -1c0 -1.333 2 -1.333 2 0a1 1 0 0 0 1 1c1.333 0 1.333 2 0 2a1 1 0 0 0 -1 1c0 1.333 -2 1.333 -2 0a1 1 0 0 0 -1 -1" />
+  </g>
+    <text x="684" y="618" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="18" fill="#263238">要約プレビュー</text>
+    
+  <g transform="translate(886, 596) scale(1.16667)" fill="#00796B">
+    <path d="M12 5a1 1 0 0 1 0 2h-6a1 1 0 0 0 -1 1v10a1 1 0 0 0 1 1h10a1 1 0 0 0 1 -1v-6a1 1 0 0 1 2 0v6a3 3 0 0 1 -3 3h-10a3 3 0 0 1 -3 -3v-10a3 3 0 0 1 3 -3zm3 -2h5l.075 .003l.126 .017l.111 .03l.111 .044l.098 .052l.096 .067l.09 .08q .054 .053 .097 .112l.071 .11l.054 .114l.035 .105l.03 .148l.006 .118v5a1 1 0 0 1 -2 0v-2.586l-7.293 7.293a1 1 0 0 1 -1.414 -1.414l7.291 -7.293h-2.584a1 1 0 0 1 0 -2" />
+  </g>
+    <text x="926" y="618" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="18" fill="#263238">ワンクリックで原本へ</text>
+  </g>
+  <g id="footer">
+    <text x="60" y="684" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="16" fill="#90A4AE">画面はイメージ。抄読会準備・過去論文の振り返り・新入局員のキャッチアップを想定</text>
+    <text x="1220" y="684" text-anchor="end" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="16" fill="#90A4AE">06 / 12</text>
+  </g>
+</svg>

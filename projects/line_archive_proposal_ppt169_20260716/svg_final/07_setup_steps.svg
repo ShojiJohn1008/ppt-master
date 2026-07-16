@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <marker id="stepArrow7" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#4DB6AC" />
+    </marker>
+  </defs>
+  <g id="bg">
+    <rect width="1280" height="720" fill="#FFFFFF" />
+  </g>
+  <g id="header">
+    <path fill="#00796B" d="M64,56 H64 A4,4 0 0 1 68,60 V128 A4,4 0 0 1 64,132 H64 A4,4 0 0 1 60,128 V60 A4,4 0 0 1 64,56 Z" />
+    <text x="88" y="98" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="42" font-weight="bold" fill="#004D40">現場の操作は3ステップだけ</text>
+    <text x="88" y="140" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="30" fill="#263238">やるのは<tspan font-weight="bold" fill="#F5A623">3操作・約5分</tspan> — サーバーもAPI設定も一切触らない</text>
+  </g>
+  <g id="step-circles">
+    <line x1="272" y1="222" x2="590" y2="222" stroke="#4DB6AC" stroke-width="3" marker-end="url(#stepArrow7)" />
+    <line x1="682" y1="222" x2="1000" y2="222" stroke="#4DB6AC" stroke-width="3" marker-end="url(#stepArrow7)" />
+    <circle cx="230" cy="222" r="38" fill="#00796B" />
+    <circle cx="230" cy="222" r="31" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-opacity="0.45" />
+    <text x="230" y="234" text-anchor="middle" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="32" font-weight="bold" fill="#FFFFFF">1</text>
+    <circle cx="640" cy="222" r="38" fill="#00796B" />
+    <circle cx="640" cy="222" r="31" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-opacity="0.45" />
+    <text x="640" y="234" text-anchor="middle" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="32" font-weight="bold" fill="#FFFFFF">2</text>
+    <circle cx="1050" cy="222" r="38" fill="#00796B" />
+    <circle cx="1050" cy="222" r="31" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-opacity="0.45" />
+    <text x="1050" y="234" text-anchor="middle" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="32" font-weight="bold" fill="#FFFFFF">3</text>
+  </g>
+  <g id="step-card-1">
+    <line x1="230" y1="260" x2="230" y2="290" stroke="#00796B" stroke-width="2" stroke-dasharray="4,4" stroke-opacity="0.5" />
+    <path fill="#F2F8F7" d="M74,290 H386 A14,14 0 0 1 400,304 V546 A14,14 0 0 1 386,560 H74 A14,14 0 0 1 60,546 V304 A14,14 0 0 1 74,290 Z" />
+    
+  <g transform="translate(84, 314) scale(1.83333)" fill="#00796B">
+    <path d="M18 3a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-4.724l-4.762 2.857a1 1 0 0 1 -1.508 -.743l-.006 -.114v-2h-1a4 4 0 0 1 -3.995 -3.8l-.005 -.2v-8a4 4 0 0 1 4 -4zm-2.8 9.286a1 1 0 0 0 -1.414 .014a2.5 2.5 0 0 1 -3.572 0a1 1 0 0 0 -1.428 1.4a4.5 4.5 0 0 0 6.428 0a1 1 0 0 0 -.014 -1.414m-5.69 -4.286h-.01a1 1 0 1 0 0 2h.01a1 1 0 0 0 0 -2m5 0h-.01a1 1 0 0 0 0 2h.01a1 1 0 0 0 0 -2" />
+  </g>
+    <text x="84" y="404" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="32" font-weight="bold" fill="#263238">Botをグループへ</text>
+    <line x1="84" y1="424" x2="376" y2="424" stroke="#D5E5E2" stroke-width="2" />
+    <text font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="24" fill="#263238" x="84" y="462">LINE公式アカウントを</text><text font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="24" fill="#263238" x="84" y="498">友だち追加し、グループ</text><text font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="24" fill="#263238" x="84" y="534">に招待する</text><text x="84" y="536" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="18" fill="#5C6B70">※アプリのインストール不要</text>
+  </g>
+  <g id="step-card-2">
+    <line x1="640" y1="260" x2="640" y2="290" stroke="#00796B" stroke-width="2" stroke-dasharray="4,4" stroke-opacity="0.5" />
+    <path fill="#F2F8F7" d="M484,290 H796 A14,14 0 0 1 810,304 V546 A14,14 0 0 1 796,560 H484 A14,14 0 0 1 470,546 V304 A14,14 0 0 1 484,290 Z" />
+    
+  <g transform="translate(494, 314) scale(1.83333)" fill="#00796B">
+    <path d="M7 12a1 1 0 0 1 -1 1h-3a1 1 0 0 1 0 -2h3a1 1 0 0 1 1 1m6 -9v3a1 1 0 0 1 -2 0v-3a1 1 0 0 1 2 0m-6.693 1.893l2.2 2.2a1 1 0 0 1 -1.414 1.414l-2.2 -2.2a1 1 0 0 1 1.414 -1.414m12.8 0a1 1 0 0 1 0 1.414l-2.2 2.2a1 1 0 0 1 -1.414 -1.414l2.2 -2.2a1 1 0 0 1 1.414 0m-10.6 10.6a1 1 0 0 1 0 1.414l-2.2 2.2a1 1 0 1 1 -1.414 -1.414l2.2 -2.2a1 1 0 0 1 1.414 0m3.42 -4.49l.049 -.003l.098 .003l.097 .012l.097 .022l9.048 3.014c.845 .282 .928 1.445 .131 1.843l-3.702 1.851l-1.85 3.702c-.399 .797 -1.562 .714 -1.844 -.13l-3.003 -9.011l-.033 -.135l-.012 -.097v-.148l.012 -.097l.022 -.097l.03 -.094l.04 -.09l.05 -.084l.086 -.117l.067 -.07l.037 -.034l.076 -.06l.081 -.052l.087 -.043l.103 -.04l.135 -.033z" />
+  </g>
+    <text x="494" y="404" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="32" font-weight="bold" fill="#263238">リンクをタップ</text>
+    <line x1="494" y1="424" x2="786" y2="424" stroke="#D5E5E2" stroke-width="2" />
+    <text font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="24" fill="#263238" x="494" y="462">Botがチャットに出す</text><text font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="24" fill="#263238" x="494" y="498">接続リンクをタップする</text><text x="494" y="536" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="18" fill="#5C6B70">※出ない時は「/接続」と送信</text>
+  </g>
+  <g id="step-card-3">
+    <line x1="1050" y1="260" x2="1050" y2="290" stroke="#00796B" stroke-width="2" stroke-dasharray="4,4" stroke-opacity="0.5" />
+    <path fill="#F2F8F7" d="M894,290 H1206 A14,14 0 0 1 1220,304 V546 A14,14 0 0 1 1206,560 H894 A14,14 0 0 1 880,546 V304 A14,14 0 0 1 894,290 Z" />
+    
+  <g transform="translate(904, 314) scale(1.83333)" fill="#00796B">
+    <path d="M12 2c5.523 0 10 4.477 10 10a10 10 0 0 1 -20 0c0 -5.523 4.477 -10 10 -10zm2 5a3 3 0 0 0 -2.98 2.65l-.015 .174l-.005 .176l.005 .176c.019 .319 .087 .624 .197 .908l.09 .209l-3.5 3.5l-.082 .094a1 1 0 0 0 0 1.226l.083 .094l1.5 1.5l.094 .083a1 1 0 0 0 1.226 0l.094 -.083l.083 -.094a1 1 0 0 0 0 -1.226l-.083 -.094l-.792 -.793l.585 -.585l.793 .792l.094 .083a1 1 0 0 0 1.403 -1.403l-.083 -.094l-.792 -.793l.792 -.792a3 3 0 1 0 1.293 -5.708zm0 2a1 1 0 1 1 0 2a1 1 0 0 1 0 -2" />
+  </g>
+    <text x="904" y="404" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="32" font-weight="bold" fill="#263238">Googleで「許可」</text>
+    <line x1="904" y1="424" x2="1196" y2="424" stroke="#D5E5E2" stroke-width="2" />
+    <text font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="24" fill="#263238" x="904" y="462">Googleの標準の同意</text><text font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="24" fill="#263238" x="904" y="498">画面で「許可」を1回</text><text font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="24" fill="#263238" x="904" y="534">押すだけ</text><text x="904" y="536" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="18" fill="#5C6B70">※Cloud Console操作は不要</text>
+  </g>
+  <g id="provider-note">
+    <path fill="#E3F0EE" d="M74,584 H1206 A14,14 0 0 1 1220,598 V626 A14,14 0 0 1 1206,640 H74 A14,14 0 0 1 60,626 V598 A14,14 0 0 1 74,584 Z" />
+    
+  <g transform="translate(88, 598) scale(1.25)" fill="#F5A623">
+    <path d="M13 2l.018 .001l.016 .001l.083 .005l.011 .002h.011l.038 .009l.052 .008l.016 .006l.011 .001l.029 .011l.052 .014l.019 .009l.015 .004l.028 .014l.04 .017l.021 .012l.022 .01l.023 .015l.031 .017l.034 .024l.018 .011l.013 .012l.024 .017l.038 .034l.022 .017l.008 .01l.014 .012l.036 .041l.026 .027l.006 .009c.12 .147 .196 .322 .218 .513l.001 .012l.002 .041l.004 .064v6h5a1 1 0 0 1 .868 1.497l-.06 .091l-8 11c-.568 .783 -1.808 .38 -1.808 -.588v-6h-5a1 1 0 0 1 -.868 -1.497l.06 -.091l8 -11l.01 -.013l.018 -.024l.033 -.038l.018 -.022l.009 -.008l.013 -.014l.04 -.036l.028 -.026l.008 -.006a1 1 0 0 1 .402 -.199l.011 -.001l.027 -.005l.074 -.013l.011 -.001l.041 -.002z" />
+  </g>
+    <text x="136" y="620" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="18" fill="#263238">サーバー運用・API管理・課金は<tspan font-weight="bold" fill="#00796B">提供側(開発者)が担当</tspan>。接続完了後、保存フォルダと索引はDriveに自動作成される</text>
+  </g>
+  <g id="footer">
+    <text x="1220" y="684" text-anchor="end" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="16" fill="#90A4AE">07 / 12</text>
+  </g>
+</svg>

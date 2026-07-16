@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <g id="bg">
+    <rect width="1280" height="720" fill="#FFFFFF"/>
+  </g>
+  <g id="header">
+    <rect x="60" y="56" width="8" height="76" rx="4" fill="#00796B"/>
+    <text x="88" y="98" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="42" font-weight="bold" fill="#004D40">共有は活発。問題は「共有した後」</text>
+    <text x="88" y="140" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="30" fill="#263238">欠けているのは<tspan font-weight="bold" fill="#00796B">共有後に残す仕組み</tspan> — それが1人の手作業に依存している</text>
+  </g>
+  <g id="issue-card-1">
+    <rect x="60" y="176" width="370" height="428" rx="14" fill="#F2F8F7"/>
+    <circle cx="112" cy="232" r="26" fill="#00796B"/>
+    <text x="112" y="240" text-anchor="middle" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="24" font-weight="bold" fill="#FFFFFF">1</text>
+    <use data-icon="tabler-filled/clock" x="354" y="206" width="52" height="52" fill="#C05621"/>
+    <text x="88" y="316" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="32" font-weight="bold" fill="#263238">流れて消える</text>
+    <line x1="88" y1="338" x2="402" y2="338" stroke="#D5E5E2" stroke-width="2"/>
+    <text x="88" y="380" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="24" fill="#263238">
+      <tspan x="88" dy="0">LINEは会話のための道具。</tspan>
+      <tspan x="88" dy="38">数週間前の論文を探すには、</tspan>
+      <tspan x="88" dy="38">トーク履歴を<tspan font-weight="bold" fill="#C05621">延々と遡る</tspan></tspan>
+      <tspan x="88" dy="38">しかない。</tspan>
+    </text>
+    <rect x="88" y="540" width="200" height="38" rx="19" fill="#FFFFFF"/>
+    <text x="188" y="565" text-anchor="middle" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="18" font-weight="bold" fill="#C05621">検索できない</text>
+  </g>
+  <g id="issue-card-2">
+    <rect x="455" y="176" width="370" height="428" rx="14" fill="#F2F8F7"/>
+    <circle cx="507" cy="232" r="26" fill="#00796B"/>
+    <text x="507" y="240" text-anchor="middle" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="24" font-weight="bold" fill="#FFFFFF">2</text>
+    <use data-icon="tabler-filled/copy" x="749" y="206" width="52" height="52" fill="#C05621"/>
+    <text x="483" y="316" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="32" font-weight="bold" fill="#263238">在庫化が手作業</text>
+    <line x1="483" y1="338" x2="797" y2="338" stroke="#D5E5E2" stroke-width="2"/>
+    <text x="483" y="380" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="24" fill="#263238">
+      <tspan x="483" dy="0">残すには「LINEに貼る+</tspan>
+      <tspan x="483" dy="38">Dropboxに再アップ」の</tspan>
+      <tspan x="483" dy="38"><tspan font-weight="bold" fill="#C05621">二重投稿</tspan>が必要。命名も</tspan>
+      <tspan x="483" dy="38">フォルダ整理も手作業。</tspan>
+    </text>
+    <rect x="483" y="540" width="200" height="38" rx="19" fill="#FFFFFF"/>
+    <text x="583" y="565" text-anchor="middle" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="18" font-weight="bold" fill="#C05621">毎回二重の手間</text>
+  </g>
+  <g id="issue-card-3">
+    <rect x="850" y="176" width="370" height="428" rx="14" fill="#F2F8F7"/>
+    <circle cx="902" cy="232" r="26" fill="#00796B"/>
+    <text x="902" y="240" text-anchor="middle" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="24" font-weight="bold" fill="#FFFFFF">3</text>
+    <use data-icon="tabler-filled/user" x="1144" y="206" width="52" height="52" fill="#C05621"/>
+    <text x="878" y="316" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="32" font-weight="bold" fill="#263238">属人化している</text>
+    <line x1="878" y1="338" x2="1192" y2="338" stroke="#D5E5E2" stroke-width="2"/>
+    <text x="878" y="380" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="24" fill="#263238">
+      <tspan x="878" dy="0">整理を担うのは特定の1人。</tspan>
+      <tspan x="878" dy="38"><tspan font-weight="bold" fill="#C05621">善意依存</tspan>で、忙しくなれば</tspan>
+      <tspan x="878" dy="38">止まる。新入局員は過去の</tspan>
+      <tspan x="878" dy="38">蓄積に届きにくい。</tspan>
+    </text>
+    <rect x="878" y="540" width="200" height="38" rx="19" fill="#FFFFFF"/>
+    <text x="978" y="565" text-anchor="middle" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="18" font-weight="bold" fill="#C05621">持続性リスク</text>
+  </g>
+  <g id="footer">
+    <text x="60" y="684" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="16" fill="#90A4AE">抄読会・カンファレンスの論文共有(診療科LINEグループ)の現状より</text>
+    <text x="1220" y="684" text-anchor="end" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="16" fill="#90A4AE">02 / 12</text>
+  </g>
+</svg>

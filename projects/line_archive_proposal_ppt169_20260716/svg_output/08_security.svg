@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <g id="bg">
+    <rect width="1280" height="720" fill="#FFFFFF"/>
+  </g>
+  <g id="header">
+    <rect x="60" y="56" width="8" height="76" rx="4" fill="#00796B"/>
+    <text x="88" y="98" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="42" font-weight="bold" fill="#004D40">資料は診療科のDriveから出ない</text>
+    <text x="88" y="140" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="30" fill="#263238">実体は自科のDriveにあり、アプリは<tspan font-weight="bold" fill="#00796B">自分が作ったフォルダしか触れない</tspan></text>
+  </g>
+  <g id="sec-card-1">
+    <rect x="60" y="170" width="570" height="218" rx="16" fill="#F2F8F7"/>
+    <circle cx="112" cy="226" r="26" fill="#E3F0EE"/>
+    <use data-icon="tabler-filled/database" x="97" y="211" width="30" height="30" fill="#00796B"/>
+    <text x="156" y="236" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="32" font-weight="bold" fill="#263238">データは自科のDriveに</text>
+    <rect x="80" y="262" width="530" height="106" rx="12" fill="#FFFFFF"/>
+    <text x="104" y="304" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="24" fill="#263238">
+      <tspan x="104" dy="0">外部サーバーに資料を溜めない。利用を</tspan>
+      <tspan x="104" dy="36">やめても<tspan font-weight="bold" fill="#00796B">データは全て手元に残る</tspan>。</tspan>
+    </text>
+  </g>
+  <g id="sec-card-2">
+    <rect x="650" y="170" width="570" height="218" rx="16" fill="#F2F8F7"/>
+    <circle cx="702" cy="226" r="26" fill="#E3F0EE"/>
+    <use data-icon="tabler-filled/lock" x="687" y="211" width="30" height="30" fill="#00796B"/>
+    <text x="746" y="236" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="32" font-weight="bold" fill="#263238">最小権限スコープ</text>
+    <rect x="670" y="262" width="530" height="106" rx="12" fill="#FFFFFF"/>
+    <text x="694" y="304" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="24" fill="#263238">
+      <tspan x="694" dy="0">見えるのは<tspan font-weight="bold" fill="#00796B">アプリが作ったフォルダのみ</tspan>。</tspan>
+      <tspan x="694" dy="36">他のファイルには技術的に届かない。</tspan>
+    </text>
+  </g>
+  <g id="sec-card-3">
+    <rect x="60" y="406" width="570" height="218" rx="16" fill="#F2F8F7"/>
+    <circle cx="112" cy="462" r="26" fill="#E3F0EE"/>
+    <use data-icon="tabler-filled/shield-lock" x="97" y="447" width="30" height="30" fill="#00796B"/>
+    <text x="156" y="472" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="32" font-weight="bold" fill="#263238">通信・認証の保護</text>
+    <rect x="80" y="498" width="530" height="106" rx="12" fill="#FFFFFF"/>
+    <text x="104" y="540" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="24" fill="#263238">
+      <tspan x="104" dy="0">LINE受信は署名検証つき。Google認証</tspan>
+      <tspan x="104" dy="36">情報は<tspan font-weight="bold" fill="#00796B">暗号化して保管</tspan>(AES-256-GCM)。</tspan>
+    </text>
+  </g>
+  <g id="sec-card-4">
+    <rect x="650" y="406" width="570" height="218" rx="16" fill="#F2F8F7"/>
+    <circle cx="702" cy="462" r="26" fill="#E3F0EE"/>
+    <use data-icon="tabler-filled/clipboard-list" x="687" y="447" width="30" height="30" fill="#00796B"/>
+    <text x="746" y="472" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="32" font-weight="bold" fill="#263238">運用ルール(提案)</text>
+    <rect x="670" y="498" width="530" height="106" rx="12" fill="#FFFFFF"/>
+    <text x="694" y="540" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="24" fill="#263238">
+      <tspan x="694" dy="0">対象は論文・ガイドライン・公開資料。</tspan>
+      <tspan x="694" dy="36"><tspan font-weight="bold" fill="#C05621">患者情報はLINEに投稿しない</tspan>(現行踏襲)。</tspan>
+    </text>
+  </g>
+  <g id="footer">
+    <text x="60" y="684" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="16" fill="#90A4AE">※ パイロット段階はGoogleの「未検証アプリ」枠(100ユーザーまで)で動作し、接続時に確認画面が表示される。一般公開前に検証申請予定</text>
+    <text x="1220" y="684" text-anchor="end" font-family="'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif" font-size="16" fill="#90A4AE">08 / 12</text>
+  </g>
+</svg>
