@@ -56,6 +56,10 @@ EA_FONTS = {
     'Yu Gothic', 'Yu Gothic UI', 'Yu Mincho',
     'Meiryo', 'Meiryo UI', 'メイリオ',
     'MS Gothic', 'MS Mincho', 'MS PGothic', 'MS PMincho', 'MS UI Gothic',
+    'BIZ UDGothic', 'BIZ UDPGothic', 'BIZ UDMincho', 'BIZ UDPMincho',
+    # Japanese rounded gothic (Office-bundled HG family / macOS Hiragino Maru)
+    'HGMaruGothicMPRO', 'HG丸ｺﾞｼｯｸM-PRO',
+    'Hiragino Maru Gothic ProN', 'Hiragino Maru Gothic Pro',
     # Korean
     'Malgun Gothic', 'Gulim', 'Dotum', 'Batang',
     'Noto Sans KR', 'Noto Serif KR',
@@ -86,6 +90,9 @@ FONT_FALLBACK_WIN = {
     # 'Noto Sans JP': → keep as 'Noto Sans JP' (do not map)
     # 'メイリオ': → keep as 'メイリオ' (Meiryo alias)
     'メイリオ': 'Meiryo',
+    'HG丸ｺﾞｼｯｸM-PRO': 'HGMaruGothicMPRO',
+    'Hiragino Maru Gothic ProN': 'HGMaruGothicMPRO',
+    'Hiragino Maru Gothic Pro': 'HGMaruGothicMPRO',
     'Source Han Sans SC': 'Microsoft YaHei',
     'Source Han Sans TC': 'Microsoft JhengHei',
     'Source Han Serif SC': 'SimSun',

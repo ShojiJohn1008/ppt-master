@@ -521,6 +521,8 @@ class SVGQualityChecker:
             'times new roman', 'times', 'georgia', 'cambria', 'palatino',
             'consolas', 'courier new', 'menlo', 'monaco',
             'impact',
+            'meiryo', 'meiryo ui', 'yu gothic', 'yu mincho',
+            'ms gothic', 'ms mincho', 'ms pgothic', 'ms pmincho',
         }
 
         for font_family in font_matches:
